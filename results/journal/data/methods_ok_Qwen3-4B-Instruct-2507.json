@@ -1,0 +1,127 @@
+{
+ "model": "Qwen/Qwen3-4B-Instruct-2507",
+ "ok": [
+  "saliency",
+  "input_x_gradient",
+  "attention",
+  "kernelshap_exact",
+  "kernelshap_budget",
+  "self_rationale"
+ ],
+ "results": [
+  {
+   "method": "saliency",
+   "status": "ok",
+   "seconds": 1.22,
+   "letter_mass": 1.0,
+   "scores": [
+    115.01758,
+    292.23902,
+    196.65957,
+    70.50499,
+    211.36273,
+    144.47227,
+    146.17185,
+    328.2678
+   ]
+  },
+  {
+   "method": "input_x_gradient",
+   "status": "ok",
+   "seconds": 1.06,
+   "letter_mass": 1.0,
+   "scores": [
+    0.01824,
+    -0.00658,
+    -0.04695,
+    -0.01079,
+    -0.01378,
+    0.01499,
+    0.01231,
+    0.0265
+   ]
+  },
+  {
+   "method": "integrated_gradients",
+   "status": "FAIL",
+   "seconds": 19.7,
+   "error": "torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 18.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 16.81 MiB is free. Process 23 has 168.00 MiB memory in use. Including non-PyTorch memory, this process has 14.38 GiB memory in use. Of the allocated memory 13.91 GiB is allocated"
+  },
+  {
+   "method": "deeplift",
+   "status": "FAIL",
+   "seconds": 19.6,
+   "error": "torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 18.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 16.81 MiB is free. Process 23 has 168.00 MiB memory in use. Including non-PyTorch memory, this process has 14.38 GiB memory in use. Of the allocated memory 13.91 GiB is allocated"
+  },
+  {
+   "method": "attention",
+   "status": "ok",
+   "seconds": 1.75,
+   "letter_mass": 1.0,
+   "scores": [
+    0.03268,
+    0.006,
+    0.00461,
+    0.00307,
+    0.00561,
+    0.00375,
+    0.00347,
+    0.0315
+   ]
+  },
+  {
+   "method": "lime",
+   "status": "FAIL",
+   "seconds": 42.0,
+   "error": "ValueError: Input X contains infinity or a value too large for dtype('float64')."
+  },
+  {
+   "method": "kernelshap_exact",
+   "status": "ok",
+   "seconds": 51.77,
+   "letter_mass": 1.0,
+   "scores": [
+    0.00938,
+    -0.08285,
+    0.00203,
+    0.01608,
+    0.01356,
+    -0.09397,
+    -0.16079,
+    0.03156
+   ]
+  },
+  {
+   "method": "kernelshap_budget",
+   "status": "ok",
+   "seconds": 8.7,
+   "letter_mass": 1.0,
+   "scores": [
+    -0.01637,
+    -0.06687,
+    0.0199,
+    -0.00983,
+    -0.01008,
+    -0.01152,
+    -0.21602,
+    0.04578
+   ]
+  },
+  {
+   "method": "self_rationale",
+   "status": "ok",
+   "seconds": 1.05,
+   "letter_mass": 1.0,
+   "scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2.0,
+    1.0,
+    0.0
+   ]
+  }
+ ]
+}

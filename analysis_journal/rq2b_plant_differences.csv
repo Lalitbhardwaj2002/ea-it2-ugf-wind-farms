@@ -1,0 +1,37 @@
+subset,comparison,explainer,mean difference,plant-years better,plant-years worse,n
+HoT development,it2_xai minus it2_const,"Shapley, exact",2.4424906541753446e-16,0,0,5
+HoT development,it2_xai minus it2_const,"KernelSHAP, 32 samples",-4.951594689828198e-15,0,0,5
+HoT development,it2_xai minus it2_const,Saliency,7.438494264988549e-15,0,0,5
+HoT development,it2_xai minus it2_const,Input x gradient,4.04121180963557e-15,0,0,5
+HoT development,it2_xai minus it2_const,Attention,3.4416913763379853e-15,0,0,5
+HoT development,it2_xai minus it2_const,Self-rationale,-6.639133687258436e-15,0,0,5
+HoT development,it2_screen minus it2_screen_rand,"Shapley, exact",0.00010469242919409275,1,4,5
+HoT development,it2_screen minus it2_screen_rand,"KernelSHAP, 32 samples",-8.108300015619782e-05,2,3,5
+HoT development,it2_screen minus it2_screen_rand,Saliency,0.000446300194446294,2,3,5
+HoT development,it2_screen minus it2_screen_rand,Input x gradient,0.0001388084019702994,1,4,5
+HoT development,it2_screen minus it2_screen_rand,Attention,-0.00017856443075653302,4,1,5
+HoT development,it2_screen minus it2_screen_rand,Self-rationale,0.0,0,0,5
+HoT test,it2_xai minus it2_const,"Shapley, exact",0.0003762239102022835,0,2,4
+HoT test,it2_xai minus it2_const,"KernelSHAP, 32 samples",0.00035907358971165593,0,2,4
+HoT test,it2_xai minus it2_const,Saliency,7.445720645482545e-06,1,1,4
+HoT test,it2_xai minus it2_const,Input x gradient,-0.0002346883785058207,2,0,4
+HoT test,it2_xai minus it2_const,Attention,0.0005121943814864471,0,2,4
+HoT test,it2_xai minus it2_const,Self-rationale,4.524158825347513e-15,0,0,4
+HoT test,it2_screen minus it2_screen_rand,"Shapley, exact",-0.0005668947567963557,2,2,4
+HoT test,it2_screen minus it2_screen_rand,"KernelSHAP, 32 samples",-0.0003471323410900668,2,2,4
+HoT test,it2_screen minus it2_screen_rand,Saliency,-0.00021529518306281914,2,2,4
+HoT test,it2_screen minus it2_screen_rand,Input x gradient,0.00012713018114243746,2,2,4
+HoT test,it2_screen minus it2_screen_rand,Attention,-0.0010062323065656974,2,2,4
+HoT test,it2_screen minus it2_screen_rand,Self-rationale,0.0,0,0,4
+Kelmarsh,it2_xai minus it2_const,"Shapley, exact",0.00015736768592698538,3,2,7
+Kelmarsh,it2_xai minus it2_const,"KernelSHAP, 32 samples",-0.0002362053843637048,3,2,7
+Kelmarsh,it2_xai minus it2_const,Saliency,-2.141033171567029e-05,3,2,7
+Kelmarsh,it2_xai minus it2_const,Input x gradient,0.0013841668601313353,2,3,7
+Kelmarsh,it2_xai minus it2_const,Attention,0.001059829497142958,2,3,7
+Kelmarsh,it2_xai minus it2_const,Self-rationale,1.2339335902262454e-14,0,0,7
+Kelmarsh,it2_screen minus it2_screen_rand,"Shapley, exact",0.0027825729556742243,1,6,7
+Kelmarsh,it2_screen minus it2_screen_rand,"KernelSHAP, 32 samples",0.0012709253444453364,3,4,7
+Kelmarsh,it2_screen minus it2_screen_rand,Saliency,0.0008317796969404782,2,5,7
+Kelmarsh,it2_screen minus it2_screen_rand,Input x gradient,0.0022761875014882488,3,4,7
+Kelmarsh,it2_screen minus it2_screen_rand,Attention,0.003913317392241532,3,4,7
+Kelmarsh,it2_screen minus it2_screen_rand,Self-rationale,0.0,0,0,7

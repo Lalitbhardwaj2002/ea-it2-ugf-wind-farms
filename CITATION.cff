@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Code and data: explanations of language-model health ratings and interval type-2 availability bands on two wind farms (Hill of Towie and Kelmarsh)"
+type: software
+version: 1.0.0
+date-released: "2026-12-01"
+license: MIT
+authors:
+  - family-names: "Bhardwaj"
+    given-names: "Lalit"
+    affiliation: "Department of Mathematics, Chaudhary Charan Singh University, Meerut, India"
+  - family-names: "Sharma"
+    given-names: "M. K."
+    affiliation: "Department of Mathematics, Chaudhary Charan Singh University, Meerut, India"
+repository-code: "https://github.com/Lalitbhardwaj2002/ea-it2-ugf-wind-farms"
+keywords:
+  - large language models
+  - explainable artificial intelligence
+  - Shapley values
+  - interval type-2 fuzzy sets
+  - universal generating function
+  - wind farm availability
+references:
+  - type: dataset
+    title: "Hill of Towie wind farm open dataset"
+    authors:
+      - family-names: "Clerc"
+        given-names: "A."
+      - family-names: "Lingkan"
+        given-names: "E."
+    publisher:
+      name: "Zenodo"
+    version: "2.1.0"
+    year: 2026
+    doi: "10.5281/zenodo.22662930"
+  - type: dataset
+    title: "Kelmarsh wind farm data"
+    authors:
+      - family-names: "Plumley"
+        given-names: "C."
+      - family-names: "Takeuchi"
+        given-names: "R."
+    publisher:
+      name: "Zenodo"
+    year: 2025
+    doi: "10.5281/zenodo.16807551"

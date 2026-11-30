@@ -1,0 +1,289 @@
+system,subset,predictor,hit,regret,rho,best gain
+hill_of_towie_2016,HoT development,LLM rating (IT2 centroid),0.0,0.00415,0.023376623376623374,0.00458
+hill_of_towie_2016,HoT development,"LLM gated by Shapley, exact",0.0,0.00415,-0.04935064935064935,0.00458
+hill_of_towie_2016,HoT development,"LLM, random removal matched to Shapley, exact",0.0,0.00415,0.02493506493506494,0.00458
+hill_of_towie_2016,HoT development,"LLM gated by KernelSHAP, 32 samples",0.0,0.0044599999999999996,-0.05324675324675325,0.00458
+hill_of_towie_2016,HoT development,"LLM, random removal matched to KernelSHAP, 32 samples",0.0,0.004261599999999999,0.032181818181818186,0.00458
+hill_of_towie_2016,HoT development,LLM gated by Saliency,0.0,0.00148,0.13246753246753248,0.00458
+hill_of_towie_2016,HoT development,"LLM, random removal matched to Saliency",0.0,0.0040517999999999995,0.04688311688311688,0.00458
+hill_of_towie_2016,HoT development,LLM gated by Input x gradient,0.0,0.0044599999999999996,0.0961038961038961,0.00458
+hill_of_towie_2016,HoT development,"LLM, random removal matched to Input x gradient",0.0,0.004280199999999999,0.02724675324675325,0.00458
+hill_of_towie_2016,HoT development,LLM gated by Attention,0.0,0.00457,-0.06493506493506493,0.00458
+hill_of_towie_2016,HoT development,"LLM, random removal matched to Attention",0.0,0.0042508,0.03587012987012987,0.00458
+hill_of_towie_2016,HoT development,LLM gated by Self-rationale,0.0,0.00415,0.023376623376623374,0.00458
+hill_of_towie_2016,HoT development,"LLM, random removal matched to Self-rationale",0.0,0.00415,0.02337662337662337,0.00458
+hill_of_towie_2016,HoT development,Persistence,0.0,0.0025599999999999998,0.0961038961038961,0.00458
+hill_of_towie_2016,HoT development,Own mean to date,0.0,0.0025599999999999998,0.0961038961038961,0.00458
+hill_of_towie_2016,HoT development,Ordinal logit on the facts,0.0,0.00148,0.36623376623376624,0.00458
+hill_of_towie_2016,HoT development,Gradient boosting on the facts,0.0,0.00148,0.47402597402597396,0.00458
+hill_of_towie_2016,HoT development,Random choice,0.047619047619047616,0.0035357142857142857,0.0,0.00458
+hill_of_towie_2017,HoT development,LLM rating (IT2 centroid),0.0,0.0016,0.016894090635905783,0.00216
+hill_of_towie_2017,HoT development,"LLM gated by Shapley, exact",0.0,0.0016,-0.011046136185015322,0.00216
+hill_of_towie_2017,HoT development,"LLM, random removal matched to Shapley, exact",0.0,0.0017280000000000002,0.07250163973670644,0.00216
+hill_of_towie_2017,HoT development,"LLM gated by KernelSHAP, 32 samples",0.0,0.0016,-0.12410658890223096,0.00216
+hill_of_towie_2017,HoT development,"LLM, random removal matched to KernelSHAP, 32 samples",0.0,0.0016000000000000003,0.006575699893667943,0.00216
+hill_of_towie_2017,HoT development,LLM gated by Saliency,0.0,0.0016,0.03313840855504597,0.00216
+hill_of_towie_2017,HoT development,"LLM, random removal matched to Saliency",0.0,0.0016000000000000003,-0.029525672249829188,0.00216
+hill_of_towie_2017,HoT development,LLM gated by Input x gradient,0.0,0.0016,0.027290454104155502,0.00216
+hill_of_towie_2017,HoT development,"LLM, random removal matched to Input x gradient",0.0,0.0017440000000000003,0.04205329022907009,0.00216
+hill_of_towie_2017,HoT development,LLM gated by Attention,0.0,0.0016,0.08901886219688818,0.00216
+hill_of_towie_2017,HoT development,"LLM, random removal matched to Attention",0.0,0.0018000000000000002,0.03400910399551188,0.00216
+hill_of_towie_2017,HoT development,LLM gated by Self-rationale,0.0,0.0016,0.016894090635905783,0.00216
+hill_of_towie_2017,HoT development,"LLM, random removal matched to Self-rationale",0.0,0.0016000000000000003,0.016894090635905783,0.00216
+hill_of_towie_2017,HoT development,Persistence,0.0,0.0016,-0.25146204138829,0.00216
+hill_of_towie_2017,HoT development,Own mean to date,0.0,0.0016,-0.2742040864750862,0.00216
+hill_of_towie_2017,HoT development,Ordinal logit on the facts,0.0,0.0016,-0.2722547683247894,0.00216
+hill_of_towie_2017,HoT development,Gradient boosting on the facts,1.0,0.0,0.45549067445269065,0.00216
+hill_of_towie_2017,HoT development,Random choice,0.047619047619047616,0.0014523809523809526,0.0,0.00216
+hill_of_towie_2018,HoT development,LLM rating (IT2 centroid),0.0,0.0009400000000000001,0.07669811900169694,0.00118
+hill_of_towie_2018,HoT development,"LLM gated by Shapley, exact",0.0,0.0009400000000000001,0.06369843781496864,0.00118
+hill_of_towie_2018,HoT development,"LLM, random removal matched to Shapley, exact",0.0,0.0009400000000000002,0.06065651241727423,0.00118
+hill_of_towie_2018,HoT development,"LLM gated by KernelSHAP, 32 samples",0.0,0.0009400000000000001,0.10204749731581712,0.00118
+hill_of_towie_2018,HoT development,"LLM, random removal matched to KernelSHAP, 32 samples",0.0,0.0009400000000000002,0.044549907426917876,0.00118
+hill_of_towie_2018,HoT development,LLM gated by Saliency,0.0,0.0009400000000000001,0.0968476248411258,0.00118
+hill_of_towie_2018,HoT development,"LLM, random removal matched to Saliency",0.0,0.0009400000000000002,-0.03863505248695649,0.00118
+hill_of_towie_2018,HoT development,LLM gated by Input x gradient,0.0,0.0009400000000000001,0.2794931455146583,0.00118
+hill_of_towie_2018,HoT development,"LLM, random removal matched to Input x gradient",0.0,0.0009400000000000002,0.11845309497346823,0.00118
+hill_of_towie_2018,HoT development,LLM gated by Attention,0.0,0.0009400000000000001,0.3379917108549356,0.00118
+hill_of_towie_2018,HoT development,"LLM, random removal matched to Attention",0.04,0.0008338000000000001,0.11672413737563335,0.00118
+hill_of_towie_2018,HoT development,LLM gated by Self-rationale,0.0,0.0009400000000000001,0.07669811900169694,0.00118
+hill_of_towie_2018,HoT development,"LLM, random removal matched to Self-rationale",0.0,0.0009400000000000002,0.07669811900169693,0.00118
+hill_of_towie_2018,HoT development,Persistence,0.0,0.00115,0.17614568008016843,0.00118
+hill_of_towie_2018,HoT development,Own mean to date,0.0,0.0006500000000000001,-0.1416965249353384,0.00118
+hill_of_towie_2018,HoT development,Ordinal logit on the facts,1.0,0.0,0.46798852272221864,0.00118
+hill_of_towie_2018,HoT development,Gradient boosting on the facts,1.0,0.0,0.6070851114202114,0.00118
+hill_of_towie_2018,HoT development,Random choice,0.047619047619047616,0.0008128571428571429,0.0,0.00118
+hill_of_towie_2019,HoT development,LLM rating (IT2 centroid),0.0,0.00116,0.09220779220779221,0.00193
+hill_of_towie_2019,HoT development,"LLM gated by Shapley, exact",0.0,0.00193,0.007792207792207793,0.00193
+hill_of_towie_2019,HoT development,"LLM, random removal matched to Shapley, exact",0.0,0.0013447999999999995,0.11075324675324677,0.00193
+hill_of_towie_2019,HoT development,"LLM gated by KernelSHAP, 32 samples",0.0,0.00116,0.07792207792207792,0.00193
+hill_of_towie_2019,HoT development,"LLM, random removal matched to KernelSHAP, 32 samples",0.0,0.00116,0.10488311688311688,0.00193
+hill_of_towie_2019,HoT development,LLM gated by Saliency,0.0,0.00116,0.11038961038961038,0.00193
+hill_of_towie_2019,HoT development,"LLM, random removal matched to Saliency",0.0,0.00116,0.12966233766233765,0.00193
+hill_of_towie_2019,HoT development,LLM gated by Input x gradient,0.0,0.0017200000000000002,0.07012987012987014,0.00193
+hill_of_towie_2019,HoT development,"LLM, random removal matched to Input x gradient",0.0,0.0011846000000000003,0.0989090909090909,0.00193
+hill_of_towie_2019,HoT development,LLM gated by Attention,0.0,0.00093,0.20649350649350648,0.00193
+hill_of_towie_2019,HoT development,"LLM, random removal matched to Attention",0.0,0.0010246,0.14657142857142857,0.00193
+hill_of_towie_2019,HoT development,LLM gated by Self-rationale,0.0,0.00116,0.09220779220779221,0.00193
+hill_of_towie_2019,HoT development,"LLM, random removal matched to Self-rationale",0.0,0.00116,0.0922077922077922,0.00193
+hill_of_towie_2019,HoT development,Persistence,0.0,0.00116,0.05454545454545454,0.00193
+hill_of_towie_2019,HoT development,Own mean to date,1.0,0.0,0.37922077922077924,0.00193
+hill_of_towie_2019,HoT development,Ordinal logit on the facts,0.0,0.00116,0.21168831168831168,0.00193
+hill_of_towie_2019,HoT development,Gradient boosting on the facts,0.0,0.0008900000000000002,0.6623376623376622,0.00193
+hill_of_towie_2019,HoT development,Random choice,0.047619047619047616,0.0013371428571428573,0.0,0.00193
+hill_of_towie_2020,HoT development,LLM rating (IT2 centroid),0.0,0.012329999999999999,0.22215006043359375,0.01278
+hill_of_towie_2020,HoT development,"LLM gated by Shapley, exact",0.0,0.011519999999999999,0.2559272626047835,0.01278
+hill_of_towie_2020,HoT development,"LLM, random removal matched to Shapley, exact",0.0,0.012038399999999998,0.2295160887532339,0.01278
+hill_of_towie_2020,HoT development,"LLM gated by KernelSHAP, 32 samples",0.0,0.01268,-0.16109127189336622,0.01278
+hill_of_towie_2020,HoT development,"LLM, random removal matched to KernelSHAP, 32 samples",0.0,0.012339799999999998,0.0351932464160588,0.01278
+hill_of_towie_2020,HoT development,LLM gated by Saliency,0.0,0.01191,0.3793439628456689,0.01278
+hill_of_towie_2020,HoT development,"LLM, random removal matched to Saliency",0.0,0.0123734,0.16619682591385757,0.01278
+hill_of_towie_2020,HoT development,LLM gated by Input x gradient,0.0,0.012329999999999999,0.16239039505379657,0.01278
+hill_of_towie_2020,HoT development,"LLM, random removal matched to Input x gradient",0.0,0.0124114,0.17682365336617803,0.01278
+hill_of_towie_2020,HoT development,LLM gated by Attention,0.0,0.01242,-0.08054563594668311,0.01278
+hill_of_towie_2020,HoT development,"LLM, random removal matched to Attention",0.0,0.011956199999999998,0.12164989274270009,0.01278
+hill_of_towie_2020,HoT development,LLM gated by Self-rationale,0.0,0.012329999999999999,0.22215006043359375,0.01278
+hill_of_towie_2020,HoT development,"LLM, random removal matched to Self-rationale",0.0,0.012329999999999997,0.22215006043359373,0.01278
+hill_of_towie_2020,HoT development,Persistence,0.0,0.012329999999999999,-0.08704125174883497,0.01278
+hill_of_towie_2020,HoT development,Own mean to date,0.0,0.012329999999999999,0.06430659644130345,0.01278
+hill_of_towie_2020,HoT development,Ordinal logit on the facts,0.0,0.01242,0.0617083501204427,0.01278
+hill_of_towie_2020,HoT development,Gradient boosting on the facts,1.0,0.0,0.4923676778031112,0.01278
+hill_of_towie_2020,HoT development,Random choice,0.047619047619047616,0.010739047619047619,0.0,0.01278
+hill_of_towie_2021,HoT test,LLM rating (IT2 centroid),1.0,0.0,-0.1909090909090909,0.03422
+hill_of_towie_2021,HoT test,"LLM gated by Shapley, exact",1.0,0.0,-0.2324675324675325,0.03422
+hill_of_towie_2021,HoT test,"LLM, random removal matched to Shapley, exact",1.0,0.0,-0.2027792207792208,0.03422
+hill_of_towie_2021,HoT test,"LLM gated by KernelSHAP, 32 samples",1.0,0.0,-0.08051948051948052,0.03422
+hill_of_towie_2021,HoT test,"LLM, random removal matched to KernelSHAP, 32 samples",1.0,0.0,-0.17267532467532468,0.03422
+hill_of_towie_2021,HoT test,LLM gated by Saliency,1.0,0.0,-0.13896103896103898,0.03422
+hill_of_towie_2021,HoT test,"LLM, random removal matched to Saliency",1.0,0.0,-0.18285714285714286,0.03422
+hill_of_towie_2021,HoT test,LLM gated by Input x gradient,1.0,0.0,-0.2,0.03422
+hill_of_towie_2021,HoT test,"LLM, random removal matched to Input x gradient",1.0,0.0,-0.1821818181818182,0.03422
+hill_of_towie_2021,HoT test,LLM gated by Attention,1.0,0.0,-0.20649350649350648,0.03422
+hill_of_towie_2021,HoT test,"LLM, random removal matched to Attention",1.0,0.0,-0.18524675324675322,0.03422
+hill_of_towie_2021,HoT test,LLM gated by Self-rationale,1.0,0.0,-0.1909090909090909,0.03422
+hill_of_towie_2021,HoT test,"LLM, random removal matched to Self-rationale",1.0,0.0,-0.1909090909090909,0.03422
+hill_of_towie_2021,HoT test,Persistence,1.0,0.0,-0.04805194805194805,0.03422
+hill_of_towie_2021,HoT test,Own mean to date,1.0,0.0,0.14155844155844155,0.03422
+hill_of_towie_2021,HoT test,Ordinal logit on the facts,0.0,0.03041,-0.17272727272727273,0.03422
+hill_of_towie_2021,HoT test,Gradient boosting on the facts,0.0,0.03308,-0.15844155844155844,0.03422
+hill_of_towie_2021,HoT test,Random choice,0.047619047619047616,0.029050000000000003,0.0,0.03422
+hill_of_towie_2022,HoT test,LLM rating (IT2 centroid),0.0,0.0003700000000000001,-0.024691363237093072,0.00135
+hill_of_towie_2022,HoT test,"LLM gated by Shapley, exact",0.0,0.0003700000000000001,-0.05782977179213904,0.00135
+hill_of_towie_2022,HoT test,"LLM, random removal matched to Shapley, exact",0.0,0.00037000000000000005,-0.008719949858994446,0.00135
+hill_of_towie_2022,HoT test,"LLM gated by KernelSHAP, 32 samples",0.0,0.0003700000000000001,-0.07472386242804481,0.00135
+hill_of_towie_2022,HoT test,"LLM, random removal matched to KernelSHAP, 32 samples",0.0,0.00037000000000000005,-0.024977263232469946,0.00135
+hill_of_towie_2022,HoT test,LLM gated by Saliency,0.0,0.0003700000000000001,0.005198181734124857,0.00135
+hill_of_towie_2022,HoT test,"LLM, random removal matched to Saliency",0.0,0.00037000000000000005,0.0020012999676380715,0.00135
+hill_of_towie_2022,HoT test,LLM gated by Input x gradient,0.0,0.0003700000000000001,0.028589999537686716,0.00135
+hill_of_towie_2022,HoT test,"LLM, random removal matched to Input x gradient",0.0,0.00037000000000000005,-0.05389214912853945,0.00135
+hill_of_towie_2022,HoT test,LLM gated by Attention,0.0,0.0003700000000000001,0.24171545063680588,0.00135
+hill_of_towie_2022,HoT test,"LLM, random removal matched to Attention",0.0,0.00043600000000000014,0.018635481516837613,0.00135
+hill_of_towie_2022,HoT test,LLM gated by Self-rationale,0.0,0.0003700000000000001,-0.024691363237093072,0.00135
+hill_of_towie_2022,HoT test,"LLM, random removal matched to Self-rationale",0.0,0.00037000000000000005,-0.024691363237093072,0.00135
+hill_of_towie_2022,HoT test,Persistence,0.0,0.0003600000000000001,0.4418454474006128,0.00135
+hill_of_towie_2022,HoT test,Own mean to date,0.0,0.0003600000000000001,0.3690709031228649,0.00135
+hill_of_towie_2022,HoT test,Ordinal logit on the facts,0.0,0.00014000000000000015,0.4951268101753926,0.00135
+hill_of_towie_2022,HoT test,Gradient boosting on the facts,0.0,0.0010500000000000002,0.06237818080949829,0.00135
+hill_of_towie_2022,HoT test,Random choice,0.047619047619047616,0.0006742857142857145,0.0,0.00135
+hill_of_towie_2023,HoT test,LLM rating (IT2 centroid),0.0,0.0010700000000000002,0.08961038961038961,0.00355
+hill_of_towie_2023,HoT test,"LLM gated by Shapley, exact",0.0,0.0034100000000000003,-0.03896103896103896,0.00355
+hill_of_towie_2023,HoT test,"LLM, random removal matched to Shapley, exact",0.0,0.0016784000000000002,0.039974025974025974,0.00355
+hill_of_towie_2023,HoT test,"LLM gated by KernelSHAP, 32 samples",0.0,0.0010700000000000002,0.05844155844155843,0.00355
+hill_of_towie_2023,HoT test,"LLM, random removal matched to KernelSHAP, 32 samples",0.0,0.0010700000000000002,0.0879220779220779,0.00355
+hill_of_towie_2023,HoT test,LLM gated by Saliency,0.0,0.0034100000000000003,0.05584415584415584,0.00355
+hill_of_towie_2023,HoT test,"LLM, random removal matched to Saliency",0.0,0.001771,0.09636363636363637,0.00355
+hill_of_towie_2023,HoT test,LLM gated by Input x gradient,0.0,0.0034100000000000003,0.07012987012987014,0.00355
+hill_of_towie_2023,HoT test,"LLM, random removal matched to Input x gradient",0.0,0.0016784000000000002,0.019506493506493503,0.00355
+hill_of_towie_2023,HoT test,LLM gated by Attention,0.0,0.0010700000000000002,-0.024675324675324677,0.00355
+hill_of_towie_2023,HoT test,"LLM, random removal matched to Attention",0.0,0.0010700000000000002,0.051766233766233766,0.00355
+hill_of_towie_2023,HoT test,LLM gated by Self-rationale,0.0,0.0010700000000000002,0.08961038961038961,0.00355
+hill_of_towie_2023,HoT test,"LLM, random removal matched to Self-rationale",0.0,0.0010700000000000002,0.08961038961038961,0.00355
+hill_of_towie_2023,HoT test,Persistence,0.0,0.00279,0.17272727272727273,0.00355
+hill_of_towie_2023,HoT test,Own mean to date,0.0,0.0034300000000000003,-0.2571428571428571,0.00355
+hill_of_towie_2023,HoT test,Ordinal logit on the facts,0.0,0.0034400000000000003,-0.11168831168831168,0.00355
+hill_of_towie_2023,HoT test,Gradient boosting on the facts,0.0,0.0029200000000000003,-0.08311688311688312,0.00355
+hill_of_towie_2023,HoT test,Random choice,0.047619047619047616,0.00275952380952381,0.0,0.00355
+hill_of_towie_2024,HoT test,LLM rating (IT2 centroid),0.0,0.00115,0.015604694598308985,0.00123
+hill_of_towie_2024,HoT test,"LLM gated by Shapley, exact",0.0,0.00115,0.03901173649577245,0.00123
+hill_of_towie_2024,HoT test,"LLM, random removal matched to Shapley, exact",0.0,0.00115,-0.0049544905349631005,0.00123
+hill_of_towie_2024,HoT test,"LLM gated by KernelSHAP, 32 samples",0.0,0.00115,0.2048116166028054,0.00123
+hill_of_towie_2024,HoT test,"LLM, random removal matched to KernelSHAP, 32 samples",0.0,0.00115,0.05804946390570942,0.00123
+hill_of_towie_2024,HoT test,LLM gated by Saliency,0.0,0.00115,0.014304303381783234,0.00123
+hill_of_towie_2024,HoT test,"LLM, random removal matched to Saliency",0.0,0.00115,-0.04179457369913755,0.00123
+hill_of_towie_2024,HoT test,LLM gated by Input x gradient,0.0,0.00115,-0.03250978041314371,0.00123
+hill_of_towie_2024,HoT test,"LLM, random removal matched to Input x gradient",0.0,0.00115,-0.013641103861355102,0.00123
+hill_of_towie_2024,HoT test,LLM gated by Attention,0.0,0.00115,0.0481144750114527,0.00123
+hill_of_towie_2024,HoT test,"LLM, random removal matched to Attention",0.0,0.00115,0.04296492579401073,0.00123
+hill_of_towie_2024,HoT test,LLM gated by Self-rationale,0.0,0.00115,0.015604694598308985,0.00123
+hill_of_towie_2024,HoT test,"LLM, random removal matched to Self-rationale",0.0,0.00115,0.015604694598308983,0.00123
+hill_of_towie_2024,HoT test,Persistence,0.0,0.00115,-0.12418736117820897,0.00123
+hill_of_towie_2024,HoT test,Own mean to date,0.0,0.00094,-0.21391435511848558,0.00123
+hill_of_towie_2024,HoT test,Ordinal logit on the facts,0.0,0.00091,-0.09167758076506527,0.00123
+hill_of_towie_2024,HoT test,Gradient boosting on the facts,0.0,0.00075,-0.08907679833201376,0.00123
+hill_of_towie_2024,HoT test,Random choice,0.047619047619047616,0.0008933333333333333,0.0,0.00123
+kelmarsh_2017,Kelmarsh,LLM rating (IT2 centroid),0.0,0.008660000000000001,-0.08571428571428573,0.01085
+kelmarsh_2017,Kelmarsh,"LLM gated by Shapley, exact",0.0,0.008660000000000001,-0.08571428571428573,0.01085
+kelmarsh_2017,Kelmarsh,"LLM, random removal matched to Shapley, exact",0.0,0.008660000000000001,-0.02171428571428572,0.01085
+kelmarsh_2017,Kelmarsh,"LLM gated by KernelSHAP, 32 samples",0.0,0.008660000000000001,-0.08571428571428573,0.01085
+kelmarsh_2017,Kelmarsh,"LLM, random removal matched to KernelSHAP, 32 samples",0.0,0.008660000000000001,-0.1942857142857143,0.01085
+kelmarsh_2017,Kelmarsh,LLM gated by Saliency,0.0,0.008660000000000001,-0.08571428571428573,0.01085
+kelmarsh_2017,Kelmarsh,"LLM, random removal matched to Saliency",0.0,0.008660000000000001,-0.0034285714285714314,0.01085
+kelmarsh_2017,Kelmarsh,LLM gated by Input x gradient,0.0,0.008660000000000001,-0.2571428571428572,0.01085
+kelmarsh_2017,Kelmarsh,"LLM, random removal matched to Input x gradient",0.0,0.007318400000000002,-0.0902857142857143,0.01085
+kelmarsh_2017,Kelmarsh,LLM gated by Attention,0.0,0.008660000000000001,-0.08571428571428573,0.01085
+kelmarsh_2017,Kelmarsh,"LLM, random removal matched to Attention",0.0,0.006905600000000001,-0.10171428571428573,0.01085
+kelmarsh_2017,Kelmarsh,LLM gated by Self-rationale,0.0,0.008660000000000001,-0.08571428571428573,0.01085
+kelmarsh_2017,Kelmarsh,"LLM, random removal matched to Self-rationale",0.0,0.008660000000000001,-0.08571428571428572,0.01085
+kelmarsh_2017,Kelmarsh,Persistence,0.0,0.008660000000000001,0.2571428571428572,0.01085
+kelmarsh_2017,Kelmarsh,Own mean to date,0.0,0.008660000000000001,0.2571428571428572,0.01085
+kelmarsh_2017,Kelmarsh,Ordinal logit on the facts,0.0,0.008660000000000001,-0.4285714285714286,0.01085
+kelmarsh_2017,Kelmarsh,Gradient boosting on the facts,0.0,0.0035000000000000005,0.5428571428571429,0.01085
+kelmarsh_2017,Kelmarsh,Random choice,0.16666666666666666,0.005828333333333334,0.0,0.01085
+kelmarsh_2018,Kelmarsh,LLM rating (IT2 centroid),0.0,4e-05,-0.08571428571428573,4e-05
+kelmarsh_2018,Kelmarsh,"LLM gated by Shapley, exact",0.0,4e-05,-0.08571428571428573,4e-05
+kelmarsh_2018,Kelmarsh,"LLM, random removal matched to Shapley, exact",0.0,4e-05,0.001142857142857132,4e-05
+kelmarsh_2018,Kelmarsh,"LLM gated by KernelSHAP, 32 samples",0.0,4e-05,-0.08571428571428573,4e-05
+kelmarsh_2018,Kelmarsh,"LLM, random removal matched to KernelSHAP, 32 samples",0.0,4e-05,-0.08571428571428572,4e-05
+kelmarsh_2018,Kelmarsh,LLM gated by Saliency,0.0,0.00167,-0.3142857142857143,4e-05
+kelmarsh_2018,Kelmarsh,"LLM, random removal matched to Saliency",0.0,0.0006920000000000001,-0.029714285714285707,4e-05
+kelmarsh_2018,Kelmarsh,LLM gated by Input x gradient,0.0,4e-05,-0.08571428571428573,4e-05
+kelmarsh_2018,Kelmarsh,"LLM, random removal matched to Input x gradient",0.0,4e-05,-0.08571428571428572,4e-05
+kelmarsh_2018,Kelmarsh,LLM gated by Attention,0.0,4e-05,-0.08571428571428573,4e-05
+kelmarsh_2018,Kelmarsh,"LLM, random removal matched to Attention",0.0,4e-05,-0.02857142857142858,4e-05
+kelmarsh_2018,Kelmarsh,LLM gated by Self-rationale,0.0,4e-05,-0.08571428571428573,4e-05
+kelmarsh_2018,Kelmarsh,"LLM, random removal matched to Self-rationale",0.0,4e-05,-0.08571428571428572,4e-05
+kelmarsh_2018,Kelmarsh,Persistence,0.0,0.00167,-0.2571428571428572,4e-05
+kelmarsh_2018,Kelmarsh,Own mean to date,0.0,0.00086,-0.7714285714285715,4e-05
+kelmarsh_2018,Kelmarsh,Ordinal logit on the facts,0.0,0.00086,-0.14285714285714288,4e-05
+kelmarsh_2018,Kelmarsh,Gradient boosting on the facts,0.0,4e-05,-0.028571428571428574,4e-05
+kelmarsh_2018,Kelmarsh,Random choice,0.16666666666666666,0.0005166666666666667,0.0,4e-05
+kelmarsh_2019,Kelmarsh,LLM rating (IT2 centroid),0.0,0.028190000000000003,0.08571428571428573,0.03672
+kelmarsh_2019,Kelmarsh,"LLM gated by Shapley, exact",0.0,0.028190000000000003,0.08571428571428573,0.03672
+kelmarsh_2019,Kelmarsh,"LLM, random removal matched to Shapley, exact",0.0,0.02819,0.2114285714285714,0.03672
+kelmarsh_2019,Kelmarsh,"LLM gated by KernelSHAP, 32 samples",0.0,0.028190000000000003,0.08571428571428573,0.03672
+kelmarsh_2019,Kelmarsh,"LLM, random removal matched to KernelSHAP, 32 samples",0.0,0.02819,0.2,0.03672
+kelmarsh_2019,Kelmarsh,LLM gated by Saliency,0.0,0.028190000000000003,0.08571428571428573,0.03672
+kelmarsh_2019,Kelmarsh,"LLM, random removal matched to Saliency",0.0,0.031844000000000004,0.04571428571428573,0.03672
+kelmarsh_2019,Kelmarsh,LLM gated by Input x gradient,0.0,0.03527,0.028571428571428574,0.03672
+kelmarsh_2019,Kelmarsh,"LLM, random removal matched to Input x gradient",0.0,0.031584799999999996,-0.002285714285714278,0.03672
+kelmarsh_2019,Kelmarsh,LLM gated by Attention,0.0,0.036890000000000006,-0.2571428571428572,0.03672
+kelmarsh_2019,Kelmarsh,"LLM, random removal matched to Attention",0.0,0.032130799999999994,0.03428571428571428,0.03672
+kelmarsh_2019,Kelmarsh,LLM gated by Self-rationale,0.0,0.028190000000000003,0.08571428571428573,0.03672
+kelmarsh_2019,Kelmarsh,"LLM, random removal matched to Self-rationale",0.0,0.02819,0.08571428571428572,0.03672
+kelmarsh_2019,Kelmarsh,Persistence,0.0,0.028190000000000003,0.48571428571428577,0.03672
+kelmarsh_2019,Kelmarsh,Own mean to date,0.0,0.03527,-0.3142857142857143,0.03672
+kelmarsh_2019,Kelmarsh,Ordinal logit on the facts,0.0,0.03672,-0.3142857142857143,0.03672
+kelmarsh_2019,Kelmarsh,Gradient boosting on the facts,0.0,0.037160000000000006,-0.3714285714285715,0.03672
+kelmarsh_2019,Kelmarsh,Random choice,0.16666666666666666,0.029038333333333336,0.0,0.03672
+kelmarsh_2020,Kelmarsh,LLM rating (IT2 centroid),0.0,0.10629,-0.8857142857142858,0.10629
+kelmarsh_2020,Kelmarsh,"LLM gated by Shapley, exact",0.0,0.10629,-0.942857142857143,0.10629
+kelmarsh_2020,Kelmarsh,"LLM, random removal matched to Shapley, exact",0.0,0.10628999999999998,-0.9245714285714286,0.10629
+kelmarsh_2020,Kelmarsh,"LLM gated by KernelSHAP, 32 samples",0.0,0.10629,-0.942857142857143,0.10629
+kelmarsh_2020,Kelmarsh,"LLM, random removal matched to KernelSHAP, 32 samples",0.0,0.10628999999999998,-0.8982857142857144,0.10629
+kelmarsh_2020,Kelmarsh,LLM gated by Saliency,0.0,0.10629,-0.8857142857142858,0.10629
+kelmarsh_2020,Kelmarsh,"LLM, random removal matched to Saliency",0.0,0.10628999999999998,-0.9074285714285715,0.10629
+kelmarsh_2020,Kelmarsh,LLM gated by Input x gradient,0.0,0.10629,-0.942857142857143,0.10629
+kelmarsh_2020,Kelmarsh,"LLM, random removal matched to Input x gradient",0.0,0.10628999999999998,-0.9028571428571429,0.10629
+kelmarsh_2020,Kelmarsh,LLM gated by Attention,0.0,0.10629,-0.8857142857142858,0.10629
+kelmarsh_2020,Kelmarsh,"LLM, random removal matched to Attention",0.0,0.10628999999999998,-0.9074285714285715,0.10629
+kelmarsh_2020,Kelmarsh,LLM gated by Self-rationale,0.0,0.10629,-0.8857142857142858,0.10629
+kelmarsh_2020,Kelmarsh,"LLM, random removal matched to Self-rationale",0.0,0.10628999999999998,-0.8857142857142858,0.10629
+kelmarsh_2020,Kelmarsh,Persistence,0.0,0.10409,-0.3714285714285715,0.10629
+kelmarsh_2020,Kelmarsh,Own mean to date,0.0,0.10409,0.2,0.10629
+kelmarsh_2020,Kelmarsh,Ordinal logit on the facts,1.0,0.0,0.028571428571428574,0.10629
+kelmarsh_2020,Kelmarsh,Gradient boosting on the facts,0.0,0.10629,-0.3142857142857143,0.10629
+kelmarsh_2020,Kelmarsh,Random choice,0.16666666666666666,0.07431833333333333,0.0,0.10629
+kelmarsh_2021,Kelmarsh,LLM rating (IT2 centroid),0.0,0.12807,-0.4285714285714286,0.12788
+kelmarsh_2021,Kelmarsh,"LLM gated by Shapley, exact",0.0,0.12807,-0.2571428571428572,0.12788
+kelmarsh_2021,Kelmarsh,"LLM, random removal matched to Shapley, exact",0.0,0.12807000000000002,-0.3931428571428572,0.12788
+kelmarsh_2021,Kelmarsh,"LLM gated by KernelSHAP, 32 samples",0.0,0.12807,-0.4285714285714286,0.12788
+kelmarsh_2021,Kelmarsh,"LLM, random removal matched to KernelSHAP, 32 samples",0.0,0.12807000000000002,-0.37714285714285706,0.12788
+kelmarsh_2021,Kelmarsh,LLM gated by Saliency,0.0,0.12807,-0.4285714285714286,0.12788
+kelmarsh_2021,Kelmarsh,"LLM, random removal matched to Saliency",0.0,0.12807000000000002,-0.27771428571428575,0.12788
+kelmarsh_2021,Kelmarsh,LLM gated by Input x gradient,0.0,0.12807,-0.48571428571428577,0.12788
+kelmarsh_2021,Kelmarsh,"LLM, random removal matched to Input x gradient",0.0,0.12807000000000002,-0.38742857142857134,0.12788
+kelmarsh_2021,Kelmarsh,LLM gated by Attention,0.0,0.12807,-0.4285714285714286,0.12788
+kelmarsh_2021,Kelmarsh,"LLM, random removal matched to Attention",0.0,0.12807000000000002,-0.4228571428571428,0.12788
+kelmarsh_2021,Kelmarsh,LLM gated by Self-rationale,0.0,0.12807,-0.4285714285714286,0.12788
+kelmarsh_2021,Kelmarsh,"LLM, random removal matched to Self-rationale",0.0,0.12807000000000002,-0.4285714285714286,0.12788
+kelmarsh_2021,Kelmarsh,Persistence,0.0,0.10102,-0.6,0.12788
+kelmarsh_2021,Kelmarsh,Own mean to date,0.0,0.10102,-0.6,0.12788
+kelmarsh_2021,Kelmarsh,Ordinal logit on the facts,0.0,0.12187999999999999,-0.14285714285714288,0.12788
+kelmarsh_2021,Kelmarsh,Gradient boosting on the facts,0.0,0.12807,-0.48571428571428577,0.12788
+kelmarsh_2021,Kelmarsh,Random choice,0.16666666666666666,0.09632833333333334,0.0,0.12788
+kelmarsh_2022,Kelmarsh,LLM rating (IT2 centroid),0.0,0.00494,-0.08571428571428573,0.00494
+kelmarsh_2022,Kelmarsh,"LLM gated by Shapley, exact",1.0,0.0,0.7714285714285715,0.00494
+kelmarsh_2022,Kelmarsh,"LLM, random removal matched to Shapley, exact",0.34,0.0023556000000000002,0.13028571428571428,0.00494
+kelmarsh_2022,Kelmarsh,"LLM gated by KernelSHAP, 32 samples",1.0,0.0,0.7714285714285715,0.00494
+kelmarsh_2022,Kelmarsh,"LLM, random removal matched to KernelSHAP, 32 samples",0.36,0.0018798000000000003,0.22628571428571426,0.00494
+kelmarsh_2022,Kelmarsh,LLM gated by Saliency,0.0,0.00225,0.08571428571428573,0.00494
+kelmarsh_2022,Kelmarsh,"LLM, random removal matched to Saliency",0.0,0.004709799999999999,-0.36914285714285716,0.00494
+kelmarsh_2022,Kelmarsh,LLM gated by Input x gradient,0.0,0.00494,0.028571428571428574,0.00494
+kelmarsh_2022,Kelmarsh,"LLM, random removal matched to Input x gradient",0.0,0.0040242,0.12000000000000002,0.00494
+kelmarsh_2022,Kelmarsh,LLM gated by Attention,0.0,0.00225,0.3142857142857143,0.00494
+kelmarsh_2022,Kelmarsh,"LLM, random removal matched to Attention",0.0,0.0028837999999999997,0.050285714285714274,0.00494
+kelmarsh_2022,Kelmarsh,LLM gated by Self-rationale,0.0,0.00494,-0.08571428571428573,0.00494
+kelmarsh_2022,Kelmarsh,"LLM, random removal matched to Self-rationale",0.0,0.00494,-0.08571428571428572,0.00494
+kelmarsh_2022,Kelmarsh,Persistence,0.0,0.00225,0.08571428571428573,0.00494
+kelmarsh_2022,Kelmarsh,Own mean to date,0.0,0.00359,0.2,0.00494
+kelmarsh_2022,Kelmarsh,Ordinal logit on the facts,0.0,0.00494,0.08571428571428573,0.00494
+kelmarsh_2022,Kelmarsh,Gradient boosting on the facts,0.0,0.00494,0.3714285714285715,0.00494
+kelmarsh_2022,Kelmarsh,Random choice,0.16666666666666666,0.0030450000000000004,0.0,0.00494
+kelmarsh_2023,Kelmarsh,LLM rating (IT2 centroid),0.0,0.052910000000000006,0.6571428571428573,0.0631
+kelmarsh_2023,Kelmarsh,"LLM gated by Shapley, exact",0.0,0.052910000000000006,0.6571428571428573,0.0631
+kelmarsh_2023,Kelmarsh,"LLM, random removal matched to Shapley, exact",0.0,0.05290999999999999,0.6194285714285716,0.0631
+kelmarsh_2023,Kelmarsh,"LLM gated by KernelSHAP, 32 samples",0.0,0.052910000000000006,0.6571428571428573,0.0631
+kelmarsh_2023,Kelmarsh,"LLM, random removal matched to KernelSHAP, 32 samples",0.0,0.05290999999999999,0.6411428571428572,0.0631
+kelmarsh_2023,Kelmarsh,LLM gated by Saliency,0.0,0.052910000000000006,0.3714285714285715,0.0631
+kelmarsh_2023,Kelmarsh,"LLM, random removal matched to Saliency",0.0,0.05290999999999999,0.5268571428571429,0.0631
+kelmarsh_2023,Kelmarsh,LLM gated by Input x gradient,0.0,0.052910000000000006,0.6,0.0631
+kelmarsh_2023,Kelmarsh,"LLM, random removal matched to Input x gradient",0.0,0.05290999999999999,0.6354285714285716,0.0631
+kelmarsh_2023,Kelmarsh,LLM gated by Attention,0.0,0.052910000000000006,0.6,0.0631
+kelmarsh_2023,Kelmarsh,"LLM, random removal matched to Attention",0.0,0.05290999999999999,0.5314285714285715,0.0631
+kelmarsh_2023,Kelmarsh,LLM gated by Self-rationale,0.0,0.052910000000000006,0.6571428571428573,0.0631
+kelmarsh_2023,Kelmarsh,"LLM, random removal matched to Self-rationale",0.0,0.05290999999999999,0.6571428571428574,0.0631
+kelmarsh_2023,Kelmarsh,Persistence,0.0,0.052910000000000006,-0.2,0.0631
+kelmarsh_2023,Kelmarsh,Own mean to date,0.0,0.005760000000000001,0.8285714285714287,0.0631
+kelmarsh_2023,Kelmarsh,Ordinal logit on the facts,0.0,0.052910000000000006,0.3142857142857143,0.0631
+kelmarsh_2023,Kelmarsh,Gradient boosting on the facts,1.0,0.0,0.2571428571428572,0.0631
+kelmarsh_2023,Kelmarsh,Random choice,0.16666666666666666,0.03943833333333333,0.0,0.0631

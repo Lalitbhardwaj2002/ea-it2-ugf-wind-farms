@@ -1,0 +1,6 @@
+numpy
+scipy
+pandas>=2.2
+scikit-learn
+matplotlib
+tabulate

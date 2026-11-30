@@ -1,0 +1,694 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:01<07:39,  1.16s/it]Loading weights:  26%|██▌       | 102/398 [00:01<00:02, 102.74it/s]Loading weights:  34%|███▍      | 136/398 [00:01<00:02, 99.28it/s] Loading weights:  40%|███▉      | 159/398 [00:01<00:02, 100.62it/s]Loading weights:  44%|████▍     | 177/398 [00:02<00:02, 107.31it/s]Loading weights:  49%|████▊     | 194/398 [00:02<00:02, 95.09it/s] Loading weights:  52%|█████▏    | 208/398 [00:02<00:01, 97.50it/s]Loading weights:  56%|█████▌    | 221/398 [00:02<00:01, 92.03it/s]Loading weights:  58%|█████▊    | 232/398 [00:02<00:01, 89.14it/s]Loading weights:  61%|██████    | 242/398 [00:02<00:01, 86.29it/s]Loading weights:  63%|██████▎   | 252/398 [00:02<00:01, 86.82it/s]Loading weights:  66%|██████▌   | 262/398 [00:03<00:01, 85.52it/s]Loading weights:  68%|██████▊   | 271/398 [00:03<00:01, 79.59it/s]Loading weights:  70%|███████   | 280/398 [00:03<00:01, 72.48it/s]Loading weights:  75%|███████▌  | 300/398 [00:03<00:01, 89.00it/s]Loading weights:  78%|███████▊  | 309/398 [00:03<00:01, 88.68it/s]Loading weights:  80%|███████▉  | 318/398 [00:03<00:00, 80.73it/s]Loading weights:  83%|████████▎ | 330/398 [00:03<00:00, 86.84it/s]Loading weights:  85%|████████▌ | 339/398 [00:04<00:00, 74.84it/s]Loading weights:  87%|████████▋ | 347/398 [00:04<00:00, 73.49it/s]Loading weights:  89%|████████▉ | 355/398 [00:04<00:00, 61.20it/s]Loading weights:  92%|█████████▏| 366/398 [00:04<00:00, 71.41it/s]Loading weights:  95%|█████████▍| 377/398 [00:04<00:00, 72.78it/s]Loading weights:  97%|█████████▋| 388/398 [00:04<00:00, 75.10it/s]Loading weights: 100%|██████████| 398/398 [00:04<00:00, 82.54it/s]
+Using 6 methods that passed the pre-flight check: saliency, input_x_gradient, attention, kernelshap_exact, kernelshap_budget, self_rationale
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T01|1  h*=0.77  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T02|0  h*=0.26  E=0.43  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T02|2  h*=0.26  E=0.38  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T03|1  h*=0.92  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T04|0  h*=0.93  E=0.49  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T04|2  h*=0.93  E=0.25  ans=B  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T05|1  h*=0.86  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T06|0  h*=0.55  E=0.46  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T06|2  h*=0.55  E=0.56  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T07|1  h*=0.89  E=0.65  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T08|0  h*=0.67  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T08|2  h*=0.67  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T09|1  h*=0.12  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T10|0  h*=0.14  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T10|2  h*=0.14  E=0.45  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T11|1  h*=0.92  E=0.51  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T12|0  h*=0.49  E=0.57  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T12|2  h*=0.49  E=0.51  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T13|1  h*=0.15  E=0.40  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T14|0  h*=0.84  E=0.51  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T14|2  h*=0.84  E=0.66  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T15|1  h*=0.06  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T16|0  h*=0.03  E=0.53  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T16|2  h*=0.03  E=0.51  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T17|1  h*=0.02  E=0.22  ans=B  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T18|0  h*=0.41  E=0.49  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T18|2  h*=0.41  E=0.44  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T19|1  h*=0.70  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T20|0  h*=0.79  E=0.60  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T20|2  h*=0.79  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2016|T21|1  h*=0.95  E=0.62  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T01|0  h*=0.08  E=0.39  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T01|2  h*=0.08  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T02|1  h*=0.43  E=0.32  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T03|0  h*=0.17  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T03|2  h*=0.17  E=0.41  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T04|1  h*=0.44  E=0.42  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T05|0  h*=0.42  E=0.54  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T05|2  h*=0.42  E=0.45  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T06|1  h*=0.53  E=0.54  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T07|0  h*=0.34  E=0.61  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T07|2  h*=0.34  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T08|1  h*=0.49  E=0.35  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T09|0  h*=0.65  E=0.41  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T09|2  h*=0.65  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T10|1  h*=0.96  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T11|0  h*=0.11  E=0.42  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T11|2  h*=0.11  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T12|1  h*=0.07  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T13|0  h*=0.69  E=0.46  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T13|2  h*=0.69  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T14|1  h*=0.98  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T15|0  h*=0.33  E=0.58  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T15|2  h*=0.33  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T16|1  h*=0.86  E=0.31  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T17|0  h*=0.50  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T17|2  h*=0.50  E=0.23  ans=B  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T18|1  h*=0.73  E=0.57  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T19|0  h*=0.46  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T19|2  h*=0.46  E=0.48  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T20|1  h*=0.58  E=0.49  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T21|0  h*=0.83  E=0.39  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2017|T21|2  h*=0.83  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T01|1  h*=0.16  E=0.35  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T02|0  h*=0.93  E=0.53  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T02|2  h*=0.93  E=0.31  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T03|1  h*=0.59  E=0.31  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T04|0  h*=0.71  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T04|2  h*=0.71  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T05|1  h*=0.97  E=0.48  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T06|0  h*=0.23  E=0.35  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T06|2  h*=0.23  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T07|1  h*=0.48  E=0.31  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T08|0  h*=0.13  E=0.40  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T08|2  h*=0.13  E=0.35  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T09|1  h*=0.99  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T10|0  h*=0.97  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T10|2  h*=0.97  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T11|1  h*=0.74  E=0.30  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T12|0  h*=0.98  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T12|2  h*=0.98  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T13|1  h*=0.83  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T14|0  h*=0.68  E=0.38  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T14|2  h*=0.68  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T15|1  h*=0.04  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T16|0  h*=0.87  E=0.52  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T16|2  h*=0.87  E=0.36  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T17|1  h*=0.25  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T18|0  h*=0.52  E=0.52  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T18|2  h*=0.52  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T19|1  h*=0.72  E=0.49  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T20|0  h*=0.73  E=0.35  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T20|2  h*=0.73  E=0.64  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2018|T21|1  h*=0.55  E=0.49  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T01|0  h*=1.00  E=0.46  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T01|2  h*=1.00  E=0.50  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T02|1  h*=0.20  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T03|0  h*=0.36  E=0.40  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T03|2  h*=0.36  E=0.31  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T04|1  h*=0.85  E=0.51  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T05|0  h*=0.71  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T05|2  h*=0.71  E=0.49  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T06|1  h*=0.21  E=0.24  ans=B  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T07|0  h*=0.91  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T07|2  h*=0.91  E=0.26  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T08|1  h*=0.19  E=0.36  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T09|0  h*=0.25  E=0.46  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T09|2  h*=0.25  E=0.49  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T10|1  h*=0.95  E=0.44  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T11|0  h*=0.19  E=0.38  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T11|2  h*=0.19  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T12|1  h*=0.61  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T13|0  h*=0.38  E=0.49  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T13|2  h*=0.38  E=0.39  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T14|1  h*=0.89  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T15|0  h*=0.32  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T15|2  h*=0.32  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T16|1  h*=0.64  E=0.42  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T17|0  h*=0.06  E=0.45  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T17|2  h*=0.06  E=0.48  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T18|1  h*=0.79  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T19|0  h*=0.45  E=0.35  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T19|2  h*=0.45  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T20|1  h*=0.81  E=0.66  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T21|0  h*=0.99  E=0.51  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2019|T21|2  h*=0.99  E=0.47  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T01|1  h*=0.35  E=0.58  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T02|0  h*=0.69  E=0.55  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T02|2  h*=0.69  E=0.24  ans=B  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T03|1  h*=0.60  E=0.66  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T04|0  h*=0.02  E=0.59  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T04|2  h*=0.02  E=0.41  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T05|1  h*=0.38  E=0.35  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T06|0  h*=0.01  E=0.47  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T06|2  h*=0.01  E=0.32  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T07|1  h*=0.68  E=0.35  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T08|0  h*=0.05  E=0.55  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T08|2  h*=0.05  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T09|1  h*=0.84  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T10|0  h*=0.29  E=0.41  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T10|2  h*=0.29  E=0.48  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T11|1  h*=0.33  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T12|0  h*=0.63  E=0.62  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T12|2  h*=0.63  E=0.55  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T13|1  h*=0.89  E=0.37  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T14|0  h*=0.82  E=0.57  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T14|2  h*=0.82  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T15|1  h*=0.76  E=0.32  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T16|0  h*=0.47  E=0.44  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T16|2  h*=0.47  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T17|1  h*=0.63  E=0.31  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T18|0  h*=0.51  E=0.41  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T18|2  h*=0.51  E=0.51  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T19|1  h*=0.10  E=0.47  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T20|0  h*=0.58  E=0.65  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T20|2  h*=0.58  E=0.67  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2020|T21|1  h*=0.40  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T01|0  h*=0.08  E=0.48  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T01|2  h*=0.08  E=0.66  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T02|1  h*=0.10  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T03|0  h*=0.31  E=0.42  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T03|2  h*=0.31  E=0.35  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T04|1  h*=0.88  E=0.30  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T05|0  h*=0.04  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T05|2  h*=0.04  E=0.53  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T06|1  h*=0.01  E=0.23  ans=B  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T07|0  h*=0.12  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T07|2  h*=0.12  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T08|1  h*=0.24  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T09|0  h*=0.75  E=0.66  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T09|2  h*=0.75  E=0.40  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T10|1  h*=0.81  E=0.53  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T11|0  h*=0.91  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T11|2  h*=0.91  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T12|1  h*=0.66  E=0.54  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T13|0  h*=0.17  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T13|2  h*=0.17  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T14|1  h*=0.96  E=0.51  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T15|0  h*=0.13  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T15|2  h*=0.13  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T16|1  h*=0.67  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T17|0  h*=0.11  E=0.54  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T17|2  h*=0.11  E=0.40  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T18|1  h*=0.35  E=0.29  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T19|0  h*=0.61  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T19|2  h*=0.61  E=0.28  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T20|1  h*=0.27  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T21|0  h*=0.34  E=0.46  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2021|T21|2  h*=0.34  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T01|1  h*=0.42  E=0.32  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T02|0  h*=0.21  E=0.65  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T02|2  h*=0.21  E=0.35  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T03|1  h*=0.53  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T04|0  h*=0.70  E=0.41  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T04|2  h*=0.70  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T05|1  h*=0.16  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T06|0  h*=0.23  E=0.60  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T06|2  h*=0.23  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T07|1  h*=0.80  E=0.32  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T08|0  h*=0.32  E=0.41  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T08|2  h*=0.32  E=0.42  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T09|1  h*=0.40  E=0.35  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T10|0  h*=0.30  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T10|2  h*=0.30  E=0.32  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T11|1  h*=0.48  E=0.58  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T12|0  h*=0.30  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T12|2  h*=0.30  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T13|1  h*=0.60  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T14|0  h*=0.31  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T14|2  h*=0.31  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T15|1  h*=0.18  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T16|0  h*=0.40  E=0.39  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T16|2  h*=0.40  E=0.37  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T17|1  h*=0.14  E=0.40  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T18|0  h*=0.56  E=0.48  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T18|2  h*=0.56  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T19|1  h*=0.22  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T20|0  h*=0.24  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T20|2  h*=0.24  E=0.24  ans=B  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2022|T21|1  h*=0.20  E=0.45  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T01|0  h*=0.80  E=0.37  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T01|2  h*=0.80  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T02|1  h*=0.22  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T03|0  h*=0.26  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T03|2  h*=0.26  E=0.44  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T04|1  h*=0.87  E=0.36  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T05|0  h*=0.07  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T05|2  h*=0.07  E=0.27  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T06|1  h*=0.77  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T07|0  h*=0.94  E=0.48  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T07|2  h*=0.94  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T08|1  h*=0.66  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T09|0  h*=0.65  E=0.43  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T09|2  h*=0.65  E=0.36  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T10|1  h*=0.54  E=0.54  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T11|0  h*=0.28  E=0.35  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T11|2  h*=0.28  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T12|1  h*=0.78  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T13|0  h*=0.05  E=0.56  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T13|2  h*=0.05  E=0.54  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T14|1  h*=0.62  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T15|0  h*=0.75  E=0.47  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T15|2  h*=0.75  E=0.31  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T16|1  h*=0.76  E=0.66  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T17|0  h*=0.37  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T17|2  h*=0.37  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T18|1  h*=0.39  E=0.48  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T19|0  h*=0.78  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T19|2  h*=0.78  E=0.42  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T20|1  h*=0.43  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T21|0  h*=0.03  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2023|T21|2  h*=0.03  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T01|1  h*=0.37  E=0.47  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T02|0  h*=0.29  E=0.32  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T02|2  h*=0.29  E=0.23  ans=B  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T03|1  h*=0.15  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T04|0  h*=0.51  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T04|2  h*=0.51  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T05|1  h*=0.45  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T06|0  h*=0.46  E=0.37  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T06|2  h*=0.46  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T07|1  h*=0.56  E=0.42  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T08|0  h*=0.39  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T08|2  h*=0.39  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T09|1  h*=0.57  E=0.66  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T10|0  h*=0.51  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T10|2  h*=0.51  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T11|1  h*=0.90  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T12|0  h*=0.47  E=0.35  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T12|2  h*=0.47  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T13|1  h*=0.74  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T14|0  h*=0.09  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T14|2  h*=0.09  E=0.37  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T15|1  h*=0.59  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T16|0  h*=0.52  E=0.35  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T16|2  h*=0.52  E=0.55  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T17|1  h*=0.62  E=0.48  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T18|0  h*=0.28  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T18|2  h*=0.28  E=0.48  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T19|1  h*=0.57  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T20|0  h*=0.94  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T20|2  h*=0.94  E=0.59  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+hill_of_towie_2024|T21|1  h*=0.85  E=0.32  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2017|KWF1|0  h*=0.57  E=0.49  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2017|KWF1|2  h*=0.57  E=0.41  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2017|KWF2|1  h*=0.88  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2017|KWF3|0  h*=0.55  E=0.58  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2017|KWF3|2  h*=0.55  E=0.35  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2017|KWF4|1  h*=0.52  E=0.53  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2017|KWF5|0  h*=0.33  E=0.48  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2017|KWF5|2  h*=0.33  E=0.38  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2017|KWF6|1  h*=0.38  E=0.30  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2018|KWF1|0  h*=0.71  E=0.45  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2018|KWF1|2  h*=0.71  E=0.47  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2018|KWF2|1  h*=0.93  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2018|KWF3|0  h*=0.50  E=0.46  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2018|KWF3|2  h*=0.50  E=0.46  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2018|KWF4|1  h*=0.83  E=0.51  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2018|KWF5|0  h*=0.67  E=0.36  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2018|KWF5|2  h*=0.67  E=0.45  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2018|KWF6|1  h*=0.43  E=0.55  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2019|KWF1|0  h*=0.86  E=0.49  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2019|KWF1|2  h*=0.86  E=0.66  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2019|KWF2|1  h*=0.95  E=0.49  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2019|KWF3|0  h*=0.19  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2019|KWF3|2  h*=0.19  E=0.49  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2019|KWF4|1  h*=0.60  E=0.52  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2019|KWF5|0  h*=0.79  E=0.56  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2019|KWF5|2  h*=0.79  E=0.37  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2019|KWF6|1  h*=0.48  E=0.40  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2020|KWF1|0  h*=0.40  E=0.48  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2020|KWF1|2  h*=0.40  E=0.49  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2020|KWF2|1  h*=0.98  E=0.38  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2020|KWF3|0  h*=0.64  E=0.51  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2020|KWF3|2  h*=0.64  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2020|KWF4|1  h*=1.00  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2020|KWF5|0  h*=0.07  E=0.51  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2020|KWF5|2  h*=0.07  E=0.56  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2020|KWF6|1  h*=0.05  E=0.59  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2021|KWF1|0  h*=0.21  E=0.55  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2021|KWF1|2  h*=0.21  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2021|KWF2|1  h*=0.14  E=0.51  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2021|KWF3|0  h*=0.45  E=0.47  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2021|KWF3|2  h*=0.45  E=0.38  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2021|KWF4|1  h*=0.02  E=0.56  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2021|KWF5|0  h*=0.36  E=0.42  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2021|KWF5|2  h*=0.36  E=0.26  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2021|KWF6|1  h*=0.17  E=0.64  ans=E  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2022|KWF1|0  h*=0.90  E=0.45  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2022|KWF1|2  h*=0.90  E=0.32  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2022|KWF2|1  h*=0.74  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2022|KWF3|0  h*=0.62  E=0.49  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2022|KWF3|2  h*=0.62  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2022|KWF4|1  h*=0.76  E=0.27  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2022|KWF5|0  h*=0.26  E=0.34  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2022|KWF5|2  h*=0.26  E=0.29  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2022|KWF6|1  h*=0.31  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2023|KWF1|0  h*=0.69  E=0.46  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2023|KWF1|2  h*=0.69  E=0.30  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2023|KWF2|1  h*=0.81  E=0.50  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2023|KWF3|0  h*=0.24  E=0.53  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2023|KWF3|2  h*=0.24  E=0.37  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2023|KWF4|1  h*=0.12  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2023|KWF5|0  h*=0.29  E=0.33  ans=C  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2023|KWF5|2  h*=0.29  E=0.15  ans=B  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2023|KWF6|1  h*=0.10  E=0.52  ans=D  cov=1.00
