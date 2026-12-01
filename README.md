@@ -12,6 +12,8 @@ availability. Explanations widen the bands (by the share of attribution on irrel
 every such use is compared with a control of the same width or size. Settings are fitted on the Hill of Towie development years
 (outcomes 2017-2021) and frozen for its test years (2022-2025) and for Kelmarsh (2018-2024).
 
+Archived on Zenodo: [doi:10.5281/zenodo.24710245](https://doi.org/10.5281/zenodo.24710245) (all versions).
+
 ## Contents
 
 | Path | What it is |

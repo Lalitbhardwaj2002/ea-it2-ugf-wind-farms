@@ -3,6 +3,7 @@ message: "If you use this code or data, please cite it as below."
 title: "Code and data: explanations of language-model health ratings and interval type-2 availability bands on two wind farms (Hill of Towie and Kelmarsh)"
 type: software
 version: 1.0.0
+doi: "10.5281/zenodo.24710245"
 date-released: "2026-12-01"
 license: MIT
 authors:
