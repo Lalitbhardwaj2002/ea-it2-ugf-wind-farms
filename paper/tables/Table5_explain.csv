@@ -1,0 +1,29 @@
+Method,Faithfulness gain,Plausibility,Stability τ,Time (s)
+Qwen3-4B,,,,
+"Shapley, exact",0.092 (0.085 to 0.098),0.948,0.54,53.2
+"KernelSHAP, 32 subsets",0.081 (0.075 to 0.087),0.920,0.36,8.2
+Saliency,0.017 (0.012 to 0.021),0.986,0.39,0.8
+Input × gradient,0.007 (0.003 to 0.010),0.930,0.15,0.8
+Attention,−0.001 (−0.004 to 0.002),0.841,0.16,2.0
+Self-rationale,0.072 (0.067 to 0.078),0.904,0.61,0.6
+Deletion,0.083 (0.079 to 0.087),0.872,0.09,–
+Phi-3.5-mini,,,,
+"Shapley, exact",0.056 (0.051 to 0.062),0.952,0.43,53.5
+"KernelSHAP, 32 subsets",0.045 (0.040 to 0.050),0.917,0.27,8.1
+Saliency,0.037 (0.032 to 0.042),0.986,0.43,0.8
+Input × gradient,0.018 (0.015 to 0.022),0.927,0.15,0.8
+Attention,0.010 (0.007 to 0.013),0.880,0.30,1.9
+Self-rationale,0.030 (0.025 to 0.036),0.908,0.48,0.6
+Deletion,0.059 (0.056 to 0.063),0.859,0.05,–
+Granite-3.3-2B,,,,
+"Shapley, exact",0.050 (0.045 to 0.054),0.816,0.42,41.9
+"KernelSHAP, 32 subsets",0.037 (0.032 to 0.042),0.808,0.21,6.4
+Saliency,0.031 (0.026 to 0.036),0.993,0.45,0.7
+Input × gradient,0.027 (0.023 to 0.032),0.932,0.15,0.7
+Attention,0.018 (0.013 to 0.023),0.867,0.34,2.5
+Self-rationale,0.027 (0.022 to 0.031),0.871,0.10,1.4
+Deletion,0.087 (0.082 to 0.092),0.885,0.14,–
+Qwen3-8B (4-bit),,,,
+"KernelSHAP, 32 subsets",0.064 (0.054 to 0.075),0.886,0.23,13.4
+Self-rationale,0.067 (0.057 to 0.077),0.900,0.66,1.0
+Deletion,0.105 (0.097 to 0.114),0.871,0.10,–

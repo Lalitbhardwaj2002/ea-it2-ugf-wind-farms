@@ -1,0 +1,13 @@
+subset,comparison,explainer,mean difference,plant-years better,plant-years worse,n
+HoT development,it2_xai minus it2_const,"KernelSHAP, 32 samples",7.54331067671643e-06,0,1,5
+HoT development,it2_xai minus it2_const,Self-rationale,-7.549516567451064e-16,0,0,5
+HoT development,it2_screen minus it2_screen_rand,"KernelSHAP, 32 samples",9.712115136722224e-05,3,2,5
+HoT development,it2_screen minus it2_screen_rand,Self-rationale,0.0,0,0,5
+HoT test,it2_xai minus it2_const,"KernelSHAP, 32 samples",7.036049250536136e-06,1,1,4
+HoT test,it2_xai minus it2_const,Self-rationale,1.1657341758564144e-15,0,0,4
+HoT test,it2_screen minus it2_screen_rand,"KernelSHAP, 32 samples",-0.0017690333660387867,2,2,4
+HoT test,it2_screen minus it2_screen_rand,Self-rationale,0.0,0,0,4
+Kelmarsh,it2_xai minus it2_const,"KernelSHAP, 32 samples",-0.0001549928957290828,3,2,7
+Kelmarsh,it2_xai minus it2_const,Self-rationale,6.597896832058073e-15,0,0,7
+Kelmarsh,it2_screen minus it2_screen_rand,"KernelSHAP, 32 samples",0.004984248615058605,3,4,7
+Kelmarsh,it2_screen minus it2_screen_rand,Self-rationale,0.0,0,0,7

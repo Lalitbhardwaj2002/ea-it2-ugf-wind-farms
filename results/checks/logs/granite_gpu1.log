@@ -1,0 +1,347 @@
+Loading weights:   0%|          | 0/362 [00:00<?, ?it/s]Loading weights:   0%|          | 1/362 [00:00<02:01,  2.97it/s]Loading weights:   6%|▌         | 21/362 [00:00<00:10, 34.08it/s]Loading weights:   8%|▊         | 30/362 [00:01<00:10, 31.11it/s]Loading weights:   9%|▉         | 34/362 [00:01<00:10, 30.64it/s]Loading weights:  11%|█         | 39/362 [00:01<00:14, 22.66it/s]Loading weights:  13%|█▎        | 48/362 [00:02<00:14, 20.95it/s]Loading weights:  16%|█▌        | 57/362 [00:02<00:15, 19.75it/s]Loading weights:  18%|█▊        | 66/362 [00:03<00:15, 19.24it/s]Loading weights:  21%|██        | 75/362 [00:03<00:14, 19.95it/s]Loading weights:  22%|██▏       | 78/362 [00:03<00:13, 20.61it/s]Loading weights:  23%|██▎       | 84/362 [00:03<00:15, 18.53it/s]Loading weights:  26%|██▌       | 95/362 [00:04<00:09, 28.43it/s]Loading weights:  31%|███       | 112/362 [00:04<00:05, 46.38it/s]Loading weights:  34%|███▎      | 122/362 [00:04<00:04, 54.53it/s]Loading weights:  38%|███▊      | 138/362 [00:04<00:03, 71.13it/s]Loading weights:  41%|████      | 149/362 [00:04<00:02, 77.10it/s]Loading weights:  46%|████▌     | 166/362 [00:04<00:02, 93.82it/s]Loading weights:  51%|█████     | 183/362 [00:04<00:01, 104.35it/s]Loading weights:  56%|█████▌    | 201/362 [00:04<00:01, 108.59it/s]Loading weights:  60%|██████    | 219/362 [00:05<00:01, 120.48it/s]Loading weights:  64%|██████▍   | 232/362 [00:05<00:01, 111.95it/s]Loading weights:  68%|██████▊   | 246/362 [00:05<00:01, 115.09it/s]Loading weights:  73%|███████▎  | 264/362 [00:05<00:00, 120.18it/s]Loading weights:  78%|███████▊  | 282/362 [00:05<00:00, 124.75it/s]Loading weights:  83%|████████▎ | 300/362 [00:05<00:00, 126.58it/s]Loading weights:  86%|████████▋ | 313/362 [00:05<00:00, 118.90it/s]Loading weights:  90%|█████████ | 327/362 [00:05<00:00, 121.75it/s]Loading weights:  95%|█████████▌| 345/362 [00:06<00:00, 126.80it/s]Loading weights: 100%|██████████| 362/362 [00:06<00:00, 58.82it/s] 
+hill_of_towie_2016|T01|1  E=0.2130  twin=0.2021  neutral=0.2071
+hill_of_towie_2016|T02|0  E=0.4640  twin=0.3344  neutral=0.4646
+hill_of_towie_2016|T02|2  E=0.1737
+hill_of_towie_2016|T03|1  E=0.1891  twin=0.1808  neutral=0.1895
+hill_of_towie_2016|T04|0  E=0.2110
+hill_of_towie_2016|T04|2  E=0.1893  twin=0.1818  neutral=0.1920
+hill_of_towie_2016|T05|1  E=0.2047  twin=0.1695  neutral=0.1820
+hill_of_towie_2016|T06|0  E=0.4176  twin=0.2788  neutral=0.2648
+hill_of_towie_2016|T06|2  E=0.2594
+hill_of_towie_2016|T07|1  E=0.1839
+hill_of_towie_2016|T08|0  E=0.2428  twin=0.4914  neutral=0.1945
+hill_of_towie_2016|T08|2  E=0.1728  twin=0.1641  neutral=0.1714
+hill_of_towie_2016|T09|1  E=0.2151  twin=0.2063  neutral=0.1995
+hill_of_towie_2016|T10|0  E=0.3856
+hill_of_towie_2016|T10|2  E=0.1944  twin=0.1869  neutral=0.1794
+hill_of_towie_2016|T11|1  E=0.1971  twin=0.1867  neutral=0.2403
+hill_of_towie_2016|T12|0  E=0.2073  twin=0.3518  neutral=0.2251
+hill_of_towie_2016|T12|2  E=0.2545  twin=0.1851  neutral=0.2105
+hill_of_towie_2016|T13|1  E=0.2438
+hill_of_towie_2016|T14|0  E=0.2338
+hill_of_towie_2016|T14|2  E=0.2759  twin=0.2351  neutral=0.1904
+hill_of_towie_2016|T15|1  E=0.1987  twin=0.3222  neutral=0.2030
+hill_of_towie_2016|T16|0  E=0.1980  twin=0.2316  neutral=0.1819
+hill_of_towie_2016|T16|2  E=0.2298
+hill_of_towie_2016|T17|1  E=0.1883
+hill_of_towie_2016|T18|0  E=0.3433
+hill_of_towie_2016|T18|2  E=0.1658  twin=0.1632  neutral=0.1665
+hill_of_towie_2016|T19|1  E=0.2219
+hill_of_towie_2016|T20|0  E=0.4651
+hill_of_towie_2016|T20|2  E=0.1778  twin=0.1718  neutral=0.1766
+hill_of_towie_2016|T21|1  E=0.2450  twin=0.2018  neutral=0.1930
+hill_of_towie_2017|T01|0  E=0.1870  twin=0.1922  neutral=0.1879
+hill_of_towie_2017|T01|2  E=0.1782
+hill_of_towie_2017|T02|1  E=0.2559  twin=0.2444  neutral=0.2234
+hill_of_towie_2017|T03|0  E=0.2405  twin=0.2178  neutral=0.2142
+hill_of_towie_2017|T03|2  E=0.1947
+hill_of_towie_2017|T04|1  E=0.4387  twin=0.1680  neutral=0.2067
+hill_of_towie_2017|T05|0  E=0.4756
+hill_of_towie_2017|T05|2  E=0.3653  twin=0.2030  neutral=0.2486
+hill_of_towie_2017|T06|1  E=0.2182  twin=0.1773  neutral=0.2079
+hill_of_towie_2017|T07|0  E=0.1908
+hill_of_towie_2017|T07|2  E=0.2192  twin=0.1881  neutral=0.1812
+hill_of_towie_2017|T08|1  E=0.3503
+hill_of_towie_2017|T09|0  E=0.2151
+hill_of_towie_2017|T09|2  E=0.1853  twin=0.1791  neutral=0.1850
+hill_of_towie_2017|T10|1  E=0.2971  twin=0.2097  neutral=0.2019
+hill_of_towie_2017|T11|0  E=0.2058  twin=0.1824  neutral=0.2163
+hill_of_towie_2017|T11|2  E=0.1796  twin=0.1748  neutral=0.1668
+hill_of_towie_2017|T12|1  E=0.2108  twin=0.1691  neutral=0.1816
+hill_of_towie_2017|T13|0  E=0.2336  twin=0.1933  neutral=0.2111
+hill_of_towie_2017|T13|2  E=0.1804
+hill_of_towie_2017|T14|1  E=0.2031  twin=0.1876  neutral=0.1873
+hill_of_towie_2017|T15|0  E=0.1982  twin=0.2819  neutral=0.2053
+hill_of_towie_2017|T15|2  E=0.1900
+hill_of_towie_2017|T16|1  E=0.1568  twin=0.1173  neutral=0.1534
+hill_of_towie_2017|T17|0  E=0.2007  twin=0.1849  neutral=0.1947
+hill_of_towie_2017|T17|2  E=0.1625  twin=0.1457  neutral=0.1025
+hill_of_towie_2017|T18|1  E=0.2282
+hill_of_towie_2017|T19|0  E=0.4651  twin=0.2997  neutral=0.4365
+hill_of_towie_2017|T19|2  E=0.2165
+hill_of_towie_2017|T20|1  E=0.3751
+hill_of_towie_2017|T21|0  E=0.2953  twin=0.3456  neutral=0.2281
+hill_of_towie_2017|T21|2  E=0.1959
+hill_of_towie_2018|T01|1  E=0.1825  twin=0.0545  neutral=0.1913
+hill_of_towie_2018|T02|0  E=0.2352  twin=0.2170  neutral=0.2249
+hill_of_towie_2018|T02|2  E=0.2311  twin=0.1814  neutral=0.1814
+hill_of_towie_2018|T03|1  E=0.1828
+hill_of_towie_2018|T04|0  E=0.2313  twin=0.2111  neutral=0.2287
+hill_of_towie_2018|T04|2  E=0.1851  twin=0.1834  neutral=0.1794
+hill_of_towie_2018|T05|1  E=0.2028
+hill_of_towie_2018|T06|0  E=0.2112
+hill_of_towie_2018|T06|2  E=0.1805  twin=0.1783  neutral=0.1823
+hill_of_towie_2018|T07|1  E=0.2425  twin=0.1957  neutral=0.2205
+hill_of_towie_2018|T08|0  E=0.2240
+hill_of_towie_2018|T08|2  E=0.1951  twin=0.1962  neutral=0.1985
+hill_of_towie_2018|T09|1  E=0.2085
+hill_of_towie_2018|T10|0  E=0.2611  twin=0.3251  neutral=0.2887
+hill_of_towie_2018|T10|2  E=0.1624  twin=0.0690  neutral=0.1104
+hill_of_towie_2018|T11|1  E=0.1550  twin=0.1619  neutral=0.1644
+hill_of_towie_2018|T12|0  E=0.2037  twin=0.1998  neutral=0.1953
+hill_of_towie_2018|T12|2  E=0.1826  twin=0.1831  neutral=0.1730
+hill_of_towie_2018|T13|1  E=0.1867
+hill_of_towie_2018|T14|0  E=0.2525  twin=0.2101  neutral=0.2524
+hill_of_towie_2018|T14|2  E=0.2131
+hill_of_towie_2018|T15|1  E=0.2725
+hill_of_towie_2018|T16|0  E=0.2058  twin=0.1879  neutral=0.1939
+hill_of_towie_2018|T16|2  E=0.1891
+hill_of_towie_2018|T17|1  E=0.3251
+hill_of_towie_2018|T18|0  E=0.2120
+hill_of_towie_2018|T18|2  E=0.1895  twin=0.1770  neutral=0.1885
+hill_of_towie_2018|T19|1  E=0.1960  twin=0.2088  neutral=0.2044
+hill_of_towie_2018|T20|0  E=0.4588  twin=0.4416  neutral=0.4283
+hill_of_towie_2018|T20|2  E=0.1451  twin=0.1750  neutral=0.1425
+hill_of_towie_2018|T21|1  E=0.1885  twin=0.1679  neutral=0.1737
+hill_of_towie_2019|T01|0  E=0.2024  twin=0.2406  neutral=0.2259
+hill_of_towie_2019|T01|2  E=0.1833
+hill_of_towie_2019|T02|1  E=0.2085
+hill_of_towie_2019|T03|0  E=0.2060
+hill_of_towie_2019|T03|2  E=0.1670  twin=0.1696  neutral=0.1712
+hill_of_towie_2019|T04|1  E=0.2730  twin=0.2000  neutral=0.1923
+hill_of_towie_2019|T05|0  E=0.1964  twin=0.4735  neutral=0.1853
+hill_of_towie_2019|T05|2  E=0.1806  twin=0.1742  neutral=0.1838
+hill_of_towie_2019|T06|1  E=0.1882  twin=0.0918  neutral=0.1880
+hill_of_towie_2019|T07|0  E=0.1958  twin=0.2224  neutral=0.1950
+hill_of_towie_2019|T07|2  E=0.1820  twin=0.1675  neutral=0.1819
+hill_of_towie_2019|T08|1  E=0.1884  twin=0.1739  neutral=0.1797
+hill_of_towie_2019|T09|0  E=0.3022  twin=0.2064  neutral=0.2711
+hill_of_towie_2019|T09|2  E=0.2110
+hill_of_towie_2019|T10|1  E=0.2026  twin=0.1951  neutral=0.1877
+hill_of_towie_2019|T11|0  E=0.2022
+hill_of_towie_2019|T11|2  E=0.1916  twin=0.1923  neutral=0.1849
+hill_of_towie_2019|T12|1  E=0.1828
+hill_of_towie_2019|T13|0  E=0.2135  twin=0.2304  neutral=0.2050
+hill_of_towie_2019|T13|2  E=0.3740
+hill_of_towie_2019|T14|1  E=0.2392  twin=0.2010  neutral=0.2132
+hill_of_towie_2019|T15|0  E=0.2001
+hill_of_towie_2019|T15|2  E=0.1939  twin=0.1806  neutral=0.1886
+hill_of_towie_2019|T16|1  E=0.3188  twin=0.1920  neutral=0.2211
+hill_of_towie_2019|T17|0  E=0.3370
+hill_of_towie_2019|T17|2  E=0.2132  twin=0.2033  neutral=0.1934
+hill_of_towie_2019|T18|1  E=0.4598  twin=0.3498  neutral=0.3957
+hill_of_towie_2019|T19|0  E=0.2251
+hill_of_towie_2019|T19|2  E=0.1706  twin=0.1636  neutral=0.1618
+hill_of_towie_2019|T20|1  E=0.4880  twin=0.2481  neutral=0.4718
+hill_of_towie_2019|T21|0  E=0.2884  twin=0.4731  neutral=0.2521
+hill_of_towie_2019|T21|2  E=0.2142  twin=0.1914  neutral=0.1773
+hill_of_towie_2020|T01|1  E=0.4580
+hill_of_towie_2020|T02|0  E=0.3777
+hill_of_towie_2020|T02|2  E=0.2301  twin=0.1719  neutral=0.2055
+hill_of_towie_2020|T03|1  E=0.4151  twin=0.1887  neutral=0.4484
+hill_of_towie_2020|T04|0  E=0.2443
+hill_of_towie_2020|T04|2  E=0.1956  twin=0.1925  neutral=0.2008
+hill_of_towie_2020|T05|1  E=0.1964
+hill_of_towie_2020|T06|0  E=0.3209  twin=0.2620  neutral=0.2359
+hill_of_towie_2020|T06|2  E=0.1817  twin=0.1770  neutral=0.1791
+hill_of_towie_2020|T07|1  E=0.2038  twin=0.1942  neutral=0.2000
+hill_of_towie_2020|T08|0  E=0.4794  twin=0.4595  neutral=0.4844
+hill_of_towie_2020|T08|2  E=0.1655
+hill_of_towie_2020|T09|1  E=0.2095  twin=0.1272  neutral=0.2170
+hill_of_towie_2020|T10|0  E=0.2619  twin=0.1940  neutral=0.2351
+hill_of_towie_2020|T10|2  E=0.1942  twin=0.1912  neutral=0.1858
+hill_of_towie_2020|T11|1  E=0.2486  twin=0.2156  neutral=0.2096
+hill_of_towie_2020|T12|0  E=0.4809
+hill_of_towie_2020|T12|2  E=0.2064  twin=0.1876  neutral=0.1833
+hill_of_towie_2020|T13|1  E=0.2340  twin=0.2074  neutral=0.2184
+hill_of_towie_2020|T14|0  E=0.2959  twin=0.2304  neutral=0.2126
+hill_of_towie_2020|T14|2  E=0.1819
+hill_of_towie_2020|T15|1  E=0.2091  twin=0.1674  neutral=0.2011
+hill_of_towie_2020|T16|0  E=0.3233
+hill_of_towie_2020|T16|2  E=0.1214  twin=0.1246  neutral=0.1031
+hill_of_towie_2020|T17|1  E=0.1857  twin=0.1530  neutral=0.1761
+hill_of_towie_2020|T18|0  E=0.3845
+hill_of_towie_2020|T18|2  E=0.2609  twin=0.1981  neutral=0.2226
+hill_of_towie_2020|T19|1  E=0.4403
+hill_of_towie_2020|T20|0  E=0.3207  twin=0.4877  neutral=0.2763
+hill_of_towie_2020|T20|2  E=0.3441  twin=0.3164  neutral=0.4674
+hill_of_towie_2020|T21|1  E=0.3128  twin=0.2514  neutral=0.2182
+hill_of_towie_2021|T01|0  E=0.2398
+hill_of_towie_2021|T01|2  E=0.2760  twin=0.3488  neutral=0.2258
+hill_of_towie_2021|T02|1  E=0.1972  twin=0.1700  neutral=0.1949
+hill_of_towie_2021|T03|0  E=0.2790
+hill_of_towie_2021|T03|2  E=0.1940  twin=0.1907  neutral=0.1900
+hill_of_towie_2021|T04|1  E=0.1967  twin=0.1988  neutral=0.1905
+hill_of_towie_2021|T05|0  E=0.1948  twin=0.2542  neutral=0.1965
+hill_of_towie_2021|T05|2  E=0.3227  twin=0.2067  neutral=0.2160
+hill_of_towie_2021|T06|1  E=0.2006  twin=0.1803  neutral=0.1915
+hill_of_towie_2021|T07|0  E=0.2052
+hill_of_towie_2021|T07|2  E=0.1837  twin=0.1821  neutral=0.1802
+hill_of_towie_2021|T08|1  E=0.4917  twin=0.4238  neutral=0.4701
+hill_of_towie_2021|T09|0  E=0.4596
+hill_of_towie_2021|T09|2  E=0.1725  twin=0.1860  neutral=0.1423
+hill_of_towie_2021|T10|1  E=0.4415
+hill_of_towie_2021|T11|0  E=0.2173  twin=0.4671  neutral=0.2258
+hill_of_towie_2021|T11|2  E=0.2043
+hill_of_towie_2021|T12|1  E=0.4327  twin=0.4380  neutral=0.3988
+hill_of_towie_2021|T13|0  E=0.4017  twin=0.4556  neutral=0.3975
+hill_of_towie_2021|T13|2  E=0.2268  twin=0.2253  neutral=0.2050
+hill_of_towie_2021|T14|1  E=0.1898  twin=0.1708  neutral=0.1714
+hill_of_towie_2021|T15|0  E=0.4474
+hill_of_towie_2021|T15|2  E=0.1839  twin=0.1604  neutral=0.1790
+hill_of_towie_2021|T16|1  E=0.2208
+hill_of_towie_2021|T17|0  E=0.2271
+hill_of_towie_2021|T17|2  E=0.1777  twin=0.2020  neutral=0.1790
+hill_of_towie_2021|T18|1  E=0.2134  twin=0.1907  neutral=0.1935
+hill_of_towie_2021|T19|0  E=0.2107
+hill_of_towie_2021|T19|2  E=0.1975  twin=0.1888  neutral=0.1804
+hill_of_towie_2021|T20|1  E=0.4941
+hill_of_towie_2021|T21|0  E=0.1988  twin=0.1750  neutral=0.1816
+hill_of_towie_2021|T21|2  E=0.1892  twin=0.2076  neutral=0.1863
+hill_of_towie_2022|T01|1  E=0.1990
+hill_of_towie_2022|T02|0  E=0.2524  twin=0.4841  neutral=0.3344
+hill_of_towie_2022|T02|2  E=0.3774
+hill_of_towie_2022|T03|1  E=0.3746
+hill_of_towie_2022|T04|0  E=0.2352  twin=0.4955  neutral=0.2388
+hill_of_towie_2022|T04|2  E=0.2893  twin=0.2023  neutral=0.2228
+hill_of_towie_2022|T05|1  E=0.2521  twin=0.2077  neutral=0.2194
+hill_of_towie_2022|T06|0  E=0.2239
+hill_of_towie_2022|T06|2  E=0.2238  twin=0.2202  neutral=0.2792
+hill_of_towie_2022|T07|1  E=0.2111  twin=0.1853  neutral=0.2215
+hill_of_towie_2022|T08|0  E=0.1937  twin=0.2109  neutral=0.1914
+hill_of_towie_2022|T08|2  E=0.4072  twin=0.3685  neutral=0.4391
+hill_of_towie_2022|T09|1  E=0.1900  twin=0.1774  neutral=0.1850
+hill_of_towie_2022|T10|0  E=0.1935  twin=0.1913  neutral=0.1893
+hill_of_towie_2022|T10|2  E=0.1922  twin=0.1866  neutral=0.1990
+hill_of_towie_2022|T11|1  E=0.3245
+hill_of_towie_2022|T12|0  E=0.2101
+hill_of_towie_2022|T12|2  E=0.2377  twin=0.2058  neutral=0.2141
+hill_of_towie_2022|T13|1  E=0.4833  twin=0.4864  neutral=0.4802
+hill_of_towie_2022|T14|0  E=0.2230  twin=0.2084  neutral=0.1986
+hill_of_towie_2022|T14|2  E=0.2099  twin=0.1738  neutral=0.1914
+hill_of_towie_2022|T15|1  E=0.2142
+hill_of_towie_2022|T16|0  E=0.2869  twin=0.1922  neutral=0.3089
+hill_of_towie_2022|T16|2  E=0.2041
+hill_of_towie_2022|T17|1  E=0.3179
+hill_of_towie_2022|T18|0  E=0.2136  twin=0.2225  neutral=0.1954
+hill_of_towie_2022|T18|2  E=0.1895  twin=0.1870  neutral=0.1790
+hill_of_towie_2022|T19|1  E=0.2289  twin=0.1816  neutral=0.1975
+hill_of_towie_2022|T20|0  E=0.2126
+hill_of_towie_2022|T20|2  E=0.1858  twin=0.1911  neutral=0.1759
+hill_of_towie_2022|T21|1  E=0.2096
+hill_of_towie_2023|T01|0  E=0.2001  twin=0.2532  neutral=0.1898
+hill_of_towie_2023|T01|2  E=0.1771
+hill_of_towie_2023|T02|1  E=0.2535  twin=0.1699  neutral=0.2428
+hill_of_towie_2023|T03|0  E=0.1905  twin=0.1946  neutral=0.1933
+hill_of_towie_2023|T03|2  E=0.1850  twin=0.1921  neutral=0.1785
+hill_of_towie_2023|T04|1  E=0.2446  twin=0.3778  neutral=0.2422
+hill_of_towie_2023|T05|0  E=0.2253  twin=0.2303  neutral=0.2191
+hill_of_towie_2023|T05|2  E=0.1782  twin=0.1880  neutral=0.1758
+hill_of_towie_2023|T06|1  E=0.3827  twin=0.2723  neutral=0.3772
+hill_of_towie_2023|T07|0  E=0.2008  twin=0.3350  neutral=0.1918
+hill_of_towie_2023|T07|2  E=0.5010  twin=0.5019  neutral=0.5020
+hill_of_towie_2023|T08|1  E=0.2068  twin=0.2150  neutral=0.2023
+hill_of_towie_2023|T09|0  E=0.2142  twin=0.2475  neutral=0.2143
+hill_of_towie_2023|T09|2  E=0.1862  twin=0.1938  neutral=0.1826
+hill_of_towie_2023|T10|1  E=0.3177
+hill_of_towie_2023|T11|0  E=0.3361
+hill_of_towie_2023|T11|2  E=0.1672  twin=0.1489  neutral=0.1401
+hill_of_towie_2023|T12|1  E=0.2088  twin=0.1874  neutral=0.1859
+hill_of_towie_2023|T13|0  E=0.4341  twin=0.2993  neutral=0.4199
+hill_of_towie_2023|T13|2  E=0.4385
+hill_of_towie_2023|T14|1  E=0.4073  twin=0.2128  neutral=0.2476
+hill_of_towie_2023|T15|0  E=0.3572
+hill_of_towie_2023|T15|2  E=0.1957  twin=0.1992  neutral=0.1953
+hill_of_towie_2023|T16|1  E=0.2596
+hill_of_towie_2023|T17|0  E=0.2116  twin=0.1976  neutral=0.2121
+hill_of_towie_2023|T17|2  E=0.1936
+hill_of_towie_2023|T18|1  E=0.4608  twin=0.2230  neutral=0.4205
+hill_of_towie_2023|T19|0  E=0.2013  twin=0.1925  neutral=0.1840
+hill_of_towie_2023|T19|2  E=0.2243  twin=0.2137  neutral=0.2255
+hill_of_towie_2023|T20|1  E=0.2078  twin=0.1814  neutral=0.1904
+hill_of_towie_2023|T21|0  E=0.2611  twin=0.1945  neutral=0.2508
+hill_of_towie_2023|T21|2  E=0.1970  twin=0.1933  neutral=0.1903
+hill_of_towie_2024|T01|1  E=0.2070  twin=0.1813  neutral=0.1874
+hill_of_towie_2024|T02|0  E=0.2206
+hill_of_towie_2024|T02|2  E=0.1573  twin=0.3691  neutral=0.1514
+hill_of_towie_2024|T03|1  E=0.2663  twin=0.2129  neutral=0.3133
+hill_of_towie_2024|T04|0  E=0.3369
+hill_of_towie_2024|T04|2  E=0.1895  twin=0.1873  neutral=0.1790
+hill_of_towie_2024|T05|1  E=0.2806
+hill_of_towie_2024|T06|0  E=0.2004
+hill_of_towie_2024|T06|2  E=0.1773  twin=0.1782  neutral=0.1794
+hill_of_towie_2024|T07|1  E=0.4935
+hill_of_towie_2024|T08|0  E=0.2357  twin=0.4761  neutral=0.2345
+hill_of_towie_2024|T08|2  E=0.2440  twin=0.2047  neutral=0.2049
+hill_of_towie_2024|T09|1  E=0.4928
+hill_of_towie_2024|T10|0  E=0.2206  twin=0.2154  neutral=0.2061
+hill_of_towie_2024|T10|2  E=0.1908  twin=0.1817  neutral=0.1953
+hill_of_towie_2024|T11|1  E=0.2005  twin=0.2177  neutral=0.1919
+hill_of_towie_2024|T12|0  E=0.2050  twin=0.4959  neutral=0.2242
+hill_of_towie_2024|T12|2  E=0.2255
+hill_of_towie_2024|T13|1  E=0.2830  twin=0.1434  neutral=0.2000
+hill_of_towie_2024|T14|0  E=0.3600  twin=0.4330  neutral=0.4112
+hill_of_towie_2024|T14|2  E=0.2268  twin=0.2133  neutral=0.1843
+hill_of_towie_2024|T15|1  E=0.3746  twin=0.2476  neutral=0.2712
+hill_of_towie_2024|T16|0  E=0.2356  twin=0.2350  neutral=0.2502
+hill_of_towie_2024|T16|2  E=0.2019
+hill_of_towie_2024|T17|1  E=0.2058  twin=0.1989  neutral=0.1955
+hill_of_towie_2024|T18|0  E=0.2517  twin=0.3101  neutral=0.1957
+hill_of_towie_2024|T18|2  E=0.2220
+hill_of_towie_2024|T19|1  E=0.1981  twin=0.2042  neutral=0.1905
+hill_of_towie_2024|T20|0  E=0.2502
+hill_of_towie_2024|T20|2  E=0.1877  twin=0.1907  neutral=0.1924
+hill_of_towie_2024|T21|1  E=0.4668  twin=0.1659  neutral=0.2206
+kelmarsh_2017|KWF1|0  E=0.4452  twin=0.4579  neutral=0.4669
+kelmarsh_2017|KWF1|2  E=0.2270
+kelmarsh_2017|KWF2|1  E=0.4821  twin=0.4902  neutral=0.4855
+kelmarsh_2017|KWF3|0  E=0.2577
+kelmarsh_2017|KWF3|2  E=0.2462  twin=0.2265  neutral=0.2261
+kelmarsh_2017|KWF4|1  E=0.3888  twin=0.4385  neutral=0.4195
+kelmarsh_2017|KWF5|0  E=0.2002  twin=0.1901  neutral=0.1966
+kelmarsh_2017|KWF5|2  E=0.2520
+kelmarsh_2017|KWF6|1  E=0.2941  twin=0.1746  neutral=0.2538
+kelmarsh_2018|KWF1|0  E=0.3026  twin=0.2241  neutral=0.1956
+kelmarsh_2018|KWF1|2  E=0.4406
+kelmarsh_2018|KWF2|1  E=0.1842  twin=0.1726  neutral=0.1773
+kelmarsh_2018|KWF3|0  E=0.2727  twin=0.4614  neutral=0.3110
+kelmarsh_2018|KWF3|2  E=0.2036  twin=0.1798  neutral=0.1789
+kelmarsh_2018|KWF4|1  E=0.4982  twin=0.1921  neutral=0.5050
+kelmarsh_2018|KWF5|0  E=0.2505
+kelmarsh_2018|KWF5|2  E=0.2295  twin=0.1933  neutral=0.1997
+kelmarsh_2018|KWF6|1  E=0.4886
+kelmarsh_2019|KWF1|0  E=0.3048  twin=0.2244  neutral=0.2559
+kelmarsh_2019|KWF1|2  E=0.3292
+kelmarsh_2019|KWF2|1  E=0.2057
+kelmarsh_2019|KWF3|0  E=0.2242
+kelmarsh_2019|KWF3|2  E=0.3626  twin=0.2344  neutral=0.2214
+kelmarsh_2019|KWF4|1  E=0.4261
+kelmarsh_2019|KWF5|0  E=0.4469  twin=0.2845  neutral=0.3811
+kelmarsh_2019|KWF5|2  E=0.2539
+kelmarsh_2019|KWF6|1  E=0.2058  twin=0.1885  neutral=0.1916
+kelmarsh_2020|KWF1|0  E=0.2485  twin=0.3405  neutral=0.2143
+kelmarsh_2020|KWF1|2  E=0.2062
+kelmarsh_2020|KWF2|1  E=0.2484  twin=0.2070  neutral=0.2052
+kelmarsh_2020|KWF3|0  E=0.2913  twin=0.4582  neutral=0.2867
+kelmarsh_2020|KWF3|2  E=0.1954  twin=0.1864  neutral=0.1838
+kelmarsh_2020|KWF4|1  E=0.4396  twin=0.1846  neutral=0.4877
+kelmarsh_2020|KWF5|0  E=0.2956  twin=0.3691  neutral=0.2831
+kelmarsh_2020|KWF5|2  E=0.1820
+kelmarsh_2020|KWF6|1  E=0.4455  twin=0.2619  neutral=0.4616
+kelmarsh_2021|KWF1|0  E=0.2374  twin=0.2160  neutral=0.1949
+kelmarsh_2021|KWF1|2  E=0.1855  twin=0.1839  neutral=0.1855
+kelmarsh_2021|KWF2|1  E=0.2851  twin=0.2792  neutral=0.2856
+kelmarsh_2021|KWF3|0  E=0.3659  twin=0.4775  neutral=0.4577
+kelmarsh_2021|KWF3|2  E=0.2247  twin=0.1922  neutral=0.1860
+kelmarsh_2021|KWF4|1  E=0.2288  twin=0.2179  neutral=0.2182
+kelmarsh_2021|KWF5|0  E=0.2095  twin=0.1934  neutral=0.1950
+kelmarsh_2021|KWF5|2  E=0.2271
+kelmarsh_2021|KWF6|1  E=0.4949  twin=0.4756  neutral=0.4441
+kelmarsh_2022|KWF1|0  E=0.3908  twin=0.4911  neutral=0.3425
+kelmarsh_2022|KWF1|2  E=0.1884  twin=0.1654  neutral=0.1656
+kelmarsh_2022|KWF2|1  E=0.1924  twin=0.2140  neutral=0.2105
+kelmarsh_2022|KWF3|0  E=0.4489  twin=0.3403  neutral=0.2782
+kelmarsh_2022|KWF3|2  E=0.1665
+kelmarsh_2022|KWF4|1  E=0.2139  twin=0.1970  neutral=0.2619
+kelmarsh_2022|KWF5|0  E=0.3598
+kelmarsh_2022|KWF5|2  E=0.2106  twin=0.1977  neutral=0.1960
+kelmarsh_2022|KWF6|1  E=0.2290
+kelmarsh_2023|KWF1|0  E=0.4921  twin=0.4939  neutral=0.4710
+kelmarsh_2023|KWF1|2  E=0.2450  twin=0.2157  neutral=0.2282
+kelmarsh_2023|KWF2|1  E=0.3547
+kelmarsh_2023|KWF3|0  E=0.2053  twin=0.2136  neutral=0.1927
+kelmarsh_2023|KWF3|2  E=0.1751
+kelmarsh_2023|KWF4|1  E=0.3126  twin=0.4736  neutral=0.3682
+kelmarsh_2023|KWF5|0  E=0.2005
+kelmarsh_2023|KWF5|2  E=0.1608  twin=0.1674  neutral=0.1659
+kelmarsh_2023|KWF6|1  E=0.4638  twin=0.2874  neutral=0.3486

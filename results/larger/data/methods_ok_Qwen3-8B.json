@@ -1,0 +1,41 @@
+{
+ "model": "Qwen/Qwen3-8B",
+ "ok": [
+  "kernelshap_budget",
+  "self_rationale"
+ ],
+ "results": [
+  {
+   "method": "kernelshap_budget",
+   "status": "ok",
+   "seconds": 11.52,
+   "letter_mass": 1.0,
+   "scores": [
+    0.01315,
+    -0.04316,
+    0.04635,
+    0.02638,
+    0.14511,
+    -0.1124,
+    -0.16333,
+    0.00902
+   ]
+  },
+  {
+   "method": "self_rationale",
+   "status": "ok",
+   "seconds": 1.41,
+   "letter_mass": 1.0,
+   "scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    2.0,
+    0.0
+   ]
+  }
+ ]
+}

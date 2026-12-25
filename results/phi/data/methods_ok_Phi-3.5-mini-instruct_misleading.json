@@ -1,0 +1,138 @@
+{
+ "model": "microsoft/Phi-3.5-mini-instruct",
+ "ok": [
+  "saliency",
+  "input_x_gradient",
+  "attention",
+  "lime",
+  "kernelshap_exact",
+  "kernelshap_budget",
+  "self_rationale"
+ ],
+ "results": [
+  {
+   "method": "saliency",
+   "status": "ok",
+   "seconds": 1.1,
+   "letter_mass": 1.0,
+   "scores": [
+    80.22296,
+    183.08998,
+    115.39226,
+    108.36709,
+    56.50157,
+    55.51316,
+    49.6401,
+    54.85632
+   ]
+  },
+  {
+   "method": "input_x_gradient",
+   "status": "ok",
+   "seconds": 1.0,
+   "letter_mass": 1.0,
+   "scores": [
+    0.03057,
+    0.03805,
+    0.04345,
+    -0.08122,
+    -0.00405,
+    0.05939,
+    -0.00287,
+    -0.01401
+   ]
+  },
+  {
+   "method": "integrated_gradients",
+   "status": "FAIL",
+   "seconds": 18.7,
+   "error": "torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 12.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 2.81 MiB is free. Process 23 has 150.00 MiB memory in use. Including non-PyTorch memory, this process has 14.41 GiB memory in use. Of the allocated memory 14.18 GiB is allocated "
+  },
+  {
+   "method": "deeplift",
+   "status": "FAIL",
+   "seconds": 18.6,
+   "error": "torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 12.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 6.81 MiB is free. Process 23 has 150.00 MiB memory in use. Including non-PyTorch memory, this process has 14.41 GiB memory in use. Of the allocated memory 14.18 GiB is allocated "
+  },
+  {
+   "method": "attention",
+   "status": "ok",
+   "seconds": 1.8,
+   "letter_mass": 1.0,
+   "scores": [
+    0.06092,
+    0.00698,
+    0.00732,
+    0.02566,
+    0.00744,
+    0.03323,
+    0.00611,
+    0.0091
+   ]
+  },
+  {
+   "method": "lime",
+   "status": "ok",
+   "seconds": 25.66,
+   "letter_mass": 1.0,
+   "scores": [
+    -0.04709,
+    0.00646,
+    -0.00411,
+    -0.04898,
+    -0.00225,
+    -0.0258,
+    -0.01861,
+    -0.01569
+   ]
+  },
+  {
+   "method": "kernelshap_exact",
+   "status": "ok",
+   "seconds": 58.72,
+   "letter_mass": 1.0,
+   "scores": [
+    0.04366,
+    0.08484,
+    0.05667,
+    -0.03594,
+    -0.00034,
+    -0.13737,
+    -0.08033,
+    -0.01013
+   ]
+  },
+  {
+   "method": "kernelshap_budget",
+   "status": "ok",
+   "seconds": 9.13,
+   "letter_mass": 1.0,
+   "scores": [
+    0.06851,
+    0.09405,
+    0.08382,
+    -0.05764,
+    0.01727,
+    -0.185,
+    -0.06843,
+    -0.03154
+   ]
+  },
+  {
+   "method": "self_rationale",
+   "status": "ok",
+   "seconds": 0.99,
+   "letter_mass": 1.0,
+   "scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    2.0,
+    0.0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+LLM,reports,mean |difference|,largest,share above 0.001,passed,neutral twins without saliency
+Qwen3-4B,1155,0.0,0.0,0.0,True,0
+Phi-3.5-mini,1155,0.0,0.0,0.0,True,0
+Granite-3.3-2B,1155,0.0,0.0,0.0,True,0

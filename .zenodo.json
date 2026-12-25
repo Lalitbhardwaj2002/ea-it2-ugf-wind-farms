@@ -1,11 +1,15 @@
 {
   "title": "Code and data: explanations of language-model health ratings and interval type-2 availability bands on two wind farms (Hill of Towie and Kelmarsh)",
   "upload_type": "software",
-  "version": "1.0.0",
-  "description": "<p>Code, derived data, language-model outputs and analysis outputs that reproduce every number, table and figure of a study of explanations of large language model health ratings on two wind farms. An LLM (Qwen3-4B-Instruct-2507) rates 231 turbine-years of the Hill of Towie and Kelmarsh wind farms from condition reports of measured facts, six explainers attribute the 693 ratings to the report sentences, and interval type-2 fuzzy health numbers are propagated exactly through a universal generating function into next-year availability bands. Explanation-based widening and screening are tested against controls of equal width or size, with a headroom and power analysis.</p><p>Code: MIT licence. The derived data and outputs are based on the Hill of Towie wind farm open dataset (Clerc and Lingkan, 2026, doi:10.5281/zenodo.22662930) and the Kelmarsh wind farm data (Plumley and Takeuchi, 2025, doi:10.5281/zenodo.16807551), both CC BY 4.0, and are released under CC BY 4.0 with that attribution.</p>",
+  "version": "1.1.0",
+  "description": "<p>Code, derived data, language-model outputs, analysis outputs, figures and computed tables of a study that audits explanation methods for large language model (LLM) health ratings of wind turbines with twin reports. Four open LLMs of three families (Qwen3-4B-Instruct-2507, Phi-3.5-mini-instruct, Granite-3.3-2B-Instruct and Qwen3-8B) rate 231 turbine-years of the Hill of Towie and Kelmarsh wind farms from condition reports of measured facts. In a twin report, irrelevant sentences are replaced by misleading facts, which are real values of another turbine, so the change of the rating is known. Exact Shapley values, KernelSHAP, saliency, input x gradient, attention, the LLM's self-rationale and simple deletion of sentences are compared on faithfulness, plausibility, stability, cost and reaction to the misleading facts, with control twins for the swap itself. A second part turns the ratings into interval type-2 fuzzy next-year availability bands through a universal generating function and tests explanation-based widening and screening against controls of equal width or size.</p><p>Code: MIT licence. The derived data and outputs are based on the Hill of Towie wind farm open dataset (Clerc and Lingkan, 2026, doi:10.5281/zenodo.22662930) and the Kelmarsh wind farm data (Plumley and Takeuchi, 2025, doi:10.5281/zenodo.16807551), both CC BY 4.0, and are released under CC BY 4.0 with that attribution.</p>",
   "creators": [
     {
       "name": "Bhardwaj, Lalit",
+      "affiliation": "Department of Mathematics, Chaudhary Charan Singh University, Meerut, India"
+    },
+    {
+      "name": "Verma, Vanshika",
       "affiliation": "Department of Mathematics, Chaudhary Charan Singh University, Meerut, India"
     },
     {
@@ -19,6 +23,7 @@
     "large language models",
     "explainable artificial intelligence",
     "Shapley values",
+    "twin-report audit",
     "interval type-2 fuzzy sets",
     "universal generating function",
     "wind farm availability",

@@ -1,14 +1,15 @@
-"""Figures 1-6 of the journal article (Engineering Applications of Artificial Intelligence), written to paper/figures_eaai/ as PNG (for the
-manuscript), FigN.pdf (vector) and FigN.tif (1000 dpi, RGB).
+"""Figures of the article, written to paper/figures/ as PNG, FigN.eps (vector, fonts embedded) and FigN.tif (1000 dpi, RGB, LZW).
+Arial lettering, 16 cm wide, no transparency (EPS has none).
 
     python tools/make_journal_figures.py
 
-Needs analysis_journal/ (tools/analyze_journal.py, then tools/analyze_journal_headroom.py) and data/real/journal_*.csv (tools/build_journal_benchmarks.py).
-Fig. 1 method flowchart, Fig. 2 operating states and the UGF check, Fig. 3 explanation quality, Fig. 4 what the rating follows,
-Fig. 5 explanation-aware bands against their controls, Fig. 6 power of the controlled test against the information in U. Series differ by
-marker, hatching or line style as well as colour.
+Needs analysis_xai/ (tools/analyze_xai_comparison.py, tools/analyze_xai_evidence.py, tools/analyze_twin_split.py, tools/analyze_twin_checks.py, tools/analyze_checks_more.py), the ratings of Qwen3-4B on
+the twin reports and data/journal_benchmark_misleading.json (Fig. 2).
+Fig. 1 the methodology (each row carries the number of its section), Fig. 2 one twin report with its explanations, Fig. 3 six methods and deletion
+compared across LLMs (faithfulness, plausibility, response to misleading facts), Fig. 4 scores against the known change and its split, Fig. 5 which
+ratings the misleading facts can move, Fig. S1 (Online Resource 1) weight of each sentence. The three methods that ran on one LLM only are in Table S1. Series differ by marker, hatching or line style as well as colour.
 """
-import os, sys
+import os, sys, textwrap
 import numpy as np
 import pandas as pd
 import matplotlib
@@ -18,23 +19,27 @@ import matplotlib.pyplot as plt
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..")
 sys.path.insert(0, HERE)
-import make_article_figures as F  # flowchart helpers and the look of the conference figures
-from analyze_journal import boot_stat, within_rho
+import figure_helpers as F  # flowchart helpers and the common look of the figures
+import analyze_xai_evidence as V
 
 plt.rcParams.update({"pdf.fonttype": 42, "ps.fonttype": 42})
 
-A = os.path.join(ROOT, "analysis_journal")
-OUT = os.path.join(ROOT, "paper", "figures_eaai")
+OUT = os.path.join(ROOT, "paper", "figures")
+X = os.path.join(ROOT, "analysis_xai")
 BLUE, RED, ORANGE, GREEN, PURPLE, GREY = F.BLUE, F.RED, F.ORANGE, F.GREEN, "#7b5ea7", "#6b6b6b"
-FAMCOL = {"Shapley": GREEN, "gradient": BLUE, "internals": PURPLE, "self-explanation": RED}
-FAMMARK = {"Shapley": "o", "gradient": "s", "internals": "D", "self-explanation": "^"}
+XAI_ORDER = ["Shapley, exact", "KernelSHAP, 32 samples", "Saliency", "Input x gradient", "Attention", "Self-rationale"]
+LLMS = ["Qwen3-4B", "Phi-3.5-mini", "Granite-3.3-2B", "Qwen3-8B (4-bit)"]  # the fourth is the check with two methods
+LLM_STYLE = [(BLUE, "o"), (PURPLE, "D"), (GREEN, "^"), (ORANGE, "s")]
+SHOW = lambda e: e.replace("32 samples", "32 subsets").replace("Input x gradient", "Input × gradient")
+PRINT = {"font.size": 8.5, "axes.titlesize": 8.5, "xtick.labelsize": 8, "ytick.labelsize": 8, "legend.fontsize": 7.5, "axes.labelsize": 8.5}
+FULL = 6.3  # inches: 16 cm, the width used in the manuscript, so every text is printed at least 7 pt
 
 
 def save(fig, name, n, dpi=500):
-    """PNG for the manuscript; for submission a vector PDF (charts are line art) and an RGB TIFF at 1000 dpi without an alpha channel"""
+    """PNG, a vector EPS (charts are line art) and an RGB TIFF at 1000 dpi without an alpha channel"""
     from PIL import Image
     fig.savefig(os.path.join(OUT, name), dpi=dpi, facecolor="white")
-    fig.savefig(os.path.join(OUT, f"Fig{n}.pdf"), facecolor="white")
+    fig.savefig(os.path.join(OUT, f"Fig{n}.eps"), facecolor="white")
     tif = os.path.join(OUT, f"Fig{n}.tif")
     fig.savefig(tif, dpi=1000, facecolor="white", pil_kwargs={"compression": "tiff_lzw"})
     Image.open(tif).convert("RGB").save(tif, compression="tiff_lzw", dpi=(1000, 1000))
@@ -43,258 +48,313 @@ def save(fig, name, n, dpi=500):
 
 # ---------------------------------------------------------------- Fig. 1 flowchart
 def fig_flow():
-    W, H, XC, BW = 160.0, 176.0, 78.0, 112.0
-    sc = 7.45 / 7.76  # 7.45 in = 189 mm
+    """rectangles only; every row carries the number and the subject of its section, so no second numbering in steps"""
+    W, H, XC, BW = 157.0, 142.0, 89.0, 132.0
+    sc = 7.45 / 7.40
     F.FS = 10.5 * sc
     fig = plt.figure(figsize=(7.45, 7.45 * H / W))
     ax = fig.add_axes([0, 0, 1, 1])
     ax.set_xlim(0, W)
     ax.set_ylim(H, 0)
     ax.axis("off")
-    box = lambda y, h, s, **k: F.box(ax, y, h, s, **{"x": XC, "w": BW, **k})
-    arrow = lambda y0, y1, x=XC: F.arrow(ax, (x, y0), (x, y1))
-    side = lambda y, h, s: F.box(ax, y, h, s, x=147.5, w=23, lw=1.0, ls=(0, (3, 2)), fontsize=9 * sc, style="italic")
-    g, y = 4.0, 1.5
-    h = 15.0
-    F.para(ax, y, h, "Two open wind-farm datasets, 10-min SCADA records\nHill of Towie: 21 Siemens SWT-2.3-VS-82, 2.3 MW, 2016–2025\n"
-                     "Kelmarsh: 6 Senvion MM92, 2.05 MW, 2017–2024", x=XC, w=BW - 8)
-    y1 = y + h; y = y1 + g; arrow(y1, y)
-    h = 15.0
-    box(y, h, "Operating states, Definition 1: $r$ = power / expected power\nstopped < 0.1, derated < 0.8, full ≥ 0.8\nstate shares of each turbine-year on plant-valid intervals")
-    side(y, h, "Check: UGF,\nEqs. (1)–(3),\nagainst observed\navailability")
-    y1 = y + h; y = y1 + g; arrow(y1, y)
-    h = 11.5
-    box(y, h, "Condition report of each turbine-year in three wordings: six measured\nfacts against fleet medians and two irrelevant sentences")
-    y1 = y + h; y = y1 + g; arrow(y1, y)
-    h = 11.5
-    box(y, h, "LLM rating of each wording (Qwen3-4B): letter probabilities A–G\ngive the expected health $E$, Eq. (4)")
-    y1 = y + h; y = y1 + g; arrow(y1, y)
-    h = 15.0
-    box(y, h, "Six explainers: exact Shapley values, KernelSHAP, saliency, input × gradient,\nattention, self-rationale; faithfulness, plausibility, stability, cost and\n"
-              "the irrelevant share $U$ of every rating, Eqs. (5)–(7)")
-    y1 = y + h
-    y = y1 + g + 1
-    xl, xr, wb = XC - 29, XC + 29, 52
-    ax.plot([XC, XC], [y1, y1 + 2.5], color="black", lw=1.3)
-    ax.plot([xl, xr], [y1 + 2.5, y1 + 2.5], color="black", lw=1.3)
-    F.arrow(ax, (xl, y1 + 2.5), (xl, y))
-    F.arrow(ax, (xr, y1 + 2.5), (xr, y))
-    h = 15.0
-    F.box(ax, y, h, "Widening by $U$, Eq. (9)\ncontrol: one $U$ for all wordings,\nsame mean band width", x=xl, w=wb)
-    F.box(ax, y, h, "Audit gate, Definition 2\ncontrol: random removal\nof the same number", x=xr, w=wb)
-    ax.add_patch(plt.Polygon([(xl - wb / 2, y), (xl + wb / 2, y), (xl + wb / 2, y + h), (xl - wb / 2, y + h)], closed=True, fc=F.PALE, ec="none", zorder=0))
-    ax.add_patch(plt.Polygon([(xr - wb / 2, y), (xr + wb / 2, y), (xr + wb / 2, y + h), (xr - wb / 2, y + h)], closed=True, fc=F.PALE, ec="none", zorder=0))
-    y1 = y + h
-    y = y1 + g + 1
-    ax.plot([xl, xl], [y1, y1 + 2.5], color="black", lw=1.3)
-    ax.plot([xr, xr], [y1, y1 + 2.5], color="black", lw=1.3)
-    ax.plot([xl, xr], [y1 + 2.5, y1 + 2.5], color="black", lw=1.3)
-    F.arrow(ax, (XC, y1 + 2.5), (XC, y))
-    h = 27.0
-    box(y, h, "", lw=2.8)
-    lines = ["EA-IT2-UGF (explanation-audited IT2 fuzzy UGF)", "•  link from $E$ to state probabilities, fitted on development years, Eq. (8)",
-             "•  triangle per wording, Remark 1; footprint of uncertainty, Eq. (10)", "•  $\\alpha$-cut end points through the link and the UGF (Theorem 1)",
-             "•  band at $\\alpha$ = 0.5 and Karnik–Mendel centroid"]
-    for i, s in enumerate(lines):
-        F.text(ax, XC if i == 0 else XC - BW / 2 + 3, y + 3.8 + 4.8 * i, s, ha="center" if i == 0 else "left", fontweight="bold" if i == 0 else "normal")
-    y1 = y + h; y = y1 + g; arrow(y1, y)
-    h = 15.0
-    box(y, h, "Frozen evaluation on next-year states: Hill of Towie test years 2022–2025\nand Kelmarsh 2018–2024; baselines: persistence, history means and\n"
-              "models of the same facts; width–miss loss, Eq. (11)")
-    side(y, h, "independent\ntruth: next-\nyear states")
-    y1 = y + h
-    y = y1 + g + 2
-    h = 11.5
-    xs, wp = [XC - 39, XC, XC + 39], 35
-    ax.plot([xs[0], xs[2]], [y1 + 2.5, y1 + 2.5], color="black", lw=1.3)
-    ax.plot([XC, XC], [y1, y1 + 2.5], color="black", lw=1.3)
-    for x, s in zip(xs, ["Turbine: band for next\nfull-output share", "Plant: availability\nband, 90% demand", "Decision: turbine to\noverhaul first, Eq. (12)"]):
-        F.arrow(ax, (x, y1 + 2.5), (x, y))
-        F.para(ax, y, h, s, x=x, w=wp, slant=2.5)
+    line = lambda a, b: ax.plot(a, b, color="black", lw=1.3)
+    wb = 63.5
+    xl, xr, g = XC - (BW - wb) / 2, XC + (BW - wb) / 2, 5.5
+
+    def row(y, h, number, name):
+        F.text(ax, 1.5, y + h / 2, f"{number}\n{name}", fontweight="bold", ha="left")
+
+    def two(y, h, left, right):
+        F.box(ax, y, h, left, x=xl, w=wb)
+        F.box(ax, y, h, right, x=xr, w=wb)
+
+    def down(y0, y1):
+        for x in (xl, xr):
+            F.arrow(ax, (x, y0), (x, y1))
+
+    def merge(y0, y1):
+        line([xl, xl], [y0, y0 + 2.6]); line([xr, xr], [y0, y0 + 2.6]); line([xl, xr], [y0 + 2.6, y0 + 2.6])
+        F.arrow(ax, (XC, y0 + 2.6), (XC, y1))
+
+    def split(y0, y1, xs):
+        line([XC, XC], [y0, y0 + 2.6]); line([xs[0], xs[-1]], [y0 + 2.6, y0 + 2.6])
+        for x in xs:
+            F.arrow(ax, (x, y0 + 2.6), (x, y1))
+
+    y, h = 1.0, 11.5
+    F.box(ax, y, h, "Open operating records of two wind farms\nHill of Towie (21 turbines) and Kelmarsh (6 turbines), 231 turbine-years", x=XC, w=BW)
+    y1 = y + h; y = y1 + g + 1; split(y1, y, (xl, xr))
+    h = 24.0
+    row(y, h, "2.1", "Reports")
+    two(y, h, "", "")
+    F.text(ax, xl, y + 4.6, "Main report $S$ = $K$ $\\cup$ $R$", fontweight="bold")
+    F.text(ax, xl, y + 14.6, "six measured facts and two\nmetadata sentences, such as\nthe hub height")
+    F.text(ax, xr, y + 4.6, "Twin report $S′$ = $K$ $\\cup$ $M$", fontweight="bold")
+    F.text(ax, xr, y + 14.6, "metadata $R$ replaced by misleading\nfacts $M$, real values of another\nturbine, named or unnamed")
+    y1 = y + h; y = y1 + g; down(y1, y)
+    h = 11.0
+    row(y, h, "2.2", "Rating")
+    two(y, h, "The LLM rates the report:\n$E$($S$), with spread $σ$", "The same LLM rates\nthe twin: $E$($S′$)")
+    y1 = y + h; y = y1 + g; down(y1, y)
+    row(y, h, "2.3", "Explanation")
+    two(y, h, "Six methods and deletion\nscore each sentence: $b_k$", "The same methods\nscore each sentence: $a_k$")
+    y1 = y + h; y = y1 + g + 1; merge(y1, y)
+    h = 22.0
+    row(y, h, "2.4", "Split")
+    F.box(ax, y, h, "", x=XC, w=BW, lw=2.2)
+    F.text(ax, XC, y + 4.3, "Known change $d$ = $E$($S′$) − $E$($S$) = $X$ − $Y$ + $Q$   (Proposition 1)", fontweight="bold")
+    F.text(ax, XC, y + 14.0, "$X$  credit of the misleading facts\n$Y$  credit of the replaced metadata\n$Q$  change of credit among the kept sentences (Proposition 2)")
+    y1 = y + h; y = y1 + g + 1
+    wp, h = 41.0, 30.0
+    xs = [XC - (BW - wp) / 2, XC, XC + (BW - wp) / 2]
+    split(y1, y, xs)
+    row(y, h, "2.5", "Comparison")
+    for x, t, b in zip(xs, ["Is a method\nfaithful?", "Does it show what the\nmisleading facts did?", "Which ratings\ncan move?"],
+                       ["faithfulness gain,\nplausibility and\nstability on the\nmain reports", "irrelevant share $U$, and\nsigned credit $X$ against\nthe known change $d$",
+                        "spread $σ$ of the main\nreport against a\nfixed threshold"]):
+        F.box(ax, y, h, "", x=x, w=wp)
+        F.text(ax, x, y + 6.2, t, fontweight="bold")
+        F.text(ax, x, y + 20.2, b)
     print("flowchart bottom", y + h, "of", H)
     save(fig, "fig1_method.png", 1, dpi=400)
     F.FS = 10.5
 
 
-# ---------------------------------------------------------------- Figs. 2-5: drawn at their printed width, so every text is at least 7.5 pt
-PRINT = {"font.size": 8.5, "axes.titlesize": 9, "xtick.labelsize": 8, "ytick.labelsize": 8, "legend.fontsize": 7.5, "axes.labelsize": 8.5}
-FULL, NARROW = 6.3, 5.1  # inches: 16 cm and 13 cm, the widths used in the manuscript
-EX_ORDER = ["Shapley, exact", "KernelSHAP, 32 samples", "Self-rationale", "Saliency", "Input x gradient", "Attention"]  # the order of Tables 3 and 4
-FAMNAME = {"Shapley": "Shapley values", "gradient": "Gradient", "internals": "Attention", "self-explanation": "Self-explanation"}
+# ---------------------------------------------------------------- Fig. 2 one report
+def example():
+    """the turbine-year shown in Fig. 2: the one whose wording with two misleading facts has irrelevant shares closest to their means over all
+    such wordings (least sum of squared standardised deviations over the six explainers of Qwen3-4B)"""
+    d = V.frames("Qwen3-4B", "results/journal/results/journal_shard", "results/misleading/results/misleading_shard")
+    w = d[(d.reports == "control") & (d.n == 2)].copy()
+    ms = [c for c in d.columns if c.startswith("s_") and V.A.NAME[c[2:]] in XAI_ORDER]
+    ms = sorted(ms, key=lambda c: XAI_ORDER.index(V.A.NAME[c[2:]]))
+    U = np.array([[s[i].sum() / s.sum() for s, i in zip(w[c], w.irr)] for c in ms]).T
+    z = (U - U.mean(0)) / U.std(0)
+    r = w.iloc[int(np.argmin((z ** 2).sum(1)))]
+    twin = d[(d.reports == "main") & (d.key == r.key)].iloc[0]
+    return r, twin, ms
 
 
-def fig_data():
-    sh = {f: pd.read_csv(os.path.join(ROOT, "data", "real", f"journal_{f}_shares.csv")) for f in ("hill_of_towie", "kelmarsh")}
-    pc = pd.concat([pd.read_csv(os.path.join(ROOT, "data", "real", f"journal_{f}_plant.csv")) for f in sh])
+def fig_example():
+    r, twin, ms = example()
+    order = np.argsort([["fault_stops", "stopped_h", "derated_pct", "gear_oil_t", "gen_bear_t", "transf_t", "irrelevant_a", "irrelevant_b"].index(c) for c in r.cue])
+    M = np.array([100 * r[c][order] / r[c].sum() for c in ms]).T
+    print("example", r.key, "E", round(r.E, 3), "main report", round(twin.E, 3), "positions", (order + 1).tolist())
     with plt.rc_context(PRINT):
-        fig, axes = plt.subplots(1, 3, figsize=(FULL, 2.85), gridspec_kw={"width_ratios": [1.25, 1, 1.15]})
-        for ax, (f, name, tag) in zip(axes[:2], [("hill_of_towie", "Hill of Towie", "(a)"), ("kelmarsh", "Kelmarsh", "(b)")]):
-            m = sh[f].groupby("year")[["p_stop", "p_der"]].mean() * 100
-            x = m.index.values
-            ax.bar(x, m.p_stop, 0.72, color=RED, label="stopped")
-            ax.bar(x, m.p_der, 0.72, bottom=m.p_stop, color=ORANGE, hatch="////", edgecolor="white", lw=0, label="derated")
-            ax.set_xticks(x, [f"’{y % 100:02d}" for y in x], fontsize=7)
-            ax.set_xlabel("Year")
-            ax.set_ylim(0, 6.9)
-            ax.set_title(f"{tag} {name}")
-            if f == "hill_of_towie":
-                ax.axvline(2021.5, color="black", lw=0.8, ls="--")
-                ax.text(2018.9, 6.35, "development", ha="center", fontsize=7.5)
-                ax.text(2023.6, 6.35, "test", ha="center", fontsize=7.5)
-                ax.set_ylabel("Share of plant-valid intervals (%)")
-                ax.legend(loc="center left", bbox_to_anchor=(0.0, 0.62))
-        ax = axes[2]
-        for f, col, mk, name in [("hill_of_towie", BLUE, "o", "Hill of Towie"), ("kelmarsh", GREEN, "s", "Kelmarsh")]:
-            p = pc[(pc.farm == f) & np.isclose(pc.level, 0.9)]
-            ax.plot(p.year, p.A_ugf, color=col, marker=mk, ms=3.5, lw=1.2, label=f"{name}: UGF")
-            ax.plot(p.year, p.A_obs, color=col, marker=mk, ms=3.5, lw=1.0, ls=":", mfc="white", label=f"{name}: observed")
-        ax.set_xticks(range(2016, 2026, 3), [f"’{y % 100:02d}" for y in range(2016, 2026, 3)])
-        ax.set_xlabel("Year")
-        ax.set_ylabel("Availability at 90% demand")
-        ax.set_title("(c) UGF against observed")
-        h, l = ax.get_legend_handles_labels()
-        fig.tight_layout(w_pad=0.8, rect=(0, 0.1, 1, 1))
-        fig.legend(h, l, loc="lower right", ncol=2, bbox_to_anchor=(0.995, 0.0), handlelength=2.2, columnspacing=1.0, frameon=False)
-        save(fig, "fig2_data.png", 2)
+        fig = plt.figure(figsize=(FULL, 3.1))
+        ax = fig.add_axes([0.535, 0.01, 0.46, 0.88])
+        ax.imshow(M, cmap="Blues", vmin=0, vmax=62, aspect="auto")
+        for i in range(8):
+            for j in range(len(ms)):
+                ax.text(j, i, f"{M[i, j]:.0f}", ha="center", va="center", fontsize=7.8, color="white" if M[i, j] > 38 else "black")
+            t = r.text[order[i]]
+            ax.text(-0.62, i, "\n".join(textwrap.wrap(t, 62)), ha="right", va="center", fontsize=7.1, style="italic" if i > 5 else "normal", linespacing=1.15)
+        ax.axhline(5.5, color=RED, lw=1.4, ls="--")
+        ax.set_yticks([])
+        head = {"Shapley, exact": "Exact\nShapley", "KernelSHAP, 32 samples": "Kernel-\nSHAP", "Self-rationale": "Self-\nrationale", "Input x gradient": "Input ×\ngradient"}
+        ax.set_xticks(range(len(ms)), [head.get(V.A.NAME[c[2:]], V.A.NAME[c[2:]]) for c in ms], fontsize=7.5)
+        ax.xaxis.tick_top()
+        ax.tick_params(length=0)
+        for s in ax.spines.values():
+            s.set_visible(False)
+        save(fig, "fig2_example.png", 2)
+    return r, twin
 
 
-def fig_explainers():
-    t = pd.read_csv(os.path.join(A, "rq1_explainers.csv"))
-    t = t[t.subset == "all"].set_index("explainer").loc[EX_ORDER].reset_index()
-    label = {"KernelSHAP, 32 samples": "KernelSHAP,\n32 subsets", "Input x gradient": "Input × gradient"}
-    # (dx, dy, ha) in points, chosen so that no label covers a marker, an error bar or the chance line
-    off = [{"Shapley, exact": (-6, 8, "right"), "KernelSHAP, 32 samples": (6, -14, "left"), "Self-rationale": (6, 3, "left"), "Saliency": (6, 3, "left"),
-            "Input x gradient": (6, -2, "left"), "Attention": (6, -11, "left")},
-           {"Shapley, exact": (6, 3, "left"), "KernelSHAP, 32 samples": (6, -14, "left"), "Self-rationale": (6, 3, "left"), "Saliency": (6, 1, "left"),
-            "Input x gradient": (-6, -4, "right"), "Attention": (-6, -11, "right")}]
+# ---------------------------------------------------------------- Figs. 3-5 and S1
+def rows_axis(ax, ex, first):
+    ax.set_yticks(range(len(ex)), [SHOW(e) for e in ex])
+    ax.set_ylim(-0.6, len(ex) - 0.4)
+    ax.grid(axis="x", color="#ebebeb", lw=0.5)
+    for i in range(len(ex) - 1):  # separators between explainers, so each marker reads with its own row
+        ax.axhline(i + 0.5, color="0.75", lw=0.5)
+
+
+def dots(ax, tab, col, lo, hi, ex, llms):
+    n = len(llms)
+    for j, llm in enumerate(llms):
+        c, mk = LLM_STYLE[j]
+        g = tab[tab.LLM == llm].set_index("explainer")
+        for i, e in enumerate(ex):
+            if e not in g.index or not np.isfinite(g.loc[e, col]):
+                continue
+            v = g.loc[e, col]
+            err = None if lo is None else [[v - g.loc[e, lo]], [g.loc[e, hi] - v]]
+            ax.errorbar(v, i - (j - (n - 1) / 2) * 0.19, xerr=err, fmt=mk, color=c, ms=3.6, capsize=1.8, lw=0.9)
+
+
+def llm_legend(fig, llms, y=0.0):
+    h = [plt.Line2D([], [], ls="-", marker=LLM_STYLE[j][1], color=LLM_STYLE[j][0], ms=4, lw=1) for j in range(len(llms))]
+    fig.legend(h, llms, loc="lower center", ncol=len(llms), frameon=False, bbox_to_anchor=(0.5, y))
+
+
+def fig_xai():
+    q = pd.read_csv(os.path.join(X, "x1_quality.csv"))
+    q = q[q.subset == "all"]
+    d = pd.read_csv(os.path.join(X, "x2_detection.csv"))
+    llms = LLMS
+    c2, c4 = (pd.read_csv(os.path.join(X, f + ".csv")) for f in ("c2_quality", "c4_response"))
+    c2, c4 = c2[c2.subset == "all"], c4[c4.explainer == "Deletion"]
+    q = pd.concat([q, c2.rename(columns={"faithfulness gain CI low": "CI low", "faithfulness gain CI high": "CI high"})[["LLM", "explainer", "faithfulness gain", "CI low", "CI high", "average precision"]]])
+    d = pd.concat([d, c4.rename(columns={"AUROC, twin against clean" + k: "AUROC" + k for k in ("", " CI low", " CI high")})[["LLM", "explainer", "AUROC", "AUROC CI low", "AUROC CI high"]]])
+    ex = (XAI_ORDER[:2] + ["Deletion"] + XAI_ORDER[2:])[::-1]
     with plt.rc_context(PRINT):
-        fig, axes = plt.subplots(1, 2, figsize=(FULL, 3.05))
-        for i, (ax, (col, xlab, tag)) in enumerate(zip(axes, [("seconds", "Seconds per explanation (log scale)", "(a)"), ("irrelevant share U", "Irrelevant share $U$", "(b)")])):
-            for _, r in t.iterrows():
-                fam = r["family"]
-                g, lo, hi = r["faithfulness gain"], r["CI low"], r["CI high"]
-                x = r[col]
-                ax.errorbar(x, g, yerr=[[g - lo], [hi - g]], fmt=FAMMARK[fam], color=FAMCOL[fam], ms=5, capsize=2.2, lw=1)
-                dx, dy, ha = off[i][r["explainer"]]
-                ax.annotate(label.get(r["explainer"], r["explainer"]), (x, g), fontsize=7.5, xytext=(dx, dy), textcoords="offset points", ha=ha, va="center")
-            ax.axhline(0, color=GREY, lw=0.7, ls="--")
-            ax.set_xlabel(xlab)
+        fig, axes = plt.subplots(1, 3, figsize=(FULL, 0.40 * len(ex) + 1.25), sharey=True, gridspec_kw={"width_ratios": [1.15, 0.85, 1.0]})
+        for ax, (tab, col, lo, hi, xl, tag, ref, xlim) in zip(axes, [
+                (q, "faithfulness gain", "CI low", "CI high", "Gain over random rankings", "(a) Faithfulness", 0.0, None),
+                (q, "average precision", None, None, "Average precision", "(b) Plausibility", 0.8114, (0.70, 1.005)),
+                (d, "AUROC", "AUROC CI low", "AUROC CI high", "AUROC of $U$", "(c) Response", 0.5, (0.32, 1.0))]):
+            dots(ax, tab, col, lo, hi, ex, llms)
+            ax.axvline(ref, color="black", lw=0.8, ls="--")
+            if xlim:
+                ax.set_xlim(*xlim)
+            rows_axis(ax, ex, ax is axes[0])
+            ax.set_xlabel(xl)
             ax.set_title(tag)
-            ax.grid(alpha=0.25, lw=0.5)
-            ax.set_ylim(-0.018, 0.108)
-        axes[0].set_xscale("log")
-        axes[0].set_xlim(0.12, 600)
-        axes[1].set_xlim(-0.03, 0.33)
-        axes[1].axvline(0.25, color=GREY, lw=0.7, ls=":")
-        axes[1].text(0.256, 0.045, "chance\n(2 of 8)", fontsize=7.5, color=GREY)
-        axes[0].set_ylabel("Faithfulness gain over random")
-        handles = [plt.Line2D([], [], ls="", marker=FAMMARK[f], color=FAMCOL[f], ms=5) for f in FAMNAME]
-        fig.tight_layout(w_pad=1.2, rect=(0, 0.08, 1, 1))
-        fig.legend(handles, list(FAMNAME.values()), title=None, loc="lower center", ncol=4, frameon=False, bbox_to_anchor=(0.5, 0.0),
-                   handletextpad=0.3, columnspacing=1.4)
-        save(fig, "fig3_explainers.png", 3)
+        fig.tight_layout(w_pad=0.6, rect=(0, 0.07, 1, 1))
+        llm_legend(fig, llms)
+        save(fig, "fig3_xai.png", 3)
 
 
-def fig_follows():
-    t = pd.read_csv(os.path.join(A, "turbine_years.csv"))
-    subs = ["HoT development", "HoT test", "Kelmarsh"]
-    pairs = [("E", "now_full", "Rating vs current year", BLUE, ""), ("E", "y_full", "Rating vs next year", ORANGE, "////"),
-             ("now_full", "y_full", "Current vs next year (persistence)", GREY, "....")]
+def fig_facts():
+    """weight of each sentence on the main reports, by explainer family and LLM"""
+    f = pd.concat([pd.read_csv(os.path.join(X, n + ".csv")) for n in ("x8_fact_shares", "c6_facts")])
+    llms = LLMS
+    cues = [("fault_stops", "Fault stops"), ("stopped_h", "Stopped hours"), ("derated_pct", "Derated share"), ("gear_oil_t", "Gear oil temp."),
+            ("gen_bear_t", "Gen. bearing temp."), ("transf_t", "Transformer temp."), ("hub_height", "Hub and rotor"), ("site_id", "Station, position")]
+    short = {"Qwen3-4B": "Qwen3\n4B", "Qwen3-8B (4-bit)": "Qwen3\n8B", "Phi-3.5-mini": "Phi\n3.5", "Granite-3.3-2B": "Gran.\n3.3"}
+    panels = [("(a) Shapley values", "Shapley, exact"), ("(b) Deletion", "Deletion"), ("(c) Self-rationale", "Self-rationale"), ("(d) Saliency", "Saliency")]
     with plt.rc_context(PRINT):
-        fig, ax = plt.subplots(figsize=(NARROW, 2.95))
-        w = 0.26
-        for k, (a, b, name, col, hatch) in enumerate(pairs):
-            for i, s in enumerate(subs):
-                d = t[t.subset == s]
-                v = within_rho(d, a, b)
-                lo, hi = boot_stat(d, lambda x: within_rho(x, a, b), n=500)
-                ax.bar(i + (k - 1) * w, v, w * 0.92, color=col, hatch=hatch, edgecolor="white", lw=0, label=name if i == 0 else None)
-                ax.errorbar(i + (k - 1) * w, v, yerr=[[v - lo], [hi - v]], color="black", lw=0.9, capsize=2)
-        ax.axhline(0, color="black", lw=0.7)
-        ax.set_xticks(range(3), ["Hill of Towie\ndevelopment (105)", "Hill of Towie\ntest (84)", "Kelmarsh\n(42)"])
-        ax.set_ylabel("Spearman correlation within\nfarm-year, full-output share")
-        ax.legend(loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=2, frameon=False, handlelength=1.6, columnspacing=1.0)
-        ax.set_ylim(-0.45, 0.72)
-        ax.grid(axis="y", alpha=0.25, lw=0.5)
-        fig.tight_layout()
-        save(fig, "fig4_follows.png", 4)
+        fig, axes = plt.subplots(1, 4, figsize=(FULL, 2.9), sharey=True, gridspec_kw={"width_ratios": [4, 4, 4, 3]})
+        for ax, (tag, e) in zip(axes, panels):
+            cols = []
+            for llm in llms:
+                g = f[(f.LLM == llm) & (f.explainer == e)]
+                if g.empty and e == "Shapley, exact":
+                    g = f[(f.LLM == llm) & (f.explainer == "KernelSHAP, 32 samples")]
+                if len(g):
+                    cols.append((short[llm] + ("*" if e == "Shapley, exact" and "8B" in llm else ""), 100 * g.set_index("sentence")["mean share"].reindex([c for c, _ in cues]).values))
+            M = np.array([c for _, c in cols]).T
+            ax.imshow(M, cmap="Blues", vmin=0, vmax=48, aspect="auto")
+            for i in range(M.shape[0]):
+                for j in range(M.shape[1]):
+                    ax.text(j, i, f"{M[i, j]:.0f}", ha="center", va="center", fontsize=8, color="white" if M[i, j] > 30 else "black")
+            ax.axhline(5.5, color=RED, lw=1.4, ls="--")
+            ax.set_xticks(range(len(cols)), [c for c, _ in cols], fontsize=7.5)
+            ax.set_yticks(range(8), [t for _, t in cues])
+            ax.tick_params(length=0)
+            ax.set_title(tag)
+            for s in ax.spines.values():
+                s.set_visible(False)
+        fig.tight_layout(w_pad=0.5)
+        save(fig, "figS1_facts.png", "S1")
 
 
-def fig_controls():
-    tests = pd.read_csv(os.path.join(A, "rq2b_turbine_tests.csv"))
-    tests["explainer"] = tests.explainer.str.replace("Input x gradient", "Input × gradient")
-    order = [x.replace("Input x gradient", "Input × gradient") for x in EX_ORDER][::-1]  # Table 3 order from the top
-    shown = [x.replace("32 samples", "32 subsets") for x in order]
+def fig_split():
+    """twins with two misleading facts: (a) share of weight V against the size of the change, (b) signed credit X against the signed change; (c) part of
+    the variation of the change that the swapped sentences carry themselves, for one and two misleading facts"""
+    e2, e8, t1 = (pd.read_csv(os.path.join(X, f + ".csv")) for f in ("e2_influence", "e8_signed", "t1_split"))
+    ex = XAI_ORDER[::-1]
+    n = "misleading sentences"
     with plt.rc_context(PRINT):
-        fig, axes = plt.subplots(1, 2, figsize=(FULL, 2.95), sharey=True)
-        for ax, (comp, tag, xl) in zip(axes, [("it2_screen minus it2_screen_rand", "(a) Audit gate", "Gate minus matched random removal (%)"),
-                                              ("it2_xai minus it2_const", "(b) Widening by $U$", "Widening minus width-matched widening (%)")]):
-            for j, (sub, col, mk) in enumerate([("HoT test", BLUE, "o"), ("Kelmarsh", GREEN, "s")]):
-                g = tests[(tests.comparison == comp) & (tests.subset == sub)].set_index("explainer").reindex(order)
-                y = np.arange(len(order)) + (0.15 if j == 0 else -0.15)
-                v, lo, hi = 100 * g["relative"].values, 100 * g["relative CI low"].values, 100 * g["relative CI high"].values
-                ax.errorbar(v, y, xerr=[v - lo, hi - v], fmt=mk, color=col, ms=4, capsize=2.2, lw=1, label="Hill of Towie test" if j == 0 else "Kelmarsh")
+        fig = plt.figure(figsize=(FULL, 3.75))
+        gs = fig.add_gridspec(1, 3, width_ratios=[1, 1, 1.1], left=0.222, right=0.975, top=0.93, bottom=0.215, wspace=0.12)
+        axes = [fig.add_subplot(gs[0, 0])]
+        axes.append(fig.add_subplot(gs[0, 1], sharey=axes[0]))
+        for ax, (tab, col, xl, tag) in zip(axes, [(e2[e2[n] == 2], "Spearman with change", "Correlation of $V$ with |$d$|", "(a) Share of weight"),
+                                                  (e8[(e8[n] == 2) & e8.signed.notna()], "signed", "Correlation of $X$ with $d$", "(b) Signed credit")]):
+            pre = "signed " if col == "signed" else ""
+            dots(ax, tab, col, pre + "CI low", pre + "CI high", ex, LLMS)
             ax.axvline(0, color="black", lw=0.8, ls="--")
-            ax.set_yticks(range(len(order)), shown)
+            rows_axis(ax, ex, ax is axes[0])
             ax.set_xlabel(xl)
             ax.set_title(tag)
-            ax.grid(alpha=0.25, lw=0.5)
-        h, l = axes[0].get_legend_handles_labels()
-        fig.tight_layout(w_pad=0.8, rect=(0, 0.07, 1, 1))
-        fig.legend(h, l, loc="lower center", ncol=2, frameon=False, bbox_to_anchor=(0.5, 0.0))
-        save(fig, "fig5_controls.png", 5)
+            ax.set_xlim(-0.38, 0.74)
+            ax.set_xticks([-0.25, 0, 0.25, 0.5], ["−0.25", "0", "0.25", "0.50"])
+        axes[1].tick_params(labelleft=False)
+        for i, e in enumerate(ex):
+            if e in ("Saliency", "Attention", "Self-rationale"):
+                axes[1].text(0.18, i, "no sign", ha="center", va="center", fontsize=7.5, color=GREY, style="italic")
+        box = fig.add_subplot(gs[0, 2])
+        pos = box.get_position()
+        box.set_position([pos.x0 + 0.062, pos.y0, pos.width - 0.062, pos.height])
+        ticks, y = [], 0.0
+        for j, llm in enumerate(LLMS):
+            e = "Shapley, exact" if len(t1[(t1.LLM == llm) & (t1.explainer == "Shapley, exact")]) else "KernelSHAP, 32 samples"
+            for k in (1, 2):
+                r = t1[(t1.LLM == llm) & (t1.explainer == e) & (t1["planted facts"] == k)].iloc[0]
+                v, lo, hi = (100 * r["carried" + q] for q in ("", " CI low", " CI high"))
+                box.barh(y, v, 0.72, color=LLM_STYLE[j][0], edgecolor=LLM_STYLE[j][0], lw=0.8)
+                box.barh(y, 100 - v, 0.72, left=v, color="white", edgecolor=LLM_STYLE[j][0], lw=0.8, hatch="////")
+                box.errorbar(v, y, xerr=[[v - lo], [hi - v]], fmt="none", ecolor="black", capsize=1.8, lw=0.9)
+                ticks.append((y, f"{k} fact" + ("s" if k > 1 else "") + ("*" if e.startswith("Kernel") else "")))
+                y += 0.85
+            y += 0.45
+        box.set_yticks([t for t, _ in ticks], [t for _, t in ticks], fontsize=7.5)
+        box.invert_yaxis()
+        box.set_xlim(0, 100)
+        box.set_xlabel("Variation of $d$ (%)")
+        box.set_title("(c) Split of $d$")
+        h = [plt.Line2D([], [], ls="-", marker=LLM_STYLE[j][1], color=LLM_STYLE[j][0], ms=4, lw=1) for j in range(4)]
+        fig.legend(h, LLMS, loc="lower center", ncol=4, frameon=False, bbox_to_anchor=(0.5, 0.045))
+        h = [plt.Rectangle((0, 0), 1, 1, fc=GREY, ec=GREY), plt.Rectangle((0, 0), 1, 1, fc="white", ec=GREY, hatch="////")]
+        fig.legend(h, ["(c) swapped sentences, $λ$", "(c) kept sentences, 1 − $λ$"], loc="lower center", ncol=2, frameon=False, bbox_to_anchor=(0.5, -0.005))
+        save(fig, "fig4_split.png", 4)
 
 
-def fig_power():
-    """detection rate of the controlled test against the information that U carries about the wording error. Lines join the synthetic flags
-    (omega < 1, 200 draws each); the oracle (omega = 1) is one test, a star at 1 if p < 0.05 and at 0 otherwise; ticks mark the real
-    explainers. Panel (a) uses the within-turbine-year correlation (the gate's control is matched per turbine), panel (b) the farm-year one."""
-    from matplotlib.lines import Line2D
-    pw = pd.read_csv(os.path.join(A, "headroom_power.csv"))
-    real = pd.read_csv(os.path.join(A, "headroom_real_flags.csv"))
-    Y = "detected at p < 0.05"
-    subs = [("HoT test", BLUE, "o"), ("Kelmarsh", GREEN, "s")]
+def fig_susceptible():
+    """(a) correlation of the spread on the main report with the later change; (b) ratings moved by more than half a letter step above and
+    below the median spread of the development years"""
+    e5, b = pd.read_csv(os.path.join(X, "e5_susceptibility.csv")), pd.read_csv(os.path.join(X, "e5b_split.csv"))
+    llms = LLMS
+    subs = [("HoT development", "Hill of Towie\ndevelopment"), ("HoT test", "Hill of Towie\ntest"), ("Kelmarsh", "Kelmarsh")]
+    s = e5[e5["known before"] == "Spread of the letters"]
     with plt.rc_context(PRINT):
-        fig, axes = plt.subplots(1, 2, figsize=(FULL, 3.15), sharey=True)
-        panels = [(axes[0], "gate", "Spearman within turbine-years", "(a) Gate against matched random removal", "Within-turbine correlation of $U$ with the wording error"),
-                  (axes[1], "widening", "Spearman of U with the wording error", "(b) Widening against width-matched widening", "Farm-year correlation of $U$ with the wording error")]
-        for ax, use, X, title, xl in panels:
-            g0 = pw[pw.use == use]
-            for setting, ls in zip(sorted(g0.setting.unique(), reverse=True), ("-", "--")):
-                for sub, col, mk in subs:
-                    g = g0[(g0.setting == setting) & (g0.subset == sub)].sort_values("w")
-                    syn, orc = g[g.w < 1], g[g.w == 1]
-                    ax.plot(syn[X], syn[Y], ls=ls, marker=mk, color=col, ms=3.5, lw=1.1)
-                    dx = (0.0 if sub == "HoT test" else 0.08) + (0.0 if ls == "-" else 0.04)  # the oracles would sit on one point
-                    ax.plot(orc[X] + dx, orc[Y], ls="none", marker="*", ms=8, mfc=col if ls == "-" else "white", mec=col, mew=1.0)
-            for sub, col, mk in subs:
-                r = real[(real.subset == sub) & real[X].notna()][X]
-                ax.plot(r, np.full(len(r), -0.04 if sub == "HoT test" else -0.08), "|", color=col, ms=7, mew=1.2)
-            ax.set_ylim(-0.12, 1.06)
-            ax.set_xlim(-0.32, 1.17)
-            ax.set_xlabel(xl)
-            ax.set_title(title)
-            ax.grid(alpha=0.25, lw=0.5)
-        axes[0].set_ylabel("Detection rate (draws with $p$ < 0.05)")
-        h = [Line2D([], [], color=BLUE, marker="o", ms=3.5, lw=1.1, label="Hill of Towie test"),
-             Line2D([], [], color=GREEN, marker="s", ms=3.5, lw=1.1, label="Kelmarsh"),
-             Line2D([], [], color="black", lw=1.1, ls="-", label="gate $q$ = 0.9; widening $λ$ = 4"),
-             Line2D([], [], color="black", lw=1.1, ls="--", label="gate $q$ = 0.7"),
-             Line2D([], [], color="black", ls="none", marker="*", ms=8, label="oracle, one test (open: $q$ = 0.7)"),
-             Line2D([], [], color="black", ls="none", marker="|", ms=7, mew=1.2, label="real explainers")]
-        fig.tight_layout(w_pad=0.8, rect=(0, 0.16, 1, 1))
-        fig.legend(handles=h, loc="lower center", ncol=3, frameon=False, bbox_to_anchor=(0.5, 0.0), columnspacing=1.2)
-        save(fig, "fig6_power.png", 6)
+        fig, axes = plt.subplots(1, 2, figsize=(FULL, 2.95), gridspec_kw={"width_ratios": [1.0, 1.25]})
+        ax = axes[0]
+        for j, llm in enumerate(llms):
+            c, mk = LLM_STYLE[j]
+            g = s[s.LLM == llm].set_index("subset").loc[[k for k, _ in subs]]
+            v = g["Spearman with change"].values
+            ax.errorbar(np.arange(3) + (j - 1.5) * 0.17, v, yerr=[v - g["CI low"], g["CI high"] - v], fmt=mk, color=c, ms=4, capsize=1.8, lw=0.9, label=llm)
+        ax.axhline(0, color="black", lw=0.8, ls="--")
+        ax.set_xticks(range(3), [t for _, t in subs], fontsize=7.5)
+        ax.set_xlim(-0.5, 2.5)
+        ax.set_ylabel("Spearman correlation of the\nspread $σ$ with the later change")
+        ax.set_title("(a) Spread against change")
+        ax.grid(axis="y", color="#ebebeb", lw=0.5)
+        ax = axes[1]
+        x, ticks = 0.0, []
+        for sub, name in subs[1:]:
+            start = x
+            for j, llm in enumerate(llms):
+                r = b[(b.LLM == llm) & (b.subset == sub)].iloc[0]
+                ax.bar(x, 100 * r["moved, below"], 0.36, color="white", edgecolor=LLM_STYLE[j][0], lw=1.0, hatch="////")
+                ax.bar(x + 0.38, 100 * r["moved, above"], 0.36, color=LLM_STYLE[j][0], edgecolor=LLM_STYLE[j][0], lw=1.0)
+                x += 1.0
+            ticks.append(((start + x - 1 + 0.38) / 2, name.replace("\n", " ")))
+            x += 0.6
+        ax.set_xticks([t for t, _ in ticks], [t for _, t in ticks])
+        ax.set_ylabel("Ratings moved by more than\nhalf a letter step (%)")
+        ax.set_title("(b) Split at the fixed median spread")
+        ax.grid(axis="y", color="#ebebeb", lw=0.5)
+        ax.set_axisbelow(True)
+        ax.legend([plt.Rectangle((0, 0), 1, 1, fc="white", ec=GREY, hatch="////"), plt.Rectangle((0, 0), 1, 1, fc=GREY, ec=GREY)],
+                  ["spread at or below", "spread above"], loc="upper center", ncol=2)
+        ax.set_ylim(0, 72)
+        fig.tight_layout(w_pad=0.8, rect=(0, 0.07, 1, 1))
+        llm_legend(fig, llms)
+        save(fig, "fig5_susceptible.png", 5)
 
 
 def main():
     os.makedirs(OUT, exist_ok=True)
     fig_flow()
-    fig_data()
-    fig_explainers()
-    fig_follows()
-    fig_controls()
-    fig_power()
+    fig_example()
+    fig_xai()
+    fig_facts()
+    fig_split()
+    fig_susceptible()
     print("wrote", sorted(os.listdir(OUT)))
 
 

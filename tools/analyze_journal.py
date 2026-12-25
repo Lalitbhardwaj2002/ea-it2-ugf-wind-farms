@@ -874,7 +874,7 @@ def figures(tab, t, out):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
-    col = {"Shapley": "#2f9a5a", "gradient": "#3b78c4", "internals": "#8350b8", "self-explanation": "#c4455c"}
+    col = {"Shapley": "#2f9a5a", "gradient": "#3b78c4", "internals": "#8350b8", "self-explanation": "#c4455c", "perturbation": "#d9822b"}
     a = tab[tab.subset == "all"]
     fig, ax = plt.subplots(1, 2, figsize=(10, 3.8), dpi=200)
     for _, r in a.iterrows():

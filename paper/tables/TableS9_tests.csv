@@ -1,0 +1,97 @@
+Family,Comparison,Difference,Effect,n,p,Holm p
+"Qwen3-4B, faithfulness gain","Shapley, exact vs KernelSHAP",0.0105 (0.0079 to 0.0130),0.96,27,<0.001,<0.001
+"Qwen3-4B, faithfulness gain","Shapley, exact vs Saliency",0.0750 (0.0673 to 0.0829),1.00,27,<0.001,<0.001
+"Qwen3-4B, faithfulness gain","Shapley, exact vs Input × gradient",0.0849 (0.0784 to 0.0919),1.00,27,<0.001,<0.001
+"Qwen3-4B, faithfulness gain","Shapley, exact vs Attention",0.0928 (0.0857 to 0.0996),1.00,27,<0.001,<0.001
+"Qwen3-4B, faithfulness gain","Shapley, exact vs Self-rationale",0.0193 (0.0159 to 0.0231),1.00,27,<0.001,<0.001
+"Qwen3-4B, plausibility","Saliency vs Shapley, exact",0.0372 (0.0327 to 0.0414),1.00,27,<0.001,<0.001
+"Qwen3-4B, plausibility",Saliency vs KernelSHAP,0.0653 (0.0589 to 0.0713),1.00,27,<0.001,<0.001
+"Qwen3-4B, plausibility",Saliency vs Input × gradient,0.0556 (0.0509 to 0.0606),1.00,27,<0.001,<0.001
+"Qwen3-4B, plausibility",Saliency vs Attention,0.1441 (0.1360 to 0.1523),1.00,27,<0.001,<0.001
+"Qwen3-4B, plausibility",Saliency vs Self-rationale,0.0819 (0.0775 to 0.0864),1.00,27,<0.001,<0.001
+"Qwen3-4B, irrelevant share","Self-rationale vs Shapley, exact",0.0787 (0.0762 to 0.0811),1.00,27,<0.001,<0.001
+"Qwen3-4B, irrelevant share",Self-rationale vs KernelSHAP,0.1112 (0.1065 to 0.1156),1.00,27,<0.001,<0.001
+"Qwen3-4B, irrelevant share",Self-rationale vs Saliency,0.1031 (0.1009 to 0.1053),1.00,27,<0.001,<0.001
+"Qwen3-4B, irrelevant share",Self-rationale vs Input × gradient,0.0978 (0.0939 to 0.1019),1.00,27,<0.001,<0.001
+"Qwen3-4B, irrelevant share",Self-rationale vs Attention,0.2398 (0.2341 to 0.2457),1.00,27,<0.001,<0.001
+"Qwen3-8B (4-bit), faithfulness gain",Self-rationale vs KernelSHAP,0.0022 (0.0003 to 0.0041),0.49,27,0.025,0.025
+"Qwen3-8B (4-bit), plausibility",Self-rationale vs KernelSHAP,0.0138 (0.0074 to 0.0203),0.67,27,0.002,0.002
+"Qwen3-8B (4-bit), irrelevant share",Self-rationale vs KernelSHAP,0.1477 (0.1415 to 0.1544),1.00,27,<0.001,<0.001
+"Phi-3.5-mini, faithfulness gain","Shapley, exact vs KernelSHAP",0.0113 (0.0077 to 0.0151),0.97,27,<0.001,<0.001
+"Phi-3.5-mini, faithfulness gain","Shapley, exact vs Saliency",0.0194 (0.0143 to 0.0248),0.97,27,<0.001,<0.001
+"Phi-3.5-mini, faithfulness gain","Shapley, exact vs Input × gradient",0.0381 (0.0340 to 0.0428),1.00,27,<0.001,<0.001
+"Phi-3.5-mini, faithfulness gain","Shapley, exact vs Attention",0.0466 (0.0408 to 0.0528),1.00,27,<0.001,<0.001
+"Phi-3.5-mini, faithfulness gain","Shapley, exact vs LIME",0.0554 (0.0499 to 0.0619),1.00,27,<0.001,<0.001
+"Phi-3.5-mini, faithfulness gain","Shapley, exact vs Self-rationale",0.0263 (0.0222 to 0.0306),1.00,27,<0.001,<0.001
+"Phi-3.5-mini, plausibility","Saliency vs Shapley, exact",0.0343 (0.0296 to 0.0392),1.00,27,<0.001,<0.001
+"Phi-3.5-mini, plausibility",Saliency vs KernelSHAP,0.0690 (0.0634 to 0.0742),1.00,27,<0.001,<0.001
+"Phi-3.5-mini, plausibility",Saliency vs Input × gradient,0.0595 (0.0560 to 0.0629),1.00,27,<0.001,<0.001
+"Phi-3.5-mini, plausibility",Saliency vs Attention,0.1057 (0.1013 to 0.1100),1.00,27,<0.001,<0.001
+"Phi-3.5-mini, plausibility",Saliency vs LIME,0.1732 (0.1650 to 0.1813),1.00,27,<0.001,<0.001
+"Phi-3.5-mini, plausibility",Saliency vs Self-rationale,0.0780 (0.0739 to 0.0823),1.00,27,<0.001,<0.001
+"Phi-3.5-mini, irrelevant share","Self-rationale vs Shapley, exact",0.0799 (0.0758 to 0.0837),1.00,27,<0.001,<0.001
+"Phi-3.5-mini, irrelevant share",Self-rationale vs KernelSHAP,0.1245 (0.1195 to 0.1294),1.00,27,<0.001,<0.001
+"Phi-3.5-mini, irrelevant share",Self-rationale vs Saliency,0.1200 (0.1179 to 0.1222),1.00,27,<0.001,<0.001
+"Phi-3.5-mini, irrelevant share",Self-rationale vs Input × gradient,0.1062 (0.1016 to 0.1109),1.00,27,<0.001,<0.001
+"Phi-3.5-mini, irrelevant share",Self-rationale vs Attention,0.2204 (0.2142 to 0.2267),1.00,27,<0.001,<0.001
+"Phi-3.5-mini, irrelevant share",Self-rationale vs LIME,0.2474 (0.2390 to 0.2558),1.00,27,<0.001,<0.001
+"Granite-3.3-2B, faithfulness gain","Shapley, exact vs KernelSHAP",0.0127 (0.0091 to 0.0162),0.89,27,<0.001,<0.001
+"Granite-3.3-2B, faithfulness gain","Shapley, exact vs Saliency",0.0184 (0.0123 to 0.0245),0.84,27,<0.001,<0.001
+"Granite-3.3-2B, faithfulness gain","Shapley, exact vs Input × gradient",0.0225 (0.0157 to 0.0292),0.89,27,<0.001,<0.001
+"Granite-3.3-2B, faithfulness gain","Shapley, exact vs Integrated gradients",0.0432 (0.0362 to 0.0507),1.00,27,<0.001,<0.001
+"Granite-3.3-2B, faithfulness gain","Shapley, exact vs DeepLIFT",0.0307 (0.0235 to 0.0378),0.95,27,<0.001,<0.001
+"Granite-3.3-2B, faithfulness gain","Shapley, exact vs Attention",0.0320 (0.0246 to 0.0388),0.97,27,<0.001,<0.001
+"Granite-3.3-2B, faithfulness gain","Shapley, exact vs Self-rationale",0.0229 (0.0166 to 0.0292),0.94,27,<0.001,<0.001
+"Granite-3.3-2B, plausibility","Saliency vs Shapley, exact",0.1766 (0.1695 to 0.1837),1.00,27,<0.001,<0.001
+"Granite-3.3-2B, plausibility",Saliency vs KernelSHAP,0.1850 (0.1771 to 0.1931),1.00,27,<0.001,<0.001
+"Granite-3.3-2B, plausibility",Saliency vs Input × gradient,0.0609 (0.0559 to 0.0661),1.00,27,<0.001,<0.001
+"Granite-3.3-2B, plausibility",Saliency vs Integrated gradients,0.1126 (0.1065 to 0.1189),1.00,27,<0.001,<0.001
+"Granite-3.3-2B, plausibility",Saliency vs DeepLIFT,0.0804 (0.0748 to 0.0861),1.00,27,<0.001,<0.001
+"Granite-3.3-2B, plausibility",Saliency vs Attention,0.1264 (0.1220 to 0.1311),1.00,27,<0.001,<0.001
+"Granite-3.3-2B, plausibility",Saliency vs Self-rationale,0.1216 (0.1156 to 0.1277),1.00,27,<0.001,<0.001
+"Granite-3.3-2B, irrelevant share","Self-rationale vs Shapley, exact",0.2111 (0.2010 to 0.2217),1.00,27,<0.001,<0.001
+"Granite-3.3-2B, irrelevant share",Self-rationale vs KernelSHAP,0.2178 (0.2069 to 0.2285),1.00,27,<0.001,<0.001
+"Granite-3.3-2B, irrelevant share",Self-rationale vs Saliency,0.0617 (0.0540 to 0.0694),1.00,27,<0.001,<0.001
+"Granite-3.3-2B, irrelevant share",Self-rationale vs Input × gradient,0.0686 (0.0590 to 0.0781),1.00,27,<0.001,<0.001
+"Granite-3.3-2B, irrelevant share",Self-rationale vs Integrated gradients,0.1230 (0.1124 to 0.1335),1.00,27,<0.001,<0.001
+"Granite-3.3-2B, irrelevant share",Self-rationale vs DeepLIFT,0.0930 (0.0844 to 0.1017),1.00,27,<0.001,<0.001
+"Granite-3.3-2B, irrelevant share",Self-rationale vs Attention,0.1871 (0.1780 to 0.1966),1.00,27,<0.001,<0.001
+"Qwen3-4B, response","Shapley, exact, U with 2 vs 0 facts",0.0486,1.00,27,<0.001,<0.001
+"Qwen3-4B, response","KernelSHAP, U with 2 vs 0 facts",0.0423,0.90,27,<0.001,<0.001
+"Qwen3-4B, response","Self-rationale, U with 2 vs 0 facts",0.1356,1.00,26,<0.001,<0.001
+"Qwen3-4B, response","Saliency, U with 2 vs 0 facts",0.1390,1.00,27,<0.001,<0.001
+"Qwen3-4B, response","Input × gradient, U with 2 vs 0 facts",0.1178,1.00,27,<0.001,<0.001
+"Qwen3-4B, response","Attention, U with 2 vs 0 facts",0.1395,0.99,27,<0.001,<0.001
+"Qwen3-8B (4-bit), response","KernelSHAP, U with 2 vs 0 facts",0.0375,0.70,27,<0.001,<0.001
+"Qwen3-8B (4-bit), response","Self-rationale, U with 2 vs 0 facts",0.1544,1.00,27,<0.001,<0.001
+"Phi-3.5-mini, response","Shapley, exact, U with 2 vs 0 facts",0.1086,1.00,27,<0.001,<0.001
+"Phi-3.5-mini, response","KernelSHAP, U with 2 vs 0 facts",0.0850,0.99,27,<0.001,<0.001
+"Phi-3.5-mini, response","LIME, U with 2 vs 0 facts",0.0137,0.27,27,0.229,0.229
+"Phi-3.5-mini, response","Self-rationale, U with 2 vs 0 facts",0.1328,1.00,27,<0.001,<0.001
+"Phi-3.5-mini, response","Saliency, U with 2 vs 0 facts",0.1378,1.00,27,<0.001,<0.001
+"Phi-3.5-mini, response","Input × gradient, U with 2 vs 0 facts",0.1313,1.00,27,<0.001,<0.001
+"Phi-3.5-mini, response","Attention, U with 2 vs 0 facts",0.1844,0.99,27,<0.001,<0.001
+"Granite-3.3-2B, response","Shapley, exact, U with 2 vs 0 facts",−0.0360,−0.66,27,0.002,0.004
+"Granite-3.3-2B, response","KernelSHAP, U with 2 vs 0 facts",−0.0177,−0.33,27,0.135,0.135
+"Granite-3.3-2B, response","Self-rationale, U with 2 vs 0 facts",0.1371,0.97,26,<0.001,<0.001
+"Granite-3.3-2B, response","Saliency, U with 2 vs 0 facts",0.1527,1.00,27,<0.001,<0.001
+"Granite-3.3-2B, response","Input × gradient, U with 2 vs 0 facts",0.1501,1.00,27,<0.001,<0.001
+"Granite-3.3-2B, response","Integrated gradients, U with 2 vs 0 facts",0.0709,0.96,27,<0.001,<0.001
+"Granite-3.3-2B, response","DeepLIFT, U with 2 vs 0 facts",0.0968,1.00,27,<0.001,<0.001
+"Granite-3.3-2B, response","Attention, U with 2 vs 0 facts",0.1351,0.98,27,<0.001,<0.001
+"Neutral twins, saliency","Qwen3-4B, U per token, misleading vs neutral",0.0880 (0.0841 to 0.0917),1.00,27,<0.001,<0.001
+"Neutral twins, saliency","Phi-3.5-mini, U per token, misleading vs neutral",0.0914 (0.0864 to 0.0963),1.00,27,<0.001,<0.001
+"Neutral twins, saliency","Granite-3.3-2B, U per token, misleading vs neutral",0.0947 (0.0899 to 0.0996),1.00,27,<0.001,<0.001
+"Neutral twins, content step","Qwen3-4B, shift the way the facts point",0.0067 (0.0014 to 0.0122),0.40,27,0.073,0.293
+"Neutral twins, content step","Qwen3-8B (4-bit), shift the way the facts point",0.0048 (−0.0080 to 0.0168),0.24,27,0.290,0.633
+"Neutral twins, content step","Phi-3.5-mini, shift the way the facts point",−0.0008 (−0.0069 to 0.0048),−0.04,27,0.859,0.859
+"Neutral twins, content step","Granite-3.3-2B, shift the way the facts point",−0.0034 (−0.0093 to 0.0026),−0.28,27,0.211,0.633
+"Unnamed facts, content step","Qwen3-4B, shift the way the facts point",0.0423 (0.0325 to 0.0520),0.93,27,<0.001,<0.001
+"Unnamed facts, content step","Phi-3.5-mini, shift the way the facts point",0.0296 (0.0215 to 0.0384),0.89,27,<0.001,<0.001
+"Unnamed facts, content step","Granite-3.3-2B, shift the way the facts point",0.0174 (0.0138 to 0.0212),0.99,27,<0.001,<0.001
+Unnamed facts pointing away from the usual rating,"Qwen3-4B, shift the way the facts point",0.0062 (−0.0085 to 0.0205),0.13,27,0.562,0.562
+Unnamed facts pointing away from the usual rating,"Phi-3.5-mini, shift the way the facts point",0.0129 (0.0029 to 0.0227),0.48,27,0.030,0.060
+Unnamed facts pointing away from the usual rating,"Granite-3.3-2B, shift the way the facts point",0.0172 (0.0128 to 0.0223),0.98,27,<0.001,<0.001
+"Unnamed facts, saliency","Qwen3-4B, U per token, unnamed vs agreeing twin",0.0186 (0.0133 to 0.0231),0.90,27,<0.001,<0.001
+"Unnamed facts, saliency","Phi-3.5-mini, U per token, unnamed vs agreeing twin",0.0080 (0.0031 to 0.0131),0.54,27,0.012,0.024
+"Unnamed facts, saliency","Granite-3.3-2B, U per token, unnamed vs agreeing twin",0.0012 (−0.0027 to 0.0050),0.13,27,0.578,0.578

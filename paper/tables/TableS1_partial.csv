@@ -1,0 +1,16 @@
+Measure,"LIME, Phi-3.5-mini","Integrated gradients, Granite-3.3-2B","DeepLIFT, Granite-3.3-2B"
+Faithfulness gain,0.001 (−0.002 to 0.004),0.006 (0.002 to 0.011),0.019 (0.014 to 0.024)
+Sufficiency gain,−0.001,0.026,0.027
+Plausibility (average precision),0.813,0.880,0.913
+Precision@6,0.752,0.776,0.816
+Irrelevant share U,0.247,0.154,0.124
+Stability τ,0.01,0.05,0.10
+Seconds per explanation,25.3,8.1,1.3
+Response (AUROC),0.52 (0.47 to 0.56),0.63 (0.58 to 0.67),0.71 (0.67 to 0.74)
+Response per token,0.44,0.58,0.65
+"Exposure, 0 / 1 / 2 facts",0.67 / 0.42 / 0.72,0.39 / 0.38 / 0.65,0.24 / 0.38 / 0.58
+Own ahead,45 %,47 %,54 %
+"V and |d|, 1 / 2 facts",−0.06 / −0.02,0.06 / 0.02,0.04 / 0.00
+"X and d, 1 fact",0.14 (0.06 to 0.23),−0.02 (−0.17 to 0.13),−0.11 (−0.27 to 0.04)
+"X and d, 2 facts",−0.08 (−0.19 to 0.04),0.28 (0.16 to 0.39),−0.01 (−0.14 to 0.11)
+Relative error of Eq. (6),1.9,4.1,7.1

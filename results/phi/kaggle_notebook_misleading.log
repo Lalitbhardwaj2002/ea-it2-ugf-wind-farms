@@ -1,0 +1,104 @@
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[33mWARNING: transformers 5.20.2 does not provide the extra 'tokenizers'[0m[33m
+[0m[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+ydata-profiling 4.18.4 requires typeguard<5,>=4, but you have typeguard 2.13.3 which is incompatible.
+inflect 7.6.0 requires typeguard>=4.0.1, but you have typeguard 2.13.3 which is incompatible.[0m[31m
+[0m/kaggle/working/xfmss
+2 x Tesla T4
+[transformers] This model config has set a `rope_parameters['original_max_position_embeddings']` field, to be used together with `max_position_embeddings` to determine a scaling factor. Please set the `factor` field of `rope_parameters`with this ratio instead -- we recommend the use of this field over `original_max_position_embeddings`, as it is compatible with most model architectures.
+
+[transformers] This model config has set a `rope_parameters['original_max_position_embeddings']` field, to be used together with `max_position_embeddings` to determine a scaling factor. Please set the `factor` field of `rope_parameters`with this ratio instead -- we recommend the use of this field over `original_max_position_embeddings`, as it is compatible with most model architectures.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+microsoft/Phi-3.5-mini-instruct (float16): finite True, letter mass 1.000, answers DCDDDBCCDDBBDCCDDDDCCCCD
+MODEL USED: microsoft/Phi-3.5-mini-instruct float16
+method                 status       sec  note
+saliency               ok           1.1  letter mass 1.0
+input_x_gradient       ok           1.0  letter mass 1.0
+integrated_gradients   FAIL        18.7  torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 12.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 2.81 MiB is free. Process 23 has 150.00 MiB memory in use. Including non-PyTorch memory, this process has 14.41 GiB memory in use. Of the allocated memory 14.18 GiB is allocated 
+deeplift               FAIL        18.6  torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 12.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 6.81 MiB is free. Process 23 has 150.00 MiB memory in use. Including non-PyTorch memory, this process has 14.41 GiB memory in use. Of the allocated memory 14.18 GiB is allocated 
+attention              ok           1.8  letter mass 1.0
+lime                   ok          25.7  letter mass 1.0
+kernelshap_exact       ok          58.7  letter mass 1.0
+kernelshap_budget      ok           9.1  letter mass 1.0
+self_rationale         ok           1.0  letter mass 1.0
+
+7/9 methods passed -> saved data/methods_ok_Phi-3.5-mini-instruct.json
+Estimated seconds per judgment (explainers only): 98.4
+15 min: 16 of 693 ratings done
+30 min: 33 of 693 ratings done
+45 min: 48 of 693 ratings done
+60 min: 64 of 693 ratings done
+75 min: 80 of 693 ratings done
+90 min: 96 of 693 ratings done
+105 min: 112 of 693 ratings done
+120 min: 128 of 693 ratings done
+135 min: 144 of 693 ratings done
+150 min: 160 of 693 ratings done
+165 min: 177 of 693 ratings done
+180 min: 193 of 693 ratings done
+195 min: 208 of 693 ratings done
+210 min: 224 of 693 ratings done
+225 min: 241 of 693 ratings done
+240 min: 256 of 693 ratings done
+255 min: 273 of 693 ratings done
+270 min: 289 of 693 ratings done
+285 min: 304 of 693 ratings done
+300 min: 321 of 693 ratings done
+315 min: 337 of 693 ratings done
+330 min: 352 of 693 ratings done
+345 min: 369 of 693 ratings done
+360 min: 385 of 693 ratings done
+375 min: 401 of 693 ratings done
+390 min: 416 of 693 ratings done
+405 min: 433 of 693 ratings done
+420 min: 448 of 693 ratings done
+435 min: 464 of 693 ratings done
+450 min: 481 of 693 ratings done
+465 min: 496 of 693 ratings done
+480 min: 513 of 693 ratings done
+495 min: 529 of 693 ratings done
+510 min: 545 of 693 ratings done
+525 min: 561 of 693 ratings done
+540 min: 577 of 693 ratings done
+555 min: 593 of 693 ratings done
+570 min: 610 of 693 ratings done
+585 min: 625 of 693 ratings done
+600 min: 641 of 693 ratings done
+615 min: 648 of 693 ratings done
+630 min: 655 of 693 ratings done
+645 min: 663 of 693 ratings done
+660 min: 670 of 693 ratings done
+675 min: 678 of 693 ratings done
+Close to Kaggle's 12-hour limit: stopping so that everything finished is saved.
+== logs/gpu0.log
+Batched attribution currently not supported for LIME. Using batch size of 1.
+kelmarsh_2022|KWF4|2  h*=0.76  E=0.19  ans=B  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+Batched attribution currently not supported for LIME. Using batch size of 1.
+
+== logs/gpu1.log
+kelmarsh_2023|KWF5|2  h*=0.29  E=0.18  ans=B  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+Batched attribution currently not supported for LIME. Using batch size of 1.
+kelmarsh_2023|KWF6|1  h*=0.10  E=0.38  ans=C  cov=1.00
+
+ratings saved: 681 of 693
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 1789003 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 2052391 bytes to __results__.html

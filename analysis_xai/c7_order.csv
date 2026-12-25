@@ -1,0 +1,10 @@
+LLM,subset,"Shapley, exact","KernelSHAP, 32 samples",Saliency,Input x gradient,Attention,Self-rationale,Deletion
+Qwen3-4B,HoT development,1.0,3.0,5.0,6.0,7.0,4.0,2.0
+Qwen3-4B,HoT test,1.0,3.0,5.0,6.0,7.0,4.0,2.0
+Qwen3-4B,Kelmarsh,1.0,2.0,5.0,7.0,6.0,4.0,3.0
+Phi-3.5-mini,HoT development,2.0,3.0,4.0,6.0,7.0,5.0,1.0
+Phi-3.5-mini,HoT test,2.0,3.0,4.0,6.0,7.0,5.0,1.0
+Phi-3.5-mini,Kelmarsh,2.0,3.0,4.0,6.0,7.0,5.0,1.0
+Granite-3.3-2B,HoT development,2.0,3.0,4.0,5.0,7.0,6.0,1.0
+Granite-3.3-2B,HoT test,2.0,3.0,4.0,5.0,7.0,6.0,1.0
+Granite-3.3-2B,Kelmarsh,2.0,3.0,5.0,6.0,7.0,4.0,1.0

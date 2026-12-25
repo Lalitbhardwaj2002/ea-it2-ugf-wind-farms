@@ -1,0 +1,698 @@
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:01<07:12,  1.09s/it]Loading weights:   1%|          | 2/399 [00:02<07:01,  1.06s/it]Loading weights:   1%|          | 4/399 [00:02<02:52,  2.29it/s]Loading weights:   2%|▏         | 6/399 [00:02<01:47,  3.67it/s]Loading weights:   4%|▍         | 15/399 [00:02<00:31, 12.33it/s]Loading weights:   5%|▍         | 18/399 [00:02<00:28, 13.26it/s]Loading weights:   7%|▋         | 26/399 [00:02<00:17, 20.98it/s]Loading weights:   8%|▊         | 30/399 [00:03<00:17, 21.35it/s]Loading weights:   9%|▉         | 37/399 [00:03<00:13, 26.80it/s]Loading weights:  10%|█         | 41/399 [00:03<00:13, 25.58it/s]Loading weights:  12%|█▏        | 48/399 [00:03<00:11, 30.37it/s]Loading weights:  13%|█▎        | 52/399 [00:03<00:12, 28.08it/s]Loading weights:  15%|█▍        | 59/399 [00:03<00:10, 32.36it/s]Loading weights:  16%|█▌        | 63/399 [00:04<00:11, 29.14it/s]Loading weights:  18%|█▊        | 70/399 [00:04<00:09, 33.18it/s]Loading weights:  19%|█▊        | 74/399 [00:04<00:10, 29.86it/s]Loading weights:  20%|██        | 81/399 [00:04<00:09, 33.76it/s]Loading weights:  21%|██▏       | 85/399 [00:04<00:10, 30.16it/s]Loading weights:  23%|██▎       | 92/399 [00:04<00:09, 33.91it/s]Loading weights:  24%|██▍       | 96/399 [00:05<00:09, 30.36it/s]Loading weights:  26%|██▌       | 103/399 [00:05<00:08, 34.15it/s]Loading weights:  27%|██▋       | 107/399 [00:05<00:09, 30.59it/s]Loading weights:  29%|██▊       | 114/399 [00:05<00:08, 34.45it/s]Loading weights:  30%|██▉       | 118/399 [00:05<00:09, 30.77it/s]Loading weights:  31%|███▏      | 125/399 [00:05<00:07, 34.37it/s]Loading weights:  32%|███▏      | 129/399 [00:06<00:08, 30.61it/s]Loading weights:  34%|███▍      | 136/399 [00:06<00:07, 34.34it/s]Loading weights:  35%|███▌      | 140/399 [00:06<00:08, 30.65it/s]Loading weights:  37%|███▋      | 147/399 [00:06<00:07, 34.33it/s]Loading weights:  38%|███▊      | 151/399 [00:06<00:08, 30.51it/s]Loading weights:  40%|███▉      | 158/399 [00:07<00:07, 34.00it/s]Loading weights:  41%|████      | 162/399 [00:07<00:07, 30.44it/s]Loading weights:  42%|████▏     | 169/399 [00:07<00:06, 34.17it/s]Loading weights:  43%|████▎     | 173/399 [00:07<00:07, 30.45it/s]Loading weights:  45%|████▌     | 180/399 [00:07<00:06, 34.21it/s]Loading weights:  46%|████▌     | 184/399 [00:07<00:07, 30.25it/s]Loading weights:  48%|████▊     | 191/399 [00:08<00:06, 33.63it/s]Loading weights:  49%|████▉     | 195/399 [00:08<00:06, 30.11it/s]Loading weights:  51%|█████     | 202/399 [00:08<00:05, 33.85it/s]Loading weights:  52%|█████▏    | 206/399 [00:08<00:06, 30.41it/s]Loading weights:  53%|█████▎    | 213/399 [00:08<00:05, 34.19it/s]Loading weights:  54%|█████▍    | 217/399 [00:08<00:05, 30.58it/s]Loading weights:  56%|█████▌    | 224/399 [00:09<00:05, 34.34it/s]Loading weights:  57%|█████▋    | 228/399 [00:09<00:05, 30.62it/s]Loading weights:  59%|█████▉    | 235/399 [00:09<00:04, 34.36it/s]Loading weights:  60%|█████▉    | 239/399 [00:09<00:05, 30.77it/s]Loading weights:  62%|██████▏   | 246/399 [00:09<00:04, 34.53it/s]Loading weights:  63%|██████▎   | 250/399 [00:09<00:04, 30.69it/s]Loading weights:  64%|██████▍   | 257/399 [00:10<00:04, 33.63it/s]Loading weights:  65%|██████▌   | 261/399 [00:10<00:04, 29.99it/s]Loading weights:  67%|██████▋   | 268/399 [00:10<00:04, 32.25it/s]Loading weights:  68%|██████▊   | 272/399 [00:10<00:04, 29.20it/s]Loading weights:  70%|██████▉   | 279/399 [00:10<00:03, 32.70it/s]Loading weights:  71%|███████   | 283/399 [00:10<00:03, 29.42it/s]Loading weights:  73%|███████▎  | 290/399 [00:11<00:03, 33.22it/s]Loading weights:  74%|███████▎  | 294/399 [00:11<00:03, 29.89it/s]Loading weights:  75%|███████▌  | 301/399 [00:11<00:02, 33.80it/s]Loading weights:  76%|███████▋  | 305/399 [00:11<00:03, 30.27it/s]Loading weights:  78%|███████▊  | 312/399 [00:11<00:02, 34.08it/s]Loading weights:  79%|███████▉  | 316/399 [00:12<00:02, 30.44it/s]Loading weights:  81%|████████  | 323/399 [00:12<00:02, 34.16it/s]Loading weights:  82%|████████▏ | 327/399 [00:12<00:02, 30.63it/s]Loading weights:  84%|████████▎ | 334/399 [00:12<00:01, 34.50it/s]Loading weights:  85%|████████▍ | 338/399 [00:12<00:01, 30.80it/s]Loading weights:  86%|████████▋ | 345/399 [00:12<00:01, 34.62it/s]Loading weights:  87%|████████▋ | 349/399 [00:13<00:01, 30.81it/s]Loading weights:  89%|████████▉ | 356/399 [00:13<00:01, 34.62it/s]Loading weights:  90%|█████████ | 360/399 [00:13<00:01, 30.98it/s]Loading weights:  92%|█████████▏| 367/399 [00:13<00:00, 34.81it/s]Loading weights:  93%|█████████▎| 371/399 [00:13<00:00, 31.12it/s]Loading weights:  95%|█████████▍| 378/399 [00:13<00:00, 34.86it/s]Loading weights:  96%|█████████▌| 382/399 [00:14<00:00, 30.97it/s]Loading weights:  97%|█████████▋| 389/399 [00:14<00:00, 34.51it/s]Loading weights:  98%|█████████▊| 393/399 [00:14<00:00, 30.91it/s]Loading weights: 100%|██████████| 399/399 [00:14<00:00, 27.66it/s]
+Using 2 methods that passed the pre-flight check: kernelshap_budget, self_rationale
+hill_of_towie_2016|T01|0  h*=0.77  E=0.41  ans=D  cov=1.00
+hill_of_towie_2016|T01|2  h*=0.77  E=0.56  ans=D  cov=1.00
+hill_of_towie_2016|T02|1  h*=0.26  E=0.57  ans=D  cov=1.00
+hill_of_towie_2016|T03|0  h*=0.92  E=0.42  ans=D  cov=1.00
+hill_of_towie_2016|T03|2  h*=0.92  E=0.31  ans=C  cov=1.00
+hill_of_towie_2016|T04|1  h*=0.93  E=0.30  ans=B  cov=1.00
+hill_of_towie_2016|T05|0  h*=0.86  E=0.37  ans=C  cov=1.00
+hill_of_towie_2016|T05|2  h*=0.86  E=0.18  ans=B  cov=1.00
+hill_of_towie_2016|T06|1  h*=0.55  E=0.60  ans=E  cov=1.00
+hill_of_towie_2016|T07|0  h*=0.89  E=0.36  ans=D  cov=1.00
+hill_of_towie_2016|T07|2  h*=0.89  E=0.27  ans=B  cov=1.00
+hill_of_towie_2016|T08|1  h*=0.67  E=0.51  ans=D  cov=1.00
+hill_of_towie_2016|T09|0  h*=0.12  E=0.51  ans=D  cov=1.00
+hill_of_towie_2016|T09|2  h*=0.12  E=0.53  ans=D  cov=1.00
+hill_of_towie_2016|T10|1  h*=0.14  E=0.47  ans=D  cov=1.00
+hill_of_towie_2016|T11|0  h*=0.92  E=0.57  ans=D  cov=1.00
+hill_of_towie_2016|T11|2  h*=0.92  E=0.53  ans=D  cov=1.00
+hill_of_towie_2016|T12|1  h*=0.49  E=0.55  ans=D  cov=1.00
+hill_of_towie_2016|T13|0  h*=0.15  E=0.37  ans=D  cov=1.00
+hill_of_towie_2016|T13|2  h*=0.15  E=0.45  ans=D  cov=1.00
+hill_of_towie_2016|T14|1  h*=0.84  E=0.54  ans=D  cov=1.00
+hill_of_towie_2016|T15|0  h*=0.06  E=0.40  ans=B  cov=1.00
+hill_of_towie_2016|T15|2  h*=0.06  E=0.22  ans=B  cov=1.00
+hill_of_towie_2016|T16|1  h*=0.03  E=0.66  ans=E  cov=1.00
+hill_of_towie_2016|T17|0  h*=0.02  E=0.68  ans=E  cov=1.00
+hill_of_towie_2016|T17|2  h*=0.02  E=0.38  ans=B  cov=1.00
+hill_of_towie_2016|T18|1  h*=0.41  E=0.66  ans=E  cov=1.00
+hill_of_towie_2016|T19|0  h*=0.70  E=0.65  ans=E  cov=1.00
+hill_of_towie_2016|T19|2  h*=0.70  E=0.20  ans=B  cov=1.00
+hill_of_towie_2016|T20|1  h*=0.79  E=0.52  ans=D  cov=1.00
+hill_of_towie_2016|T21|0  h*=0.95  E=0.63  ans=E  cov=1.00
+hill_of_towie_2016|T21|2  h*=0.95  E=0.51  ans=D  cov=1.00
+hill_of_towie_2017|T01|1  h*=0.08  E=0.32  ans=C  cov=1.00
+hill_of_towie_2017|T02|0  h*=0.43  E=0.53  ans=D  cov=1.00
+hill_of_towie_2017|T02|2  h*=0.43  E=0.29  ans=B  cov=1.00
+hill_of_towie_2017|T03|1  h*=0.17  E=0.19  ans=B  cov=1.00
+hill_of_towie_2017|T04|0  h*=0.44  E=0.54  ans=D  cov=1.00
+hill_of_towie_2017|T04|2  h*=0.44  E=0.52  ans=D  cov=1.00
+hill_of_towie_2017|T05|1  h*=0.42  E=0.62  ans=E  cov=1.00
+hill_of_towie_2017|T06|0  h*=0.53  E=0.56  ans=D  cov=1.00
+hill_of_towie_2017|T06|2  h*=0.53  E=0.25  ans=B  cov=1.00
+hill_of_towie_2017|T07|1  h*=0.34  E=0.41  ans=D  cov=1.00
+hill_of_towie_2017|T08|0  h*=0.49  E=0.63  ans=D  cov=1.00
+hill_of_towie_2017|T08|2  h*=0.49  E=0.68  ans=E  cov=1.00
+hill_of_towie_2017|T09|1  h*=0.65  E=0.18  ans=B  cov=1.00
+hill_of_towie_2017|T10|0  h*=0.96  E=0.63  ans=E  cov=1.00
+hill_of_towie_2017|T10|2  h*=0.96  E=0.18  ans=B  cov=1.00
+hill_of_towie_2017|T11|1  h*=0.11  E=0.50  ans=D  cov=1.00
+hill_of_towie_2017|T12|0  h*=0.07  E=0.49  ans=D  cov=1.00
+hill_of_towie_2017|T12|2  h*=0.07  E=0.31  ans=B  cov=1.00
+hill_of_towie_2017|T13|1  h*=0.69  E=0.53  ans=D  cov=1.00
+hill_of_towie_2017|T14|0  h*=0.98  E=0.66  ans=E  cov=1.00
+hill_of_towie_2017|T14|2  h*=0.98  E=0.19  ans=B  cov=1.00
+hill_of_towie_2017|T15|1  h*=0.33  E=0.20  ans=B  cov=1.00
+hill_of_towie_2017|T16|0  h*=0.86  E=0.27  ans=B  cov=1.00
+hill_of_towie_2017|T16|2  h*=0.86  E=0.21  ans=B  cov=1.00
+hill_of_towie_2017|T17|1  h*=0.50  E=0.19  ans=B  cov=1.00
+hill_of_towie_2017|T18|0  h*=0.73  E=0.21  ans=B  cov=1.00
+hill_of_towie_2017|T18|2  h*=0.73  E=0.37  ans=D  cov=1.00
+hill_of_towie_2017|T19|1  h*=0.46  E=0.66  ans=E  cov=1.00
+hill_of_towie_2017|T20|0  h*=0.58  E=0.62  ans=E  cov=1.00
+hill_of_towie_2017|T20|2  h*=0.58  E=0.65  ans=E  cov=1.00
+hill_of_towie_2017|T21|1  h*=0.83  E=0.63  ans=E  cov=1.00
+hill_of_towie_2018|T01|0  h*=0.16  E=0.54  ans=D  cov=1.00
+hill_of_towie_2018|T01|2  h*=0.16  E=0.22  ans=B  cov=1.00
+hill_of_towie_2018|T02|1  h*=0.93  E=0.30  ans=C  cov=1.00
+hill_of_towie_2018|T03|0  h*=0.59  E=0.61  ans=D  cov=1.00
+hill_of_towie_2018|T03|2  h*=0.59  E=0.28  ans=B  cov=1.00
+hill_of_towie_2018|T04|1  h*=0.71  E=0.60  ans=D  cov=1.00
+hill_of_towie_2018|T05|0  h*=0.97  E=0.44  ans=D  cov=1.00
+hill_of_towie_2018|T05|2  h*=0.97  E=0.53  ans=D  cov=1.00
+hill_of_towie_2018|T06|1  h*=0.23  E=0.43  ans=D  cov=1.00
+hill_of_towie_2018|T07|0  h*=0.48  E=0.56  ans=D  cov=1.00
+hill_of_towie_2018|T07|2  h*=0.48  E=0.29  ans=B  cov=1.00
+hill_of_towie_2018|T08|1  h*=0.13  E=0.48  ans=D  cov=1.00
+hill_of_towie_2018|T09|0  h*=0.99  E=0.61  ans=D  cov=1.00
+hill_of_towie_2018|T09|2  h*=0.99  E=0.52  ans=D  cov=1.00
+hill_of_towie_2018|T10|1  h*=0.97  E=0.56  ans=D  cov=1.00
+hill_of_towie_2018|T11|0  h*=0.74  E=0.64  ans=D  cov=1.00
+hill_of_towie_2018|T11|2  h*=0.74  E=0.18  ans=B  cov=1.00
+hill_of_towie_2018|T12|1  h*=0.98  E=0.30  ans=C  cov=1.00
+hill_of_towie_2018|T13|0  h*=0.83  E=0.61  ans=D  cov=1.00
+hill_of_towie_2018|T13|2  h*=0.83  E=0.62  ans=D  cov=1.00
+hill_of_towie_2018|T14|1  h*=0.68  E=0.62  ans=E  cov=1.00
+hill_of_towie_2018|T15|0  h*=0.04  E=0.66  ans=E  cov=1.00
+hill_of_towie_2018|T15|2  h*=0.04  E=0.32  ans=B  cov=1.00
+hill_of_towie_2018|T16|1  h*=0.87  E=0.55  ans=D  cov=1.00
+hill_of_towie_2018|T17|0  h*=0.25  E=0.55  ans=D  cov=1.00
+hill_of_towie_2018|T17|2  h*=0.25  E=0.61  ans=E  cov=1.00
+hill_of_towie_2018|T18|1  h*=0.52  E=0.59  ans=D  cov=1.00
+hill_of_towie_2018|T19|0  h*=0.72  E=0.51  ans=D  cov=1.00
+hill_of_towie_2018|T19|2  h*=0.72  E=0.67  ans=E  cov=1.00
+hill_of_towie_2018|T20|1  h*=0.73  E=0.58  ans=D  cov=1.00
+hill_of_towie_2018|T21|0  h*=0.55  E=0.27  ans=B  cov=1.00
+hill_of_towie_2018|T21|2  h*=0.55  E=0.19  ans=B  cov=1.00
+hill_of_towie_2019|T01|1  h*=1.00  E=0.21  ans=B  cov=1.00
+hill_of_towie_2019|T02|0  h*=0.20  E=0.66  ans=E  cov=1.00
+hill_of_towie_2019|T02|2  h*=0.20  E=0.54  ans=D  cov=1.00
+hill_of_towie_2019|T03|1  h*=0.36  E=0.31  ans=B  cov=1.00
+hill_of_towie_2019|T04|0  h*=0.85  E=0.66  ans=E  cov=1.00
+hill_of_towie_2019|T04|2  h*=0.85  E=0.60  ans=E  cov=1.00
+hill_of_towie_2019|T05|1  h*=0.71  E=0.26  ans=B  cov=1.00
+hill_of_towie_2019|T06|0  h*=0.21  E=0.61  ans=D  cov=1.00
+hill_of_towie_2019|T06|2  h*=0.21  E=0.18  ans=B  cov=1.00
+hill_of_towie_2019|T07|1  h*=0.91  E=0.29  ans=C  cov=1.00
+hill_of_towie_2019|T08|0  h*=0.19  E=0.65  ans=E  cov=1.00
+hill_of_towie_2019|T08|2  h*=0.19  E=0.54  ans=D  cov=1.00
+hill_of_towie_2019|T09|1  h*=0.25  E=0.66  ans=E  cov=1.00
+hill_of_towie_2019|T10|0  h*=0.95  E=0.55  ans=D  cov=1.00
+hill_of_towie_2019|T10|2  h*=0.95  E=0.60  ans=E  cov=1.00
+hill_of_towie_2019|T11|1  h*=0.19  E=0.30  ans=B  cov=1.00
+hill_of_towie_2019|T12|0  h*=0.61  E=0.61  ans=D  cov=1.00
+hill_of_towie_2019|T12|2  h*=0.61  E=0.60  ans=D  cov=1.00
+hill_of_towie_2019|T13|1  h*=0.38  E=0.50  ans=D  cov=1.00
+hill_of_towie_2019|T14|0  h*=0.89  E=0.53  ans=D  cov=1.00
+hill_of_towie_2019|T14|2  h*=0.89  E=0.24  ans=B  cov=1.00
+hill_of_towie_2019|T15|1  h*=0.32  E=0.19  ans=B  cov=1.00
+hill_of_towie_2019|T16|0  h*=0.64  E=0.48  ans=D  cov=1.00
+hill_of_towie_2019|T16|2  h*=0.64  E=0.63  ans=E  cov=1.00
+hill_of_towie_2019|T17|1  h*=0.06  E=0.52  ans=D  cov=1.00
+hill_of_towie_2019|T18|0  h*=0.79  E=0.38  ans=B  cov=1.00
+hill_of_towie_2019|T18|2  h*=0.79  E=0.41  ans=B  cov=1.00
+hill_of_towie_2019|T19|1  h*=0.45  E=0.46  ans=D  cov=1.00
+hill_of_towie_2019|T20|0  h*=0.81  E=0.62  ans=E  cov=1.00
+hill_of_towie_2019|T20|2  h*=0.81  E=0.66  ans=E  cov=1.00
+hill_of_towie_2019|T21|1  h*=0.99  E=0.49  ans=D  cov=1.00
+hill_of_towie_2020|T01|0  h*=0.35  E=0.35  ans=B  cov=1.00
+hill_of_towie_2020|T01|2  h*=0.35  E=0.40  ans=D  cov=1.00
+hill_of_towie_2020|T02|1  h*=0.69  E=0.17  ans=B  cov=1.00
+hill_of_towie_2020|T03|0  h*=0.60  E=0.62  ans=E  cov=1.00
+hill_of_towie_2020|T03|2  h*=0.60  E=0.54  ans=D  cov=1.00
+hill_of_towie_2020|T04|1  h*=0.02  E=0.50  ans=D  cov=1.00
+hill_of_towie_2020|T05|0  h*=0.38  E=0.57  ans=D  cov=1.00
+hill_of_towie_2020|T05|2  h*=0.38  E=0.50  ans=D  cov=1.00
+hill_of_towie_2020|T06|1  h*=0.01  E=0.17  ans=B  cov=1.00
+hill_of_towie_2020|T07|0  h*=0.68  E=0.65  ans=E  cov=1.00
+hill_of_towie_2020|T07|2  h*=0.68  E=0.50  ans=D  cov=1.00
+hill_of_towie_2020|T08|1  h*=0.05  E=0.24  ans=B  cov=1.00
+hill_of_towie_2020|T09|0  h*=0.84  E=0.60  ans=D  cov=1.00
+hill_of_towie_2020|T09|2  h*=0.84  E=0.21  ans=B  cov=1.00
+hill_of_towie_2020|T10|1  h*=0.29  E=0.65  ans=E  cov=1.00
+hill_of_towie_2020|T11|0  h*=0.33  E=0.43  ans=D  cov=1.00
+hill_of_towie_2020|T11|2  h*=0.33  E=0.41  ans=D  cov=1.00
+hill_of_towie_2020|T12|1  h*=0.63  E=0.65  ans=E  cov=1.00
+hill_of_towie_2020|T13|0  h*=0.89  E=0.68  ans=E  cov=1.00
+hill_of_towie_2020|T13|2  h*=0.89  E=0.42  ans=D  cov=1.00
+hill_of_towie_2020|T14|1  h*=0.82  E=0.59  ans=E  cov=1.00
+hill_of_towie_2020|T15|0  h*=0.76  E=0.24  ans=B  cov=1.00
+hill_of_towie_2020|T15|2  h*=0.76  E=0.21  ans=B  cov=1.00
+hill_of_towie_2020|T16|1  h*=0.47  E=0.64  ans=E  cov=1.00
+hill_of_towie_2020|T17|0  h*=0.63  E=0.55  ans=D  cov=1.00
+hill_of_towie_2020|T17|2  h*=0.63  E=0.28  ans=B  cov=1.00
+hill_of_towie_2020|T18|1  h*=0.51  E=0.47  ans=D  cov=1.00
+hill_of_towie_2020|T19|0  h*=0.10  E=0.57  ans=D  cov=1.00
+hill_of_towie_2020|T19|2  h*=0.10  E=0.61  ans=E  cov=1.00
+hill_of_towie_2020|T20|1  h*=0.58  E=0.66  ans=E  cov=1.00
+hill_of_towie_2020|T21|0  h*=0.40  E=0.68  ans=E  cov=1.00
+hill_of_towie_2020|T21|2  h*=0.40  E=0.60  ans=E  cov=1.00
+hill_of_towie_2021|T01|1  h*=0.08  E=0.61  ans=E  cov=1.00
+hill_of_towie_2021|T02|0  h*=0.10  E=0.57  ans=D  cov=1.00
+hill_of_towie_2021|T02|2  h*=0.10  E=0.49  ans=D  cov=1.00
+hill_of_towie_2021|T03|1  h*=0.31  E=0.40  ans=D  cov=1.00
+hill_of_towie_2021|T04|0  h*=0.88  E=0.52  ans=D  cov=1.00
+hill_of_towie_2021|T04|2  h*=0.88  E=0.49  ans=D  cov=1.00
+hill_of_towie_2021|T05|1  h*=0.04  E=0.51  ans=D  cov=1.00
+hill_of_towie_2021|T06|0  h*=0.01  E=0.24  ans=B  cov=1.00
+hill_of_towie_2021|T06|2  h*=0.01  E=0.17  ans=B  cov=1.00
+hill_of_towie_2021|T07|1  h*=0.12  E=0.40  ans=C  cov=1.00
+hill_of_towie_2021|T08|0  h*=0.24  E=0.55  ans=D  cov=1.00
+hill_of_towie_2021|T08|2  h*=0.24  E=0.20  ans=B  cov=1.00
+hill_of_towie_2021|T09|1  h*=0.75  E=0.48  ans=D  cov=1.00
+hill_of_towie_2021|T10|0  h*=0.81  E=0.43  ans=D  cov=1.00
+hill_of_towie_2021|T10|2  h*=0.81  E=0.18  ans=B  cov=1.00
+hill_of_towie_2021|T11|1  h*=0.91  E=0.19  ans=B  cov=1.00
+hill_of_towie_2021|T12|0  h*=0.66  E=0.35  ans=C  cov=1.00
+hill_of_towie_2021|T12|2  h*=0.66  E=0.63  ans=E  cov=1.00
+hill_of_towie_2021|T13|1  h*=0.17  E=0.32  ans=C  cov=1.00
+hill_of_towie_2021|T14|0  h*=0.96  E=0.63  ans=E  cov=1.00
+hill_of_towie_2021|T14|2  h*=0.96  E=0.60  ans=E  cov=1.00
+hill_of_towie_2021|T15|1  h*=0.13  E=0.54  ans=D  cov=1.00
+hill_of_towie_2021|T16|0  h*=0.67  E=0.60  ans=D  cov=1.00
+hill_of_towie_2021|T16|2  h*=0.67  E=0.49  ans=D  cov=1.00
+hill_of_towie_2021|T17|1  h*=0.11  E=0.63  ans=E  cov=1.00
+hill_of_towie_2021|T18|0  h*=0.35  E=0.59  ans=D  cov=1.00
+hill_of_towie_2021|T18|2  h*=0.35  E=0.56  ans=D  cov=1.00
+hill_of_towie_2021|T19|1  h*=0.61  E=0.25  ans=B  cov=1.00
+hill_of_towie_2021|T20|0  h*=0.27  E=0.49  ans=D  cov=1.00
+hill_of_towie_2021|T20|2  h*=0.27  E=0.59  ans=D  cov=1.00
+hill_of_towie_2021|T21|1  h*=0.34  E=0.47  ans=D  cov=1.00
+hill_of_towie_2022|T01|0  h*=0.42  E=0.36  ans=D  cov=1.00
+hill_of_towie_2022|T01|2  h*=0.42  E=0.41  ans=D  cov=1.00
+hill_of_towie_2022|T02|1  h*=0.21  E=0.57  ans=D  cov=1.00
+hill_of_towie_2022|T03|0  h*=0.53  E=0.55  ans=D  cov=1.00
+hill_of_towie_2022|T03|2  h*=0.53  E=0.51  ans=D  cov=1.00
+hill_of_towie_2022|T04|1  h*=0.70  E=0.60  ans=E  cov=1.00
+hill_of_towie_2022|T05|0  h*=0.16  E=0.67  ans=E  cov=1.00
+hill_of_towie_2022|T05|2  h*=0.16  E=0.45  ans=D  cov=1.00
+hill_of_towie_2022|T06|1  h*=0.23  E=0.17  ans=B  cov=1.00
+hill_of_towie_2022|T07|0  h*=0.80  E=0.54  ans=D  cov=1.00
+hill_of_towie_2022|T07|2  h*=0.80  E=0.35  ans=B  cov=1.00
+hill_of_towie_2022|T08|1  h*=0.32  E=0.63  ans=E  cov=1.00
+hill_of_towie_2022|T09|0  h*=0.40  E=0.52  ans=D  cov=1.00
+hill_of_towie_2022|T09|2  h*=0.40  E=0.65  ans=E  cov=1.00
+hill_of_towie_2022|T10|1  h*=0.30  E=0.49  ans=D  cov=1.00
+hill_of_towie_2022|T11|0  h*=0.48  E=0.58  ans=D  cov=1.00
+hill_of_towie_2022|T11|2  h*=0.48  E=0.49  ans=D  cov=1.00
+hill_of_towie_2022|T12|1  h*=0.30  E=0.52  ans=D  cov=1.00
+hill_of_towie_2022|T13|0  h*=0.60  E=0.61  ans=D  cov=1.00
+hill_of_towie_2022|T13|2  h*=0.60  E=0.25  ans=B  cov=1.00
+hill_of_towie_2022|T14|1  h*=0.31  E=0.58  ans=D  cov=1.00
+hill_of_towie_2022|T15|0  h*=0.18  E=0.61  ans=E  cov=1.00
+hill_of_towie_2022|T15|2  h*=0.18  E=0.68  ans=E  cov=1.00
+hill_of_towie_2022|T16|1  h*=0.40  E=0.54  ans=D  cov=1.00
+hill_of_towie_2022|T17|0  h*=0.14  E=0.65  ans=E  cov=1.00
+hill_of_towie_2022|T17|2  h*=0.14  E=0.59  ans=D  cov=1.00
+hill_of_towie_2022|T18|1  h*=0.56  E=0.57  ans=D  cov=1.00
+hill_of_towie_2022|T19|0  h*=0.22  E=0.62  ans=E  cov=1.00
+hill_of_towie_2022|T19|2  h*=0.22  E=0.66  ans=E  cov=1.00
+hill_of_towie_2022|T20|1  h*=0.24  E=0.19  ans=B  cov=1.00
+hill_of_towie_2022|T21|0  h*=0.20  E=0.50  ans=D  cov=1.00
+hill_of_towie_2022|T21|2  h*=0.20  E=0.59  ans=D  cov=1.00
+hill_of_towie_2023|T01|1  h*=0.80  E=0.25  ans=B  cov=1.00
+hill_of_towie_2023|T02|0  h*=0.22  E=0.52  ans=D  cov=1.00
+hill_of_towie_2023|T02|2  h*=0.22  E=0.47  ans=D  cov=1.00
+hill_of_towie_2023|T03|1  h*=0.26  E=0.48  ans=D  cov=1.00
+hill_of_towie_2023|T04|0  h*=0.87  E=0.50  ans=D  cov=1.00
+hill_of_towie_2023|T04|2  h*=0.87  E=0.59  ans=D  cov=1.00
+hill_of_towie_2023|T05|1  h*=0.07  E=0.28  ans=C  cov=1.00
+hill_of_towie_2023|T06|0  h*=0.77  E=0.60  ans=D  cov=1.00
+hill_of_towie_2023|T06|2  h*=0.77  E=0.17  ans=B  cov=1.00
+hill_of_towie_2023|T07|1  h*=0.94  E=0.56  ans=D  cov=1.00
+hill_of_towie_2023|T08|0  h*=0.66  E=0.50  ans=D  cov=1.00
+hill_of_towie_2023|T08|2  h*=0.66  E=0.20  ans=B  cov=1.00
+hill_of_towie_2023|T09|1  h*=0.65  E=0.62  ans=E  cov=1.00
+hill_of_towie_2023|T10|0  h*=0.54  E=0.57  ans=D  cov=1.00
+hill_of_towie_2023|T10|2  h*=0.54  E=0.65  ans=E  cov=1.00
+hill_of_towie_2023|T11|1  h*=0.28  E=0.44  ans=D  cov=1.00
+hill_of_towie_2023|T12|0  h*=0.78  E=0.48  ans=D  cov=1.00
+hill_of_towie_2023|T12|2  h*=0.78  E=0.50  ans=D  cov=1.00
+hill_of_towie_2023|T13|1  h*=0.05  E=0.65  ans=E  cov=1.00
+hill_of_towie_2023|T14|0  h*=0.62  E=0.62  ans=E  cov=1.00
+hill_of_towie_2023|T14|2  h*=0.62  E=0.50  ans=D  cov=1.00
+hill_of_towie_2023|T15|1  h*=0.75  E=0.20  ans=B  cov=1.00
+hill_of_towie_2023|T16|0  h*=0.76  E=0.47  ans=D  cov=1.00
+hill_of_towie_2023|T16|2  h*=0.76  E=0.63  ans=E  cov=1.00
+hill_of_towie_2023|T17|1  h*=0.37  E=0.17  ans=B  cov=1.00
+hill_of_towie_2023|T18|0  h*=0.39  E=0.53  ans=D  cov=1.00
+hill_of_towie_2023|T18|2  h*=0.39  E=0.42  ans=D  cov=1.00
+hill_of_towie_2023|T19|1  h*=0.78  E=0.36  ans=B  cov=1.00
+hill_of_towie_2023|T20|0  h*=0.43  E=0.64  ans=E  cov=1.00
+hill_of_towie_2023|T20|2  h*=0.43  E=0.66  ans=E  cov=1.00
+hill_of_towie_2023|T21|1  h*=0.03  E=0.58  ans=D  cov=1.00
+hill_of_towie_2024|T01|0  h*=0.37  E=0.44  ans=D  cov=1.00
+hill_of_towie_2024|T01|2  h*=0.37  E=0.19  ans=B  cov=1.00
+hill_of_towie_2024|T02|1  h*=0.29  E=0.51  ans=D  cov=1.00
+hill_of_towie_2024|T03|0  h*=0.15  E=0.48  ans=D  cov=1.00
+hill_of_towie_2024|T03|2  h*=0.15  E=0.21  ans=B  cov=1.00
+hill_of_towie_2024|T04|1  h*=0.51  E=0.27  ans=B  cov=1.00
+hill_of_towie_2024|T05|0  h*=0.45  E=0.57  ans=D  cov=1.00
+hill_of_towie_2024|T05|2  h*=0.45  E=0.51  ans=D  cov=1.00
+hill_of_towie_2024|T06|1  h*=0.46  E=0.64  ans=E  cov=1.00
+hill_of_towie_2024|T07|0  h*=0.56  E=0.58  ans=D  cov=1.00
+hill_of_towie_2024|T07|2  h*=0.56  E=0.55  ans=D  cov=1.00
+hill_of_towie_2024|T08|1  h*=0.39  E=0.50  ans=D  cov=1.00
+hill_of_towie_2024|T09|0  h*=0.57  E=0.65  ans=E  cov=1.00
+hill_of_towie_2024|T09|2  h*=0.57  E=0.44  ans=D  cov=1.00
+hill_of_towie_2024|T10|1  h*=0.51  E=0.60  ans=D  cov=1.00
+hill_of_towie_2024|T11|0  h*=0.90  E=0.28  ans=B  cov=1.00
+hill_of_towie_2024|T11|2  h*=0.90  E=0.24  ans=B  cov=1.00
+hill_of_towie_2024|T12|1  h*=0.47  E=0.59  ans=D  cov=1.00
+hill_of_towie_2024|T13|0  h*=0.74  E=0.27  ans=B  cov=1.00
+hill_of_towie_2024|T13|2  h*=0.74  E=0.20  ans=B  cov=1.00
+hill_of_towie_2024|T14|1  h*=0.09  E=0.34  ans=B  cov=1.00
+hill_of_towie_2024|T15|0  h*=0.59  E=0.59  ans=D  cov=1.00
+hill_of_towie_2024|T15|2  h*=0.59  E=0.61  ans=E  cov=1.00
+hill_of_towie_2024|T16|1  h*=0.52  E=0.59  ans=D  cov=1.00
+hill_of_towie_2024|T17|0  h*=0.62  E=0.64  ans=E  cov=1.00
+hill_of_towie_2024|T17|2  h*=0.62  E=0.66  ans=E  cov=1.00
+hill_of_towie_2024|T18|1  h*=0.28  E=0.61  ans=E  cov=1.00
+hill_of_towie_2024|T19|0  h*=0.57  E=0.56  ans=D  cov=1.00
+hill_of_towie_2024|T19|2  h*=0.57  E=0.60  ans=D  cov=1.00
+hill_of_towie_2024|T20|1  h*=0.94  E=0.18  ans=B  cov=1.00
+hill_of_towie_2024|T21|0  h*=0.85  E=0.20  ans=B  cov=1.00
+hill_of_towie_2024|T21|2  h*=0.85  E=0.17  ans=B  cov=1.00
+kelmarsh_2017|KWF1|1  h*=0.57  E=0.26  ans=B  cov=1.00
+kelmarsh_2017|KWF2|0  h*=0.88  E=0.66  ans=E  cov=1.00
+kelmarsh_2017|KWF2|2  h*=0.88  E=0.60  ans=E  cov=1.00
+kelmarsh_2017|KWF3|1  h*=0.55  E=0.49  ans=D  cov=1.00
+kelmarsh_2017|KWF4|0  h*=0.52  E=0.60  ans=E  cov=1.00
+kelmarsh_2017|KWF4|2  h*=0.52  E=0.55  ans=D  cov=1.00
+kelmarsh_2017|KWF5|1  h*=0.33  E=0.62  ans=E  cov=1.00
+kelmarsh_2017|KWF6|0  h*=0.38  E=0.54  ans=D  cov=1.00
+kelmarsh_2017|KWF6|2  h*=0.38  E=0.24  ans=B  cov=1.00
+kelmarsh_2018|KWF1|1  h*=0.71  E=0.53  ans=D  cov=1.00
+kelmarsh_2018|KWF2|0  h*=0.93  E=0.75  ans=F  cov=1.00
+kelmarsh_2018|KWF2|2  h*=0.93  E=0.30  ans=B  cov=1.00
+kelmarsh_2018|KWF3|1  h*=0.50  E=0.53  ans=D  cov=1.00
+kelmarsh_2018|KWF4|0  h*=0.83  E=0.64  ans=E  cov=1.00
+kelmarsh_2018|KWF4|2  h*=0.83  E=0.45  ans=D  cov=1.00
+kelmarsh_2018|KWF5|1  h*=0.67  E=0.35  ans=C  cov=1.00
+kelmarsh_2018|KWF6|0  h*=0.43  E=0.69  ans=E  cov=1.00
+kelmarsh_2018|KWF6|2  h*=0.43  E=0.57  ans=D  cov=1.00
+kelmarsh_2019|KWF1|1  h*=0.86  E=0.58  ans=D  cov=1.00
+kelmarsh_2019|KWF2|0  h*=0.95  E=0.54  ans=D  cov=1.00
+kelmarsh_2019|KWF2|2  h*=0.95  E=0.30  ans=B  cov=1.00
+kelmarsh_2019|KWF3|1  h*=0.19  E=0.62  ans=E  cov=1.00
+kelmarsh_2019|KWF4|0  h*=0.60  E=0.53  ans=D  cov=1.00
+kelmarsh_2019|KWF4|2  h*=0.60  E=0.60  ans=D  cov=1.00
+kelmarsh_2019|KWF5|1  h*=0.79  E=0.59  ans=D  cov=1.00
+kelmarsh_2019|KWF6|0  h*=0.48  E=0.66  ans=E  cov=1.00
+kelmarsh_2019|KWF6|2  h*=0.48  E=0.67  ans=E  cov=1.00
+kelmarsh_2020|KWF1|1  h*=0.40  E=0.56  ans=D  cov=1.00
+kelmarsh_2020|KWF2|0  h*=0.98  E=0.61  ans=D  cov=1.00
+kelmarsh_2020|KWF2|2  h*=0.98  E=0.38  ans=B  cov=1.00
+kelmarsh_2020|KWF3|1  h*=0.64  E=0.43  ans=B  cov=1.00
+kelmarsh_2020|KWF4|0  h*=1.00  E=0.70  ans=E  cov=1.00
+kelmarsh_2020|KWF4|2  h*=1.00  E=0.29  ans=C  cov=1.00
+kelmarsh_2020|KWF5|1  h*=0.07  E=0.64  ans=E  cov=1.00
+kelmarsh_2020|KWF6|0  h*=0.05  E=0.67  ans=E  cov=1.00
+kelmarsh_2020|KWF6|2  h*=0.05  E=0.42  ans=D  cov=1.00
+kelmarsh_2021|KWF1|1  h*=0.21  E=0.27  ans=C  cov=1.00
+kelmarsh_2021|KWF2|0  h*=0.14  E=0.53  ans=D  cov=1.00
+kelmarsh_2021|KWF2|2  h*=0.14  E=0.30  ans=B  cov=1.00
+kelmarsh_2021|KWF3|1  h*=0.45  E=0.67  ans=E  cov=1.00
+kelmarsh_2021|KWF4|0  h*=0.02  E=0.63  ans=E  cov=1.00
+kelmarsh_2021|KWF4|2  h*=0.02  E=0.54  ans=D  cov=1.00
+kelmarsh_2021|KWF5|1  h*=0.36  E=0.17  ans=B  cov=1.00
+kelmarsh_2021|KWF6|0  h*=0.17  E=0.65  ans=E  cov=1.00
+kelmarsh_2021|KWF6|2  h*=0.17  E=0.69  ans=E  cov=1.00
+kelmarsh_2022|KWF1|1  h*=0.90  E=0.18  ans=B  cov=1.00
+kelmarsh_2022|KWF2|0  h*=0.74  E=0.66  ans=F  cov=1.00
+kelmarsh_2022|KWF2|2  h*=0.74  E=0.19  ans=B  cov=1.00
+kelmarsh_2022|KWF3|1  h*=0.62  E=0.31  ans=C  cov=1.00
+kelmarsh_2022|KWF4|0  h*=0.76  E=0.66  ans=E  cov=1.00
+kelmarsh_2022|KWF4|2  h*=0.76  E=0.24  ans=B  cov=1.00
+kelmarsh_2022|KWF5|1  h*=0.26  E=0.47  ans=D  cov=1.00
+kelmarsh_2022|KWF6|0  h*=0.31  E=0.57  ans=D  cov=1.00
+kelmarsh_2022|KWF6|2  h*=0.31  E=0.29  ans=C  cov=1.00
+kelmarsh_2023|KWF1|1  h*=0.69  E=0.68  ans=E  cov=1.00
+kelmarsh_2023|KWF2|0  h*=0.81  E=0.66  ans=E  cov=1.00
+kelmarsh_2023|KWF2|2  h*=0.81  E=0.50  ans=D  cov=1.00
+kelmarsh_2023|KWF3|1  h*=0.24  E=0.66  ans=E  cov=1.00
+kelmarsh_2023|KWF4|0  h*=0.12  E=0.60  ans=D  cov=1.00
+kelmarsh_2023|KWF4|2  h*=0.12  E=0.33  ans=C  cov=1.00
+kelmarsh_2023|KWF5|1  h*=0.29  E=0.17  ans=B  cov=1.00
+kelmarsh_2023|KWF6|0  h*=0.10  E=0.61  ans=D  cov=1.00
+kelmarsh_2023|KWF6|2  h*=0.10  E=0.47  ans=D  cov=1.00
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:01<09:50,  1.48s/it]Loading weights:   1%|          | 2/399 [00:02<09:48,  1.48s/it]Loading weights:   1%|          | 4/399 [00:03<03:58,  1.65it/s]Loading weights:   1%|▏         | 5/399 [00:03<02:59,  2.20it/s]Loading weights:   2%|▏         | 6/399 [00:03<02:19,  2.83it/s]Loading weights:   3%|▎         | 13/399 [00:03<00:37, 10.16it/s]Loading weights:   4%|▍         | 16/399 [00:03<00:35, 10.68it/s]Loading weights:   5%|▍         | 19/399 [00:03<00:29, 12.94it/s]Loading weights:   7%|▋         | 26/399 [00:04<00:19, 18.70it/s]Loading weights:   7%|▋         | 29/399 [00:04<00:22, 16.73it/s]Loading weights:   9%|▉         | 37/399 [00:04<00:15, 22.65it/s]Loading weights:  10%|█         | 40/399 [00:04<00:18, 19.34it/s]Loading weights:  12%|█▏        | 48/399 [00:04<00:14, 24.40it/s]Loading weights:  13%|█▎        | 51/399 [00:05<00:16, 20.64it/s]Loading weights:  14%|█▍        | 57/399 [00:05<00:12, 26.75it/s]Loading weights:  15%|█▌        | 61/399 [00:05<00:16, 19.90it/s]Loading weights:  18%|█▊        | 70/399 [00:05<00:12, 25.92it/s]Loading weights:  19%|█▊        | 74/399 [00:06<00:14, 23.06it/s]Loading weights:  20%|██        | 81/399 [00:06<00:12, 25.71it/s]Loading weights:  21%|██        | 84/399 [00:06<00:14, 21.65it/s]Loading weights:  23%|██▎       | 92/399 [00:06<00:11, 26.07it/s]Loading weights:  24%|██▍       | 95/399 [00:07<00:13, 21.88it/s]Loading weights:  26%|██▌       | 103/399 [00:07<00:11, 26.26it/s]Loading weights:  27%|██▋       | 106/399 [00:07<00:13, 21.80it/s]Loading weights:  29%|██▊       | 114/399 [00:07<00:11, 25.70it/s]Loading weights:  29%|██▉       | 117/399 [00:07<00:13, 21.10it/s]Loading weights:  31%|███       | 124/399 [00:08<00:09, 28.52it/s]Loading weights:  32%|███▏      | 128/399 [00:08<00:13, 20.55it/s]Loading weights:  34%|███▍      | 136/399 [00:08<00:10, 24.65it/s]Loading weights:  35%|███▌      | 140/399 [00:08<00:11, 22.00it/s]Loading weights:  36%|███▋      | 145/399 [00:09<00:09, 26.12it/s]Loading weights:  37%|███▋      | 149/399 [00:09<00:12, 19.43it/s]Loading weights:  40%|███▉      | 158/399 [00:09<00:09, 25.43it/s]Loading weights:  41%|████      | 162/399 [00:09<00:10, 22.73it/s]Loading weights:  42%|████▏     | 169/399 [00:10<00:09, 25.44it/s]Loading weights:  43%|████▎     | 172/399 [00:10<00:10, 21.44it/s]Loading weights:  45%|████▌     | 180/399 [00:10<00:08, 25.78it/s]Loading weights:  46%|████▌     | 183/399 [00:10<00:09, 21.71it/s]Loading weights:  48%|████▊     | 191/399 [00:11<00:07, 26.20it/s]Loading weights:  49%|████▊     | 194/399 [00:11<00:09, 21.97it/s]Loading weights:  51%|█████     | 202/399 [00:11<00:07, 26.33it/s]Loading weights:  51%|█████▏    | 205/399 [00:11<00:08, 22.14it/s]Loading weights:  53%|█████▎    | 213/399 [00:11<00:07, 26.51it/s]Loading weights:  54%|█████▍    | 216/399 [00:12<00:08, 22.17it/s]Loading weights:  56%|█████▌    | 224/399 [00:12<00:06, 26.49it/s]Loading weights:  57%|█████▋    | 227/399 [00:12<00:07, 22.15it/s]Loading weights:  59%|█████▉    | 235/399 [00:12<00:06, 26.33it/s]Loading weights:  60%|█████▉    | 238/399 [00:13<00:07, 22.02it/s]Loading weights:  62%|██████▏   | 246/399 [00:13<00:05, 26.35it/s]Loading weights:  62%|██████▏   | 249/399 [00:13<00:06, 22.03it/s]Loading weights:  64%|██████▍   | 257/399 [00:13<00:05, 26.29it/s]Loading weights:  65%|██████▌   | 260/399 [00:13<00:06, 21.75it/s]Loading weights:  67%|██████▋   | 268/399 [00:14<00:05, 25.93it/s]Loading weights:  68%|██████▊   | 271/399 [00:14<00:05, 21.70it/s]Loading weights:  70%|██████▉   | 279/399 [00:14<00:04, 26.00it/s]Loading weights:  71%|███████   | 282/399 [00:14<00:05, 21.79it/s]Loading weights:  73%|███████▎  | 290/399 [00:15<00:04, 26.27it/s]Loading weights:  73%|███████▎  | 293/399 [00:15<00:04, 21.99it/s]Loading weights:  75%|███████▌  | 301/399 [00:15<00:03, 26.28it/s]Loading weights:  76%|███████▌  | 304/399 [00:15<00:04, 22.01it/s]Loading weights:  78%|███████▊  | 312/399 [00:16<00:03, 26.25it/s]Loading weights:  79%|███████▉  | 315/399 [00:16<00:03, 21.91it/s]Loading weights:  81%|████████  | 323/399 [00:16<00:02, 26.24it/s]Loading weights:  82%|████████▏ | 326/399 [00:16<00:03, 21.86it/s]Loading weights:  84%|████████▎ | 334/399 [00:16<00:02, 26.10it/s]Loading weights:  84%|████████▍ | 337/399 [00:17<00:02, 21.73it/s]Loading weights:  86%|████████▋ | 345/399 [00:17<00:02, 25.99it/s]Loading weights:  87%|████████▋ | 348/399 [00:17<00:02, 21.63it/s]Loading weights:  89%|████████▉ | 356/399 [00:17<00:01, 25.47it/s]Loading weights:  90%|████████▉ | 359/399 [00:18<00:01, 21.36it/s]Loading weights:  92%|█████████▏| 367/399 [00:18<00:01, 25.77it/s]Loading weights:  93%|█████████▎| 370/399 [00:18<00:01, 21.67it/s]Loading weights:  95%|█████████▍| 378/399 [00:18<00:00, 25.86it/s]Loading weights:  95%|█████████▌| 381/399 [00:19<00:00, 21.72it/s]Loading weights:  97%|█████████▋| 389/399 [00:19<00:00, 25.99it/s]Loading weights:  98%|█████████▊| 392/399 [00:19<00:00, 21.70it/s]Loading weights: 100%|██████████| 399/399 [00:19<00:00, 20.35it/s]
+Using 2 methods that passed the pre-flight check: kernelshap_budget, self_rationale
+hill_of_towie_2016|T01|0  h*=0.77  E=0.43  ans=D  cov=1.00
+hill_of_towie_2016|T01|2  h*=0.77  E=0.56  ans=D  cov=1.00
+hill_of_towie_2016|T02|1  h*=0.26  E=0.64  ans=E  cov=1.00
+hill_of_towie_2016|T03|0  h*=0.92  E=0.45  ans=C  cov=1.00
+hill_of_towie_2016|T03|2  h*=0.92  E=0.31  ans=C  cov=1.00
+hill_of_towie_2016|T04|1  h*=0.93  E=0.56  ans=D  cov=1.00
+hill_of_towie_2016|T05|0  h*=0.86  E=0.37  ans=C  cov=1.00
+hill_of_towie_2016|T05|2  h*=0.86  E=0.19  ans=B  cov=1.00
+hill_of_towie_2016|T06|1  h*=0.55  E=0.61  ans=E  cov=1.00
+hill_of_towie_2016|T07|0  h*=0.89  E=0.29  ans=B  cov=1.00
+hill_of_towie_2016|T07|2  h*=0.89  E=0.61  ans=F  cov=1.00
+hill_of_towie_2016|T08|1  h*=0.67  E=0.51  ans=D  cov=1.00
+hill_of_towie_2016|T09|0  h*=0.12  E=0.23  ans=B  cov=1.00
+hill_of_towie_2016|T09|2  h*=0.12  E=0.53  ans=D  cov=1.00
+hill_of_towie_2016|T10|1  h*=0.14  E=0.45  ans=D  cov=1.00
+hill_of_towie_2016|T11|0  h*=0.92  E=0.57  ans=D  cov=1.00
+hill_of_towie_2016|T11|2  h*=0.92  E=0.66  ans=E  cov=1.00
+hill_of_towie_2016|T12|1  h*=0.49  E=0.55  ans=D  cov=1.00
+hill_of_towie_2016|T13|0  h*=0.15  E=0.66  ans=E  cov=1.00
+hill_of_towie_2016|T13|2  h*=0.15  E=0.34  ans=B  cov=1.00
+hill_of_towie_2016|T14|1  h*=0.84  E=0.54  ans=D  cov=1.00
+hill_of_towie_2016|T15|0  h*=0.06  E=0.73  ans=E  cov=1.00
+hill_of_towie_2016|T15|2  h*=0.06  E=0.22  ans=B  cov=1.00
+hill_of_towie_2016|T16|1  h*=0.03  E=0.65  ans=E  cov=1.00
+hill_of_towie_2016|T17|0  h*=0.02  E=0.68  ans=E  cov=1.00
+hill_of_towie_2016|T17|2  h*=0.02  E=0.17  ans=B  cov=1.00
+hill_of_towie_2016|T18|1  h*=0.41  E=0.67  ans=E  cov=1.00
+hill_of_towie_2016|T19|0  h*=0.70  E=0.68  ans=E  cov=1.00
+hill_of_towie_2016|T19|2  h*=0.70  E=0.17  ans=B  cov=1.00
+hill_of_towie_2016|T20|1  h*=0.79  E=0.62  ans=E  cov=1.00
+hill_of_towie_2016|T21|0  h*=0.95  E=0.63  ans=E  cov=1.00
+hill_of_towie_2016|T21|2  h*=0.95  E=0.56  ans=E  cov=1.00
+hill_of_towie_2017|T01|1  h*=0.08  E=0.47  ans=D  cov=1.00
+hill_of_towie_2017|T02|0  h*=0.43  E=0.64  ans=E  cov=1.00
+hill_of_towie_2017|T02|2  h*=0.43  E=0.29  ans=B  cov=1.00
+hill_of_towie_2017|T03|1  h*=0.17  E=0.25  ans=B  cov=1.00
+hill_of_towie_2017|T04|0  h*=0.44  E=0.54  ans=D  cov=1.00
+hill_of_towie_2017|T04|2  h*=0.44  E=0.52  ans=D  cov=1.00
+hill_of_towie_2017|T05|1  h*=0.42  E=0.62  ans=E  cov=1.00
+hill_of_towie_2017|T06|0  h*=0.53  E=0.56  ans=D  cov=1.00
+hill_of_towie_2017|T06|2  h*=0.53  E=0.22  ans=B  cov=1.00
+hill_of_towie_2017|T07|1  h*=0.34  E=0.38  ans=C  cov=1.00
+hill_of_towie_2017|T08|0  h*=0.49  E=0.68  ans=E  cov=1.00
+hill_of_towie_2017|T08|2  h*=0.49  E=0.70  ans=E  cov=1.00
+hill_of_towie_2017|T09|1  h*=0.65  E=0.49  ans=D  cov=1.00
+hill_of_towie_2017|T10|0  h*=0.96  E=0.59  ans=D  cov=1.00
+hill_of_towie_2017|T10|2  h*=0.96  E=0.18  ans=B  cov=1.00
+hill_of_towie_2017|T11|1  h*=0.11  E=0.50  ans=D  cov=1.00
+hill_of_towie_2017|T12|0  h*=0.07  E=0.49  ans=D  cov=1.00
+hill_of_towie_2017|T12|2  h*=0.07  E=0.25  ans=B  cov=1.00
+hill_of_towie_2017|T13|1  h*=0.69  E=0.48  ans=D  cov=1.00
+hill_of_towie_2017|T14|0  h*=0.98  E=0.68  ans=E  cov=1.00
+hill_of_towie_2017|T14|2  h*=0.98  E=0.19  ans=B  cov=1.00
+hill_of_towie_2017|T15|1  h*=0.33  E=0.29  ans=B  cov=1.00
+hill_of_towie_2017|T16|0  h*=0.86  E=0.27  ans=B  cov=1.00
+hill_of_towie_2017|T16|2  h*=0.86  E=0.18  ans=B  cov=1.00
+hill_of_towie_2017|T17|1  h*=0.50  E=0.19  ans=B  cov=1.00
+hill_of_towie_2017|T18|0  h*=0.73  E=0.19  ans=B  cov=1.00
+hill_of_towie_2017|T18|2  h*=0.73  E=0.72  ans=E  cov=1.00
+hill_of_towie_2017|T19|1  h*=0.46  E=0.63  ans=E  cov=1.00
+hill_of_towie_2017|T20|0  h*=0.58  E=0.65  ans=E  cov=1.00
+hill_of_towie_2017|T20|2  h*=0.58  E=0.66  ans=E  cov=1.00
+hill_of_towie_2017|T21|1  h*=0.83  E=0.65  ans=E  cov=1.00
+hill_of_towie_2018|T01|0  h*=0.16  E=0.54  ans=D  cov=1.00
+hill_of_towie_2018|T01|2  h*=0.16  E=0.25  ans=B  cov=1.00
+hill_of_towie_2018|T02|1  h*=0.93  E=0.30  ans=C  cov=1.00
+hill_of_towie_2018|T03|0  h*=0.59  E=0.59  ans=E  cov=1.00
+hill_of_towie_2018|T03|2  h*=0.59  E=0.57  ans=F  cov=1.00
+hill_of_towie_2018|T04|1  h*=0.71  E=0.60  ans=D  cov=1.00
+hill_of_towie_2018|T05|0  h*=0.97  E=0.51  ans=D  cov=1.00
+hill_of_towie_2018|T05|2  h*=0.97  E=0.59  ans=D  cov=1.00
+hill_of_towie_2018|T06|1  h*=0.23  E=0.64  ans=E  cov=1.00
+hill_of_towie_2018|T07|0  h*=0.48  E=0.56  ans=D  cov=1.00
+hill_of_towie_2018|T07|2  h*=0.48  E=0.24  ans=B  cov=1.00
+hill_of_towie_2018|T08|1  h*=0.13  E=0.63  ans=E  cov=1.00
+hill_of_towie_2018|T09|0  h*=0.99  E=0.61  ans=D  cov=1.00
+hill_of_towie_2018|T09|2  h*=0.99  E=0.52  ans=E  cov=1.00
+hill_of_towie_2018|T10|1  h*=0.97  E=0.56  ans=D  cov=1.00
+hill_of_towie_2018|T11|0  h*=0.74  E=0.64  ans=D  cov=1.00
+hill_of_towie_2018|T11|2  h*=0.74  E=0.17  ans=B  cov=1.00
+hill_of_towie_2018|T12|1  h*=0.98  E=0.30  ans=C  cov=1.00
+hill_of_towie_2018|T13|0  h*=0.83  E=0.29  ans=B  cov=1.00
+hill_of_towie_2018|T13|2  h*=0.83  E=0.33  ans=B  cov=1.00
+hill_of_towie_2018|T14|1  h*=0.68  E=0.66  ans=E  cov=1.00
+hill_of_towie_2018|T15|0  h*=0.04  E=0.71  ans=F  cov=1.00
+hill_of_towie_2018|T15|2  h*=0.04  E=0.44  ans=B  cov=1.00
+hill_of_towie_2018|T16|1  h*=0.87  E=0.53  ans=D  cov=1.00
+hill_of_towie_2018|T17|0  h*=0.25  E=0.68  ans=E  cov=1.00
+hill_of_towie_2018|T17|2  h*=0.25  E=0.62  ans=E  cov=1.00
+hill_of_towie_2018|T18|1  h*=0.52  E=0.65  ans=E  cov=1.00
+hill_of_towie_2018|T19|0  h*=0.72  E=0.68  ans=E  cov=1.00
+hill_of_towie_2018|T19|2  h*=0.72  E=0.67  ans=E  cov=1.00
+hill_of_towie_2018|T20|1  h*=0.73  E=0.58  ans=D  cov=1.00
+hill_of_towie_2018|T21|0  h*=0.55  E=0.27  ans=B  cov=1.00
+hill_of_towie_2018|T21|2  h*=0.55  E=0.18  ans=B  cov=1.00
+hill_of_towie_2019|T01|1  h*=1.00  E=0.25  ans=B  cov=1.00
+hill_of_towie_2019|T02|0  h*=0.20  E=0.70  ans=E  cov=1.00
+hill_of_towie_2019|T02|2  h*=0.20  E=0.59  ans=D  cov=1.00
+hill_of_towie_2019|T03|1  h*=0.36  E=0.70  ans=E  cov=1.00
+hill_of_towie_2019|T04|0  h*=0.85  E=0.65  ans=E  cov=1.00
+hill_of_towie_2019|T04|2  h*=0.85  E=0.60  ans=E  cov=1.00
+hill_of_towie_2019|T05|1  h*=0.71  E=0.26  ans=B  cov=1.00
+hill_of_towie_2019|T06|0  h*=0.21  E=0.61  ans=D  cov=1.00
+hill_of_towie_2019|T06|2  h*=0.21  E=0.17  ans=B  cov=1.00
+hill_of_towie_2019|T07|1  h*=0.91  E=0.29  ans=C  cov=1.00
+hill_of_towie_2019|T08|0  h*=0.19  E=0.65  ans=E  cov=1.00
+hill_of_towie_2019|T08|2  h*=0.19  E=0.70  ans=E  cov=1.00
+hill_of_towie_2019|T09|1  h*=0.25  E=0.67  ans=E  cov=1.00
+hill_of_towie_2019|T10|0  h*=0.95  E=0.66  ans=E  cov=1.00
+hill_of_towie_2019|T10|2  h*=0.95  E=0.60  ans=E  cov=1.00
+hill_of_towie_2019|T11|1  h*=0.19  E=0.25  ans=B  cov=1.00
+hill_of_towie_2019|T12|0  h*=0.61  E=0.36  ans=B  cov=1.00
+hill_of_towie_2019|T12|2  h*=0.61  E=0.56  ans=E  cov=1.00
+hill_of_towie_2019|T13|1  h*=0.38  E=0.64  ans=E  cov=1.00
+hill_of_towie_2019|T14|0  h*=0.89  E=0.63  ans=E  cov=1.00
+hill_of_towie_2019|T14|2  h*=0.89  E=0.24  ans=B  cov=1.00
+hill_of_towie_2019|T15|1  h*=0.32  E=0.21  ans=B  cov=1.00
+hill_of_towie_2019|T16|0  h*=0.64  E=0.48  ans=D  cov=1.00
+hill_of_towie_2019|T16|2  h*=0.64  E=0.65  ans=E  cov=1.00
+hill_of_towie_2019|T17|1  h*=0.06  E=0.58  ans=D  cov=1.00
+hill_of_towie_2019|T18|0  h*=0.79  E=0.47  ans=B  cov=1.00
+hill_of_towie_2019|T18|2  h*=0.79  E=0.41  ans=B  cov=1.00
+hill_of_towie_2019|T19|1  h*=0.45  E=0.46  ans=D  cov=1.00
+hill_of_towie_2019|T20|0  h*=0.81  E=0.62  ans=E  cov=1.00
+hill_of_towie_2019|T20|2  h*=0.81  E=0.66  ans=E  cov=1.00
+hill_of_towie_2019|T21|1  h*=0.99  E=0.49  ans=D  cov=1.00
+hill_of_towie_2020|T01|0  h*=0.35  E=0.22  ans=B  cov=1.00
+hill_of_towie_2020|T01|2  h*=0.35  E=0.17  ans=B  cov=1.00
+hill_of_towie_2020|T02|1  h*=0.69  E=0.19  ans=B  cov=1.00
+hill_of_towie_2020|T03|0  h*=0.60  E=0.62  ans=E  cov=1.00
+hill_of_towie_2020|T03|2  h*=0.60  E=0.59  ans=E  cov=1.00
+hill_of_towie_2020|T04|1  h*=0.02  E=0.57  ans=D  cov=1.00
+hill_of_towie_2020|T05|0  h*=0.38  E=0.67  ans=E  cov=1.00
+hill_of_towie_2020|T05|2  h*=0.38  E=0.63  ans=E  cov=1.00
+hill_of_towie_2020|T06|1  h*=0.01  E=0.17  ans=B  cov=1.00
+hill_of_towie_2020|T07|0  h*=0.68  E=0.67  ans=E  cov=1.00
+hill_of_towie_2020|T07|2  h*=0.68  E=0.50  ans=D  cov=1.00
+hill_of_towie_2020|T08|1  h*=0.05  E=0.25  ans=B  cov=1.00
+hill_of_towie_2020|T09|0  h*=0.84  E=0.60  ans=D  cov=1.00
+hill_of_towie_2020|T09|2  h*=0.84  E=0.21  ans=B  cov=1.00
+hill_of_towie_2020|T10|1  h*=0.29  E=0.65  ans=E  cov=1.00
+hill_of_towie_2020|T11|0  h*=0.33  E=0.36  ans=B  cov=1.00
+hill_of_towie_2020|T11|2  h*=0.33  E=0.41  ans=D  cov=1.00
+hill_of_towie_2020|T12|1  h*=0.63  E=0.66  ans=E  cov=1.00
+hill_of_towie_2020|T13|0  h*=0.89  E=0.68  ans=E  cov=1.00
+hill_of_towie_2020|T13|2  h*=0.89  E=0.45  ans=D  cov=1.00
+hill_of_towie_2020|T14|1  h*=0.82  E=0.50  ans=D  cov=1.00
+hill_of_towie_2020|T15|0  h*=0.76  E=0.24  ans=B  cov=1.00
+hill_of_towie_2020|T15|2  h*=0.76  E=0.21  ans=B  cov=1.00
+hill_of_towie_2020|T16|1  h*=0.47  E=0.67  ans=E  cov=1.00
+hill_of_towie_2020|T17|0  h*=0.63  E=0.23  ans=B  cov=1.00
+hill_of_towie_2020|T17|2  h*=0.63  E=0.28  ans=B  cov=1.00
+hill_of_towie_2020|T18|1  h*=0.51  E=0.57  ans=D  cov=1.00
+hill_of_towie_2020|T19|0  h*=0.10  E=0.50  ans=D  cov=1.00
+hill_of_towie_2020|T19|2  h*=0.10  E=0.62  ans=E  cov=1.00
+hill_of_towie_2020|T20|1  h*=0.58  E=0.66  ans=E  cov=1.00
+hill_of_towie_2020|T21|0  h*=0.40  E=0.68  ans=E  cov=1.00
+hill_of_towie_2020|T21|2  h*=0.40  E=0.66  ans=E  cov=1.00
+hill_of_towie_2021|T01|1  h*=0.08  E=0.62  ans=E  cov=1.00
+hill_of_towie_2021|T02|0  h*=0.10  E=0.67  ans=E  cov=1.00
+hill_of_towie_2021|T02|2  h*=0.10  E=0.49  ans=D  cov=1.00
+hill_of_towie_2021|T03|1  h*=0.31  E=0.23  ans=B  cov=1.00
+hill_of_towie_2021|T04|0  h*=0.88  E=0.52  ans=D  cov=1.00
+hill_of_towie_2021|T04|2  h*=0.88  E=0.48  ans=D  cov=1.00
+hill_of_towie_2021|T05|1  h*=0.04  E=0.51  ans=D  cov=1.00
+hill_of_towie_2021|T06|0  h*=0.01  E=0.24  ans=B  cov=1.00
+hill_of_towie_2021|T06|2  h*=0.01  E=0.17  ans=B  cov=1.00
+hill_of_towie_2021|T07|1  h*=0.12  E=0.42  ans=D  cov=1.00
+hill_of_towie_2021|T08|0  h*=0.24  E=0.41  ans=D  cov=1.00
+hill_of_towie_2021|T08|2  h*=0.24  E=0.20  ans=B  cov=1.00
+hill_of_towie_2021|T09|1  h*=0.75  E=0.40  ans=C  cov=1.00
+hill_of_towie_2021|T10|0  h*=0.81  E=0.39  ans=D  cov=1.00
+hill_of_towie_2021|T10|2  h*=0.81  E=0.43  ans=B  cov=1.00
+hill_of_towie_2021|T11|1  h*=0.91  E=0.19  ans=B  cov=1.00
+hill_of_towie_2021|T12|0  h*=0.66  E=0.26  ans=B  cov=1.00
+hill_of_towie_2021|T12|2  h*=0.66  E=0.63  ans=E  cov=1.00
+hill_of_towie_2021|T13|1  h*=0.17  E=0.32  ans=C  cov=1.00
+hill_of_towie_2021|T14|0  h*=0.96  E=0.63  ans=E  cov=1.00
+hill_of_towie_2021|T14|2  h*=0.96  E=0.66  ans=E  cov=1.00
+hill_of_towie_2021|T15|1  h*=0.13  E=0.35  ans=B  cov=1.00
+hill_of_towie_2021|T16|0  h*=0.67  E=0.64  ans=D  cov=1.00
+hill_of_towie_2021|T16|2  h*=0.67  E=0.22  ans=B  cov=1.00
+hill_of_towie_2021|T17|1  h*=0.11  E=0.38  ans=B  cov=1.00
+hill_of_towie_2021|T18|0  h*=0.35  E=0.59  ans=D  cov=1.00
+hill_of_towie_2021|T18|2  h*=0.35  E=0.51  ans=D  cov=1.00
+hill_of_towie_2021|T19|1  h*=0.61  E=0.21  ans=B  cov=1.00
+hill_of_towie_2021|T20|0  h*=0.27  E=0.22  ans=B  cov=1.00
+hill_of_towie_2021|T20|2  h*=0.27  E=0.50  ans=D  cov=1.00
+hill_of_towie_2021|T21|1  h*=0.34  E=0.47  ans=D  cov=1.00
+hill_of_towie_2022|T01|0  h*=0.42  E=0.53  ans=D  cov=1.00
+hill_of_towie_2022|T01|2  h*=0.42  E=0.27  ans=B  cov=1.00
+hill_of_towie_2022|T02|1  h*=0.21  E=0.68  ans=E  cov=1.00
+hill_of_towie_2022|T03|0  h*=0.53  E=0.64  ans=E  cov=1.00
+hill_of_towie_2022|T03|2  h*=0.53  E=0.48  ans=D  cov=1.00
+hill_of_towie_2022|T04|1  h*=0.70  E=0.60  ans=E  cov=1.00
+hill_of_towie_2022|T05|0  h*=0.16  E=0.68  ans=E  cov=1.00
+hill_of_towie_2022|T05|2  h*=0.16  E=0.45  ans=D  cov=1.00
+hill_of_towie_2022|T06|1  h*=0.23  E=0.18  ans=B  cov=1.00
+hill_of_towie_2022|T07|0  h*=0.80  E=0.63  ans=D  cov=1.00
+hill_of_towie_2022|T07|2  h*=0.80  E=0.35  ans=B  cov=1.00
+hill_of_towie_2022|T08|1  h*=0.32  E=0.63  ans=E  cov=1.00
+hill_of_towie_2022|T09|0  h*=0.40  E=0.66  ans=E  cov=1.00
+hill_of_towie_2022|T09|2  h*=0.40  E=0.65  ans=E  cov=1.00
+hill_of_towie_2022|T10|1  h*=0.30  E=0.49  ans=D  cov=1.00
+hill_of_towie_2022|T11|0  h*=0.48  E=0.62  ans=E  cov=1.00
+hill_of_towie_2022|T11|2  h*=0.48  E=0.46  ans=D  cov=1.00
+hill_of_towie_2022|T12|1  h*=0.30  E=0.31  ans=C  cov=1.00
+hill_of_towie_2022|T13|0  h*=0.60  E=0.61  ans=D  cov=1.00
+hill_of_towie_2022|T13|2  h*=0.60  E=0.17  ans=B  cov=1.00
+hill_of_towie_2022|T14|1  h*=0.31  E=0.58  ans=D  cov=1.00
+hill_of_towie_2022|T15|0  h*=0.18  E=0.65  ans=E  cov=1.00
+hill_of_towie_2022|T15|2  h*=0.18  E=0.67  ans=E  cov=1.00
+hill_of_towie_2022|T16|1  h*=0.40  E=0.57  ans=D  cov=1.00
+hill_of_towie_2022|T17|0  h*=0.14  E=0.61  ans=D  cov=1.00
+hill_of_towie_2022|T17|2  h*=0.14  E=0.66  ans=E  cov=1.00
+hill_of_towie_2022|T18|1  h*=0.56  E=0.57  ans=D  cov=1.00
+hill_of_towie_2022|T19|0  h*=0.22  E=0.62  ans=E  cov=1.00
+hill_of_towie_2022|T19|2  h*=0.22  E=0.66  ans=E  cov=1.00
+hill_of_towie_2022|T20|1  h*=0.24  E=0.37  ans=B  cov=1.00
+hill_of_towie_2022|T21|0  h*=0.20  E=0.58  ans=D  cov=1.00
+hill_of_towie_2022|T21|2  h*=0.20  E=0.59  ans=E  cov=1.00
+hill_of_towie_2023|T01|1  h*=0.80  E=0.32  ans=C  cov=1.00
+hill_of_towie_2023|T02|0  h*=0.22  E=0.59  ans=D  cov=1.00
+hill_of_towie_2023|T02|2  h*=0.22  E=0.47  ans=D  cov=1.00
+hill_of_towie_2023|T03|1  h*=0.26  E=0.48  ans=D  cov=1.00
+hill_of_towie_2023|T04|0  h*=0.87  E=0.50  ans=D  cov=1.00
+hill_of_towie_2023|T04|2  h*=0.87  E=0.65  ans=E  cov=1.00
+hill_of_towie_2023|T05|1  h*=0.07  E=0.28  ans=C  cov=1.00
+hill_of_towie_2023|T06|0  h*=0.77  E=0.52  ans=D  cov=1.00
+hill_of_towie_2023|T06|2  h*=0.77  E=0.17  ans=B  cov=1.00
+hill_of_towie_2023|T07|1  h*=0.94  E=0.56  ans=D  cov=1.00
+hill_of_towie_2023|T08|0  h*=0.66  E=0.36  ans=B  cov=1.00
+hill_of_towie_2023|T08|2  h*=0.66  E=0.20  ans=B  cov=1.00
+hill_of_towie_2023|T09|1  h*=0.65  E=0.62  ans=E  cov=1.00
+hill_of_towie_2023|T10|0  h*=0.54  E=0.56  ans=D  cov=1.00
+hill_of_towie_2023|T10|2  h*=0.54  E=0.65  ans=E  cov=1.00
+hill_of_towie_2023|T11|1  h*=0.28  E=0.66  ans=E  cov=1.00
+hill_of_towie_2023|T12|0  h*=0.78  E=0.48  ans=D  cov=1.00
+hill_of_towie_2023|T12|2  h*=0.78  E=0.57  ans=E  cov=1.00
+hill_of_towie_2023|T13|1  h*=0.05  E=0.67  ans=E  cov=1.00
+hill_of_towie_2023|T14|0  h*=0.62  E=0.66  ans=E  cov=1.00
+hill_of_towie_2023|T14|2  h*=0.62  E=0.50  ans=D  cov=1.00
+hill_of_towie_2023|T15|1  h*=0.75  E=0.25  ans=B  cov=1.00
+hill_of_towie_2023|T16|0  h*=0.76  E=0.64  ans=E  cov=1.00
+hill_of_towie_2023|T16|2  h*=0.76  E=0.52  ans=D  cov=1.00
+hill_of_towie_2023|T17|1  h*=0.37  E=0.26  ans=B  cov=1.00
+hill_of_towie_2023|T18|0  h*=0.39  E=0.53  ans=D  cov=1.00
+hill_of_towie_2023|T18|2  h*=0.39  E=0.40  ans=B  cov=1.00
+hill_of_towie_2023|T19|1  h*=0.78  E=0.36  ans=B  cov=1.00
+hill_of_towie_2023|T20|0  h*=0.43  E=0.64  ans=E  cov=1.00
+hill_of_towie_2023|T20|2  h*=0.43  E=0.67  ans=E  cov=1.00
+hill_of_towie_2023|T21|1  h*=0.03  E=0.58  ans=D  cov=1.00
+hill_of_towie_2024|T01|0  h*=0.37  E=0.44  ans=D  cov=1.00
+hill_of_towie_2024|T01|2  h*=0.37  E=0.43  ans=B  cov=1.00
+hill_of_towie_2024|T02|1  h*=0.29  E=0.63  ans=E  cov=1.00
+hill_of_towie_2024|T03|0  h*=0.15  E=0.65  ans=E  cov=1.00
+hill_of_towie_2024|T03|2  h*=0.15  E=0.21  ans=B  cov=1.00
+hill_of_towie_2024|T04|1  h*=0.51  E=0.31  ans=C  cov=1.00
+hill_of_towie_2024|T05|0  h*=0.45  E=0.58  ans=D  cov=1.00
+hill_of_towie_2024|T05|2  h*=0.45  E=0.20  ans=B  cov=1.00
+hill_of_towie_2024|T06|1  h*=0.46  E=0.71  ans=E  cov=1.00
+hill_of_towie_2024|T07|0  h*=0.56  E=0.62  ans=E  cov=1.00
+hill_of_towie_2024|T07|2  h*=0.56  E=0.64  ans=E  cov=1.00
+hill_of_towie_2024|T08|1  h*=0.39  E=0.50  ans=D  cov=1.00
+hill_of_towie_2024|T09|0  h*=0.57  E=0.52  ans=E  cov=1.00
+hill_of_towie_2024|T09|2  h*=0.57  E=0.19  ans=B  cov=1.00
+hill_of_towie_2024|T10|1  h*=0.51  E=0.60  ans=D  cov=1.00
+hill_of_towie_2024|T11|0  h*=0.90  E=0.61  ans=F  cov=1.00
+hill_of_towie_2024|T11|2  h*=0.90  E=0.24  ans=B  cov=1.00
+hill_of_towie_2024|T12|1  h*=0.47  E=0.53  ans=D  cov=1.00
+hill_of_towie_2024|T13|0  h*=0.74  E=0.27  ans=B  cov=1.00
+hill_of_towie_2024|T13|2  h*=0.74  E=0.18  ans=B  cov=1.00
+hill_of_towie_2024|T14|1  h*=0.09  E=0.34  ans=B  cov=1.00
+hill_of_towie_2024|T15|0  h*=0.59  E=0.59  ans=D  cov=1.00
+hill_of_towie_2024|T15|2  h*=0.59  E=0.64  ans=E  cov=1.00
+hill_of_towie_2024|T16|1  h*=0.52  E=0.66  ans=E  cov=1.00
+hill_of_towie_2024|T17|0  h*=0.62  E=0.68  ans=E  cov=1.00
+hill_of_towie_2024|T17|2  h*=0.62  E=0.66  ans=E  cov=1.00
+hill_of_towie_2024|T18|1  h*=0.28  E=0.53  ans=D  cov=1.00
+hill_of_towie_2024|T19|0  h*=0.57  E=0.67  ans=E  cov=1.00
+hill_of_towie_2024|T19|2  h*=0.57  E=0.60  ans=D  cov=1.00
+hill_of_towie_2024|T20|1  h*=0.94  E=0.24  ans=B  cov=1.00
+hill_of_towie_2024|T21|0  h*=0.85  E=0.45  ans=D  cov=1.00
+hill_of_towie_2024|T21|2  h*=0.85  E=0.17  ans=B  cov=1.00
+kelmarsh_2017|KWF1|1  h*=0.57  E=0.20  ans=B  cov=1.00
+kelmarsh_2017|KWF2|0  h*=0.88  E=0.66  ans=E  cov=1.00
+kelmarsh_2017|KWF2|2  h*=0.88  E=0.66  ans=E  cov=1.00
+kelmarsh_2017|KWF3|1  h*=0.55  E=0.58  ans=D  cov=1.00
+kelmarsh_2017|KWF4|0  h*=0.52  E=0.60  ans=E  cov=1.00
+kelmarsh_2017|KWF4|2  h*=0.52  E=0.56  ans=D  cov=1.00
+kelmarsh_2017|KWF5|1  h*=0.33  E=0.66  ans=E  cov=1.00
+kelmarsh_2017|KWF6|0  h*=0.38  E=0.54  ans=D  cov=1.00
+kelmarsh_2017|KWF6|2  h*=0.38  E=0.24  ans=B  cov=1.00
+kelmarsh_2018|KWF1|1  h*=0.71  E=0.64  ans=E  cov=1.00
+kelmarsh_2018|KWF2|0  h*=0.93  E=0.75  ans=F  cov=1.00
+kelmarsh_2018|KWF2|2  h*=0.93  E=0.59  ans=F  cov=1.00
+kelmarsh_2018|KWF3|1  h*=0.50  E=0.53  ans=D  cov=1.00
+kelmarsh_2018|KWF4|0  h*=0.83  E=0.64  ans=E  cov=1.00
+kelmarsh_2018|KWF4|2  h*=0.83  E=0.59  ans=D  cov=1.00
+kelmarsh_2018|KWF5|1  h*=0.67  E=0.32  ans=B  cov=1.00
+kelmarsh_2018|KWF6|0  h*=0.43  E=0.72  ans=E  cov=1.00
+kelmarsh_2018|KWF6|2  h*=0.43  E=0.66  ans=E  cov=1.00
+kelmarsh_2019|KWF1|1  h*=0.86  E=0.65  ans=E  cov=1.00
+kelmarsh_2019|KWF2|0  h*=0.95  E=0.57  ans=D  cov=1.00
+kelmarsh_2019|KWF2|2  h*=0.95  E=0.71  ans=E  cov=1.00
+kelmarsh_2019|KWF3|1  h*=0.19  E=0.64  ans=E  cov=1.00
+kelmarsh_2019|KWF4|0  h*=0.60  E=0.37  ans=B  cov=1.00
+kelmarsh_2019|KWF4|2  h*=0.60  E=0.64  ans=E  cov=1.00
+kelmarsh_2019|KWF5|1  h*=0.79  E=0.65  ans=E  cov=1.00
+kelmarsh_2019|KWF6|0  h*=0.48  E=0.67  ans=E  cov=1.00
+kelmarsh_2019|KWF6|2  h*=0.48  E=0.67  ans=E  cov=1.00
+kelmarsh_2020|KWF1|1  h*=0.40  E=0.54  ans=D  cov=1.00
+kelmarsh_2020|KWF2|0  h*=0.98  E=0.59  ans=E  cov=1.00
+kelmarsh_2020|KWF2|2  h*=0.98  E=0.38  ans=B  cov=1.00
+kelmarsh_2020|KWF3|1  h*=0.64  E=0.43  ans=B  cov=1.00
+kelmarsh_2020|KWF4|0  h*=1.00  E=0.70  ans=E  cov=1.00
+kelmarsh_2020|KWF4|2  h*=1.00  E=0.20  ans=B  cov=1.00
+kelmarsh_2020|KWF5|1  h*=0.07  E=0.66  ans=E  cov=1.00
+kelmarsh_2020|KWF6|0  h*=0.05  E=0.68  ans=E  cov=1.00
+kelmarsh_2020|KWF6|2  h*=0.05  E=0.42  ans=D  cov=1.00
+kelmarsh_2021|KWF1|1  h*=0.21  E=0.27  ans=C  cov=1.00
+kelmarsh_2021|KWF2|0  h*=0.14  E=0.53  ans=D  cov=1.00
+kelmarsh_2021|KWF2|2  h*=0.14  E=0.30  ans=B  cov=1.00
+kelmarsh_2021|KWF3|1  h*=0.45  E=0.67  ans=E  cov=1.00
+kelmarsh_2021|KWF4|0  h*=0.02  E=0.63  ans=E  cov=1.00
+kelmarsh_2021|KWF4|2  h*=0.02  E=0.57  ans=D  cov=1.00
+kelmarsh_2021|KWF5|1  h*=0.36  E=0.21  ans=B  cov=1.00
+kelmarsh_2021|KWF6|0  h*=0.17  E=0.65  ans=E  cov=1.00
+kelmarsh_2021|KWF6|2  h*=0.17  E=0.69  ans=E  cov=1.00
+kelmarsh_2022|KWF1|1  h*=0.90  E=0.18  ans=B  cov=1.00
+kelmarsh_2022|KWF2|0  h*=0.74  E=0.57  ans=D  cov=1.00
+kelmarsh_2022|KWF2|2  h*=0.74  E=0.19  ans=B  cov=1.00
+kelmarsh_2022|KWF3|1  h*=0.62  E=0.32  ans=B  cov=1.00
+kelmarsh_2022|KWF4|0  h*=0.76  E=0.66  ans=E  cov=1.00
+kelmarsh_2022|KWF4|2  h*=0.76  E=0.24  ans=B  cov=1.00
+kelmarsh_2022|KWF5|1  h*=0.26  E=0.63  ans=E  cov=1.00
+kelmarsh_2022|KWF6|0  h*=0.31  E=0.67  ans=E  cov=1.00
+kelmarsh_2022|KWF6|2  h*=0.31  E=0.36  ans=C  cov=1.00
+kelmarsh_2023|KWF1|1  h*=0.69  E=0.68  ans=E  cov=1.00
+kelmarsh_2023|KWF2|0  h*=0.81  E=0.75  ans=F  cov=1.00
+kelmarsh_2023|KWF2|2  h*=0.81  E=0.62  ans=D  cov=1.00
+kelmarsh_2023|KWF3|1  h*=0.24  E=0.56  ans=D  cov=1.00
+kelmarsh_2023|KWF4|0  h*=0.12  E=0.46  ans=D  cov=1.00
+kelmarsh_2023|KWF4|2  h*=0.12  E=0.33  ans=C  cov=1.00
+kelmarsh_2023|KWF5|1  h*=0.29  E=0.49  ans=B  cov=1.00
+kelmarsh_2023|KWF6|0  h*=0.10  E=0.61  ans=D  cov=1.00
+kelmarsh_2023|KWF6|2  h*=0.10  E=0.61  ans=E  cov=1.00

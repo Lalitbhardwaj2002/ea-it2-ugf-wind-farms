@@ -1,0 +1,84 @@
+[{"stream_name":"stderr","time":6.019428801,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":6.019473203,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":6.832521424,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.83255615,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.832559726,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.83256225,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.398270718,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.39830482,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.398310403,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.398314296,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.992452672,"data":"\u001b[33mWARNING: transformers 5.20.2 does not provide the extra 'tokenizers'\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":12.476105759,"data":"\u001b[0m\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":12.476136482,"data":"ydata-profiling 4.18.4 requires typeguard\u003c5,\u003e=4, but you have typeguard 2.13.3 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":12.4761403,"data":"inflect 7.6.0 requires typeguard\u003e=4.0.1, but you have typeguard 2.13.3 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":12.826975746,"data":"\u001b[0m/kaggle/working/xfmss\n"}
+,{"stream_name":"stdout","time":18.017601377,"data":"2 x Tesla T4\n"}
+,{"stream_name":"stderr","time":35.936568299,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":35.936612077,"data":"\n"}
+,{"stream_name":"stderr","time":35.936617449,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":93.87227105,"data":"Qwen/Qwen3-4B-Instruct-2507 (float16): finite True, letter mass 1.000, answers CCCDDCCCCDCCCCCCDDCECCCC\n"}
+,{"stream_name":"stdout","time":94.057521651,"data":"MODEL USED: Qwen/Qwen3-4B-Instruct-2507 float16\n"}
+,{"stream_name":"stdout","time":94.323713166,"data":"method                 status       sec  note\r\n"}
+,{"stream_name":"stdout","time":117.638820511,"data":"saliency               ok           1.2  letter mass 1.0\r\n"}
+,{"stream_name":"stdout","time":138.379947434,"data":"input_x_gradient       ok           1.1  letter mass 1.0\r\n"}
+,{"stream_name":"stdout","time":157.86091019,"data":"integrated_gradients   FAIL        19.5  torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 28.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 22.81 MiB is free. Process 23 has 168.00 MiB memory in use. Including non-PyTorch memory, this process has 14.37 GiB memory in use. Of the allocated memory 14.09 GiB is allocated\r\n"}
+,{"stream_name":"stdout","time":177.457329013,"data":"deeplift               FAIL        19.6  torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 28.00 MiB. GPU 0 has a total capacity of 14.56 GiB of which 22.81 MiB is free. Process 23 has 168.00 MiB memory in use. Including non-PyTorch memory, this process has 14.37 GiB memory in use. Of the allocated memory 14.09 GiB is allocated\r\n"}
+,{"stream_name":"stdout","time":198.164857495,"data":"attention              ok           1.8  letter mass 1.0\r\n"}
+,{"stream_name":"stdout","time":240.488541799,"data":"lime                   FAIL        42.3  ValueError: Input X contains infinity or a value too large for dtype('float64').\r\n"}
+,{"stream_name":"stdout","time":307.527328314,"data":"kernelshap_exact       ok          48.3  letter mass 1.0\r\n"}
+,{"stream_name":"stdout","time":333.551527291,"data":"kernelshap_budget      ok           7.2  letter mass 1.0\r\n"}
+,{"stream_name":"stdout","time":353.265717616,"data":"self_rationale         ok           1.1  letter mass 1.0\r\n"}
+,{"stream_name":"stdout","time":353.265750789,"data":"\r\n"}
+,{"stream_name":"stdout","time":353.265755718,"data":"6/9 methods passed -\u003e saved data/methods_ok_Qwen3-4B-Instruct-2507.json\r\n"}
+,{"stream_name":"stdout","time":353.265760794,"data":"Estimated seconds per judgment (explainers only): 60.7\r\n"}
+,{"stream_name":"stdout","time":1433.404875658,"data":"15 min: 26 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":2333.410298066,"data":"30 min: 51 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":3233.41156194,"data":"45 min: 76 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":4133.419695123,"data":"60 min: 101 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":5033.420478485,"data":"75 min: 125 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":5933.42506823,"data":"90 min: 151 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":6833.431416215,"data":"105 min: 176 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":7733.439081511,"data":"120 min: 200 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":8633.440883305,"data":"135 min: 226 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":9533.446895767,"data":"150 min: 251 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":10433.451317659,"data":"165 min: 276 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":11333.456287827,"data":"180 min: 300 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":12233.464111092,"data":"195 min: 325 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":13133.467845331,"data":"210 min: 351 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":14033.475157618,"data":"225 min: 376 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":14933.481311998,"data":"240 min: 400 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":15833.485143352,"data":"255 min: 425 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":16733.492489824,"data":"270 min: 451 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":17633.502786479,"data":"285 min: 476 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":18533.505243675,"data":"300 min: 500 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":19433.511266485,"data":"315 min: 525 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":20333.52557057,"data":"330 min: 550 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":21233.526927515,"data":"345 min: 575 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":22133.534271688,"data":"360 min: 600 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":23033.54602147,"data":"375 min: 625 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":23933.551461684,"data":"390 min: 650 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":24833.558916864,"data":"405 min: 676 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":25733.56595942,"data":"420 min: 689 of 693 ratings done\n"}
+,{"stream_name":"stdout","time":26033.567913557,"data":"== logs/gpu0.log\n"}
+,{"stream_name":"stdout","time":26033.567951519,"data":"Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.\n"}
+,{"stream_name":"stdout","time":26033.567959337,"data":"kelmarsh_2023|KWF6|0  h*=0.10  E=0.51  ans=D  cov=1.00\n"}
+,{"stream_name":"stdout","time":26033.567964174,"data":"Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.\n"}
+,{"stream_name":"stdout","time":26033.567975285,"data":"kelmarsh_2023|KWF6|2  h*=0.10  E=0.33  ans=C  cov=1.00\n"}
+,{"stream_name":"stdout","time":26033.567978732,"data":"\n"}
+,{"stream_name":"stdout","time":26033.567981624,"data":"== logs/gpu1.log\n"}
+,{"stream_name":"stdout","time":26033.567984722,"data":"Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.\n"}
+,{"stream_name":"stdout","time":26033.567988111,"data":"kelmarsh_2023|KWF5|2  h*=0.29  E=0.32  ans=C  cov=1.00\n"}
+,{"stream_name":"stdout","time":26033.567991067,"data":"Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.\n"}
+,{"stream_name":"stdout","time":26033.567994497,"data":"kelmarsh_2023|KWF6|1  h*=0.10  E=0.50  ans=D  cov=1.00\n"}
+,{"stream_name":"stdout","time":26033.567997519,"data":"\n"}
+,{"stream_name":"stdout","time":26033.739958853,"data":"ratings saved: 693 of 693\n"}
+,{"stream_name":"stderr","time":26039.099359401,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":26039.099410564,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":26039.241982965,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":26039.24200876,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":26040.00225949,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":26040.126254669,"data":"[NbConvertApp] Writing 1637563 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":26042.763236063,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":26043.34090953,"data":"[NbConvertApp] Writing 1903542 bytes to __results__.html\n"}
+]

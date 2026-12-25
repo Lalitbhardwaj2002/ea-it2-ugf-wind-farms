@@ -1,0 +1,10 @@
+,"Correlation of X with d: Exact Shapley, 1 fact","Correlation of X with d: Exact Shapley, 2 facts",Correlation of X with d: Limit,Correlation of X with d: KernelSHAP,Right sign: By sign of X,Right sign: By rating rule
+Qwen3-4B,,,,,,
+Named facts,0.54 (0.39 to 0.67),0.59 (0.50 to 0.68),0.17 / 0.21,0.39 / 0.41,90 % / 90 %,71 % / 81 %
+Unnamed facts,0.61 (0.49 to 0.71),0.68 (0.58 to 0.78),0.14 / 0.22,0.46 / 0.48,97 % / 98 %,84 % / 95 %
+Phi-3.5-mini,,,,,,
+Named facts,0.47 (0.32 to 0.60),0.46 (0.35 to 0.56),0.23 / 0.19,0.28 / 0.31,72 % / 79 %,79 % / 74 %
+Unnamed facts,0.65 (0.52 to 0.75),0.58 (0.52 to 0.65),0.17 / 0.14,0.47 / 0.35,97 % / 99 %,86 % / 92 %
+Granite-3.3-2B,,,,,,
+Named facts,0.50 (0.37 to 0.60),0.55 (0.46 to 0.64),0.22 / 0.24,0.37 / 0.39,86 % / 87 %,67 % / 81 %
+Unnamed facts,0.63 (0.51 to 0.74),0.52 (0.45 to 0.61),0.16 / 0.22,0.42 / 0.36,98 % / 97 %,60 % / 91 %

@@ -1,0 +1,7 @@
+explainer,wording,admitted,mean_U
+"KernelSHAP, 32 samples",0,0.8008658008658008,0.14653341799491804
+"KernelSHAP, 32 samples",1,0.7532467532467533,0.16049562092222452
+"KernelSHAP, 32 samples",2,0.8398268398268398,0.13596767864041429
+Self-rationale,0,1.0,0.0
+Self-rationale,1,1.0,0.0
+Self-rationale,2,1.0,0.0

@@ -37,7 +37,7 @@ from xfmss.it2 import TERM_CENTERS
 M = "kernelshap_exact"  # the budget (values of U) of the most faithful explainer
 WS = (0.0, 0.25, 0.5, 0.75, 1.0)
 R_GATE, R_WIDE = 200, 200  # noise draws per w (w = 1 is deterministic)
-QS_POWER = (0.9, 0.7)  # the frozen q of exact Shapley values and the pre-specified q of the conference study
+QS_POWER = (0.9, 0.7)  # the frozen q of exact Shapley values and the pre-specified q
 
 
 def frozen_settings(out):

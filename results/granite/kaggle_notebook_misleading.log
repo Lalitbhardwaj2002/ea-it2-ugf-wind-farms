@@ -1,0 +1,86 @@
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[33mWARNING: transformers 5.20.2 does not provide the extra 'tokenizers'[0m[33m
+[0m[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+ydata-profiling 4.18.4 requires typeguard<5,>=4, but you have typeguard 2.13.3 which is incompatible.
+inflect 7.6.0 requires typeguard>=4.0.1, but you have typeguard 2.13.3 which is incompatible.[0m[31m
+[0m/kaggle/working/xfmss
+2 x Tesla T4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+ibm-granite/granite-3.3-2b-instruct (float16): finite True, letter mass 1.000, answers BBBBBBBBBBBBBBBBBBBBBDBB
+MODEL USED: ibm-granite/granite-3.3-2b-instruct float16
+method                 status       sec  note
+saliency               ok           1.1  letter mass 1.0
+input_x_gradient       ok           1.0  letter mass 1.0
+integrated_gradients   ok           8.6  letter mass 1.0
+deeplift               ok           1.6  letter mass 1.0
+attention              ok           2.4  letter mass 1.0
+lime                   FAIL        37.7  ValueError: Input y contains NaN.
+kernelshap_exact       ok          44.7  letter mass 1.0
+kernelshap_budget      ok           6.6  letter mass 1.0
+self_rationale         ok           2.6  letter mass 1.0
+
+8/9 methods passed -> saved data/methods_ok_granite-3.3-2b-instruct.json
+Estimated seconds per judgment (explainers only): 68.6
+15 min: 23 of 693 ratings done
+30 min: 45 of 693 ratings done
+45 min: 67 of 693 ratings done
+60 min: 90 of 693 ratings done
+75 min: 112 of 693 ratings done
+90 min: 134 of 693 ratings done
+105 min: 156 of 693 ratings done
+120 min: 179 of 693 ratings done
+135 min: 201 of 693 ratings done
+150 min: 223 of 693 ratings done
+165 min: 246 of 693 ratings done
+180 min: 267 of 693 ratings done
+195 min: 289 of 693 ratings done
+210 min: 311 of 693 ratings done
+225 min: 334 of 693 ratings done
+240 min: 356 of 693 ratings done
+255 min: 378 of 693 ratings done
+270 min: 401 of 693 ratings done
+285 min: 423 of 693 ratings done
+300 min: 445 of 693 ratings done
+315 min: 466 of 693 ratings done
+330 min: 489 of 693 ratings done
+345 min: 511 of 693 ratings done
+360 min: 533 of 693 ratings done
+375 min: 555 of 693 ratings done
+390 min: 578 of 693 ratings done
+405 min: 600 of 693 ratings done
+420 min: 623 of 693 ratings done
+435 min: 645 of 693 ratings done
+450 min: 667 of 693 ratings done
+465 min: 686 of 693 ratings done
+== logs/gpu0.log
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2023|KWF6|0  h*=0.10  E=0.19  ans=B  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2023|KWF6|2  h*=0.10  E=0.18  ans=B  cov=1.00
+
+== logs/gpu1.log
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2023|KWF5|2  h*=0.29  E=0.17  ans=B  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+kelmarsh_2023|KWF6|1  h*=0.10  E=0.29  ans=B  cov=1.00
+
+ratings saved: 693 of 693
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 1979945 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 2248338 bytes to __results__.html

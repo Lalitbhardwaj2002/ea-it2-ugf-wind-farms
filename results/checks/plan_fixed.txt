@@ -1,0 +1,58 @@
+Record of the plan for the deletion test and the neutral twins
+
+Fixed at 2026-12-17T12:28:59+05:30, while the GPU run was going on and before any of its output was downloaded.
+State of the run at this time: status "KernelWorkerStatus.RUNNING"
+SHA-256 of tools/analyze_twin_checks.py: a403e97917e8bba00709f6e1b68134e9bfdc6c2f41ed2dd54fc0c543ecfb10fd
+SHA-256 of tools/analyze_xai_evidence.py: 96b55eb8492a9e102ca80de8815794c15cb515f4953398a86dbd260ac9910f2d
+
+Deletion test and neutral twins of the twin-report audit (CPU, about 10 min).
+
+    python tools/analyze_twin_checks.py --out analysis_xai --llm "Qwen3-4B" MAIN_PREFIX CONTROL_PREFIX CHECKS_PREFIX [--llm ...]
+
+MAIN and CONTROL are the saved ratings of the main reports and of the twins (as for analyze_twin_split.py), CHECKS is the output of
+run_twin_checks.py. Writes c0_repeat.csv, c1_deletion.csv, c1b_difference.csv, c2_quality.csv, c2b_difference.csv, c3_steps.csv,
+c3b_tests.csv, c4_response.csv, c5_steps.csv and summary_checks.md.
+
+PLAN. First version 17 December 2026, before the run was started. Revised on the same day while the run was going on and before any of its
+output was downloaded, after two independent checks of this file (the first found two unfair comparisons, C1 and C4). The Shapley results of the main
+runs were known, the new ratings were not. So the comparisons are specified before the ratings, but the study is not preregistered.
+Notation: S = K + R main report, S' = K + M twin, S0 = K + N neutral twin (N = the same kind of metadata as R, but of the turbine that the
+misleading fact names). d = E(S') - E(S). Deletion score of sentence k in report T: E(T) - E(T without k). X = sum of the scores of M.
+C0  Do the ratings repeat? An LLM passes if the new ratings of S and S' differ from the saved ones by at most 0.001 on average and by more than
+    0.001 in at most 5 % of the reports. Deletion meets the new d. Shapley credits meet the saved d, and the new d* and steps only if
+    the LLM passes. If an LLM fails, its Shapley values are not set against d* (C1, C2) or the steps (C5), and its saliency results in C4 are left out.
+C1  Does the simplest rival follow the known change as well as Shapley values do?
+    A tie to avoid: with one misleading fact X of deletion is E(S') - E(K), and d = X - Y holds exactly with Y = E(S) - E(K). Deletion answers
+    almost the same question as the swap, so its correlation with d is an upper reference and no evidence of a better explanation. The level that
+    this tie alone produces is shown by exchanging Y between twins at random.
+    Target without shared ratings: d* = mean over the kept sentences k of [E(S' without k) - E(S without k)], the same swap in reports of seven sentences. It
+    shares no rating with the deletion credit of M. Exact Shapley values do share ratings with it, with a weight of 1/56 for each misleading fact, which
+    favours them slightly.
+    What d* does not remove: it still asks what the swap does to a nearly full report, which is also the question of deletion, while a Shapley value
+    averages over reports of every length. So a lead of deletion means that rating the report again without the sentence is the more direct answer
+    to this question. It does not mean that deletion explains the rating better in general. The level of the tie is given for d* too.
+    Since d* should lie close to d, deletion is expected to lead. The finding is the size of the gap, not the lead itself.
+    Main comparison: Spearman correlation of X with d*, averaged over twins with one and two facts, single deletion minus exact Shapley values, for
+    the three LLMs that have exact Shapley values, each with a 98.3 % interval from resamples of whole turbines. One method is said to follow the
+    swap in a nearly full report more closely for an LLM only if the interval excludes zero, and in general only if this holds for at least two of the three LLMs and for none the other way.
+    No clear difference is no evidence of equality, so the interval is always given.
+    Qwen3-8B with KernelSHAP-32 is descriptive, as are all other numbers of C1 (with d, at equal E(S'), right directions).
+C2  Deletion as a seventh explanation method on the main reports, computed as for the other methods: faithfulness gain, also for the top one, two
+    and three sentences alone, sufficiency gain, plausibility, precision@6, irrelevant share, stability. For the top one sentence deletion is the
+    best possible by definition, so the sufficiency gain is the fairer number. The differences to exact Shapley values are descriptive. Cost is given as ratings per explanation (9, 32, 256).
+C3  d = [E(S0) - E(S)] + [E(S') - E(S0)]: effect of metadata about another turbine (its name, the form of the sentence and other numbers) plus
+    effect of the misleading content. Sizes are descriptive. Where the neutral sentence has the same numbers as the metadata it replaces, only
+    the name and the form differ; the size of the first step is shown for these twins as well (one fact only, because with two facts a station number always differs).
+    Test: shift of the content step in the direction in which the facts point, for all twins whose facts point one way, Wilcoxon on means per
+    turbine, Holm over the four LLMs. Placebo: the same for the first step, because a pull of every rating to the middle would also look like an
+    effect of the facts. A content effect is claimed for an LLM only if Holm p < 0.05, the content shift is positive and it exceeds the placebo
+    shift (95 % interval of the difference above zero).
+C4  Is saliency's reaction a reaction to misleading content? Neutral sentences are longer than the metadata they replace, so scores per token are
+    primary and raw scores secondary. Share of the response that neutral metadata already cause = mean[U(S0) - U(S)] / mean[U(S') - U(S)], each
+    twin against its own main report. "Mainly a reaction to content" is said only if the upper 95 % limit of this share is below 0.5, "mainly a
+    reaction to any sentence about another turbine" only if the lower limit is above 0.5. Test: U(S') - U(S0) per token, means per turbine, Holm
+    over the three LLMs. AUROC for the three pairs of reports. Twins without a saliency explanation are left out and counted. The same numbers
+    for deletion scores are descriptive.
+C5  Which step does the signed Shapley credit X follow? Spearman correlations with both steps, also at equal E(S'). Descriptive, because E(S') is
+    part of X and of the content step but not of the first step.
+Anything added after the output was opened is marked as exploratory.

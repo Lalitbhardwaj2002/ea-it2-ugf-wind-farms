@@ -1,0 +1,11 @@
+Item,Hill of Towie,Kelmarsh
+Role,Development (reports for 2016–2020) and test (2021–2024),External test (reports for 2017–2023)
+Turbines,"21 Siemens SWT-2.3-VS-82, 2.3 MW each (48.3 MW)","6 Senvion MM92, 2.05 MW each (12.3 MW)"
+"Rotor diameter, hub height","82 m, 59 m","92 m, 78.5 m (68.5 m for two turbines)"
+Commissioned,"2012, with a blade upgrade in 2021–2023 (mostly 2022)",2016
+Expected power,"Own power curve of each turbine and year, from normal running",Operator's learned power curve in the SCADA records
+External causes removed,"Grid, environment and communication stops, and setpoints below 10 % of rated","IEC 61400-26-1 stops out of electrical or environmental specification and requested shutdowns, and curtailment"
+Stopped share of a year,1.0–3.9 %,0.4–4.2 %
+Derated share of a year,0.2–0.9 %,1.2–2.3 %
+Turbine-years rated (ratings),189 (567),42 (126)
+Licence,CC BY 4.0,CC BY 4.0

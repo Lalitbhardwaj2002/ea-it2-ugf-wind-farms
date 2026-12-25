@@ -1,0 +1,70 @@
+[{"stream_name":"stderr","time":5.767130348,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":5.767174556,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":6.52326329,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.523291677,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.523296313,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.523299944,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.060797194,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.060829944,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.060833535,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.060836072,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.54313773,"data":"\u001b[33mWARNING: transformers 5.20.2 does not provide the extra 'tokenizers'\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":11.770371657,"data":"\u001b[0m\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":11.770398462,"data":"ydata-profiling 4.18.4 requires typeguard\u003c5,\u003e=4, but you have typeguard 2.13.3 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":11.770404046,"data":"inflect 7.6.0 requires typeguard\u003e=4.0.1, but you have typeguard 2.13.3 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":12.17472152,"data":"\u001b[0m/kaggle/working/xfmss\n"}
+,{"stream_name":"stdout","time":16.912130985,"data":"2 x Tesla T4\n"}
+,{"stream_name":"stdout","time":25.293856178,"data":"transformers 5.20.2\n"}
+,{"stream_name":"stdout","time":25.38206114,"data":"transformers 5.20.2\n"}
+,{"stream_name":"stdout","time":19765.519792754,"data":"microsoft/Phi-3.5-mini-instruct: 462 twins explained, 462 wordings checked (shards 0-1 of 2), 329 min, exit codes [0, 0, 0, 0]\n"}
+,{"stream_name":"stdout","time":19765.520546278,"data":"== logs/unnamed_checks_phi_shard0.log\n"}
+,{"stream_name":"stdout","time":19765.520569608,"data":"kelmarsh_2023|KWF4|0  E=0.3569  twin=0.4575  neutral=0.2505\n"}
+,{"stream_name":"stdout","time":19765.52057463,"data":"kelmarsh_2023|KWF5|1  E=0.2784  twin=0.1935  neutral=0.1731\n"}
+,{"stream_name":"stdout","time":19765.520579064,"data":"kelmarsh_2023|KWF6|2  E=0.5453  twin=0.3121  neutral=0.2844\n"}
+,{"stream_name":"stdout","time":19765.520583533,"data":"\n"}
+,{"stream_name":"stdout","time":19765.521303772,"data":"== logs/unnamed_checks_phi_shard1.log\n"}
+,{"stream_name":"stdout","time":19765.521318606,"data":"kelmarsh_2023|KWF4|1  E=0.2249  twin=0.1835  neutral=0.1756\n"}
+,{"stream_name":"stdout","time":19765.521323574,"data":"kelmarsh_2023|KWF5|2  E=0.2487  twin=0.1713  neutral=0.1937\n"}
+,{"stream_name":"stdout","time":19765.521328183,"data":"kelmarsh_2023|KWF6|1  E=0.3333  twin=0.2785  neutral=0.2801\n"}
+,{"stream_name":"stdout","time":19765.521341832,"data":"\n"}
+,{"stream_name":"stdout","time":19765.522106737,"data":"== logs/unnamed_phi_shard0.log\n"}
+,{"stream_name":"stdout","time":19765.522124995,"data":"kelmarsh_2023|KWF4|0  h*=0.12  E=0.46  ans=D  cov=1.00\n"}
+,{"stream_name":"stdout","time":19765.52212952,"data":"kelmarsh_2023|KWF5|1  h*=0.29  E=0.19  ans=B  cov=1.00\n"}
+,{"stream_name":"stdout","time":19765.52213284,"data":"kelmarsh_2023|KWF6|2  h*=0.10  E=0.31  ans=C  cov=1.00\n"}
+,{"stream_name":"stdout","time":19765.522135945,"data":"\n"}
+,{"stream_name":"stdout","time":19765.522807101,"data":"== logs/unnamed_phi_shard1.log\n"}
+,{"stream_name":"stdout","time":19765.522822064,"data":"kelmarsh_2023|KWF4|1  h*=0.12  E=0.18  ans=B  cov=1.00\n"}
+,{"stream_name":"stdout","time":19765.522826334,"data":"kelmarsh_2023|KWF5|2  h*=0.29  E=0.17  ans=B  cov=1.00\n"}
+,{"stream_name":"stdout","time":19765.522829825,"data":"kelmarsh_2023|KWF6|1  h*=0.10  E=0.28  ans=C  cov=1.00\n"}
+,{"stream_name":"stdout","time":19765.522833993,"data":"\n"}
+,{"stream_name":"stdout","time":27655.572379188,"data":"ibm-granite/granite-3.3-2b-instruct: 225 twins explained, 225 wordings checked (shards 2-3 of 4), 132 min, exit codes [0, 0, 0, 0]\n"}
+,{"stream_name":"stdout","time":27655.573414514,"data":"== logs/unnamed_checks_granite_shard2.log\n"}
+,{"stream_name":"stdout","time":27655.573435442,"data":"kelmarsh_2022|KWF6|2  E=0.2051  twin=0.2055  neutral=0.1962\n"}
+,{"stream_name":"stdout","time":27655.573446331,"data":"kelmarsh_2023|KWF2|0  E=0.3656  twin=0.1734  neutral=0.1772\n"}
+,{"stream_name":"stdout","time":27655.573449669,"data":"kelmarsh_2023|KWF3|1  E=0.2605  twin=0.1674  neutral=0.1688\n"}
+,{"stream_name":"stdout","time":27655.573465825,"data":"\n"}
+,{"stream_name":"stdout","time":27655.574286073,"data":"== logs/unnamed_checks_granite_shard3.log\n"}
+,{"stream_name":"stdout","time":27655.574297774,"data":"kelmarsh_2022|KWF5|2  E=0.2106  twin=0.1881  neutral=0.2026\n"}
+,{"stream_name":"stdout","time":27655.574302675,"data":"kelmarsh_2023|KWF1|0  E=0.4921  twin=0.1262  neutral=0.1878\n"}
+,{"stream_name":"stdout","time":27655.574307008,"data":"kelmarsh_2023|KWF6|1  E=0.4638  twin=0.2075  neutral=0.2098\n"}
+,{"stream_name":"stdout","time":27655.574311147,"data":"\n"}
+,{"stream_name":"stdout","time":27655.575515326,"data":"== logs/unnamed_granite_shard2.log\n"}
+,{"stream_name":"stdout","time":27655.575526328,"data":"kelmarsh_2022|KWF6|2  h*=0.31  E=0.21  ans=B  cov=1.00\n"}
+,{"stream_name":"stdout","time":27655.575531223,"data":"kelmarsh_2023|KWF2|0  h*=0.81  E=0.17  ans=B  cov=1.00\n"}
+,{"stream_name":"stdout","time":27655.575535468,"data":"kelmarsh_2023|KWF3|1  h*=0.24  E=0.17  ans=B  cov=1.00\n"}
+,{"stream_name":"stdout","time":27655.57553963,"data":"\n"}
+,{"stream_name":"stdout","time":27655.576355834,"data":"== logs/unnamed_granite_shard3.log\n"}
+,{"stream_name":"stdout","time":27655.576369185,"data":"kelmarsh_2022|KWF5|2  h*=0.26  E=0.19  ans=B  cov=1.00\n"}
+,{"stream_name":"stdout","time":27655.576374966,"data":"kelmarsh_2023|KWF1|0  h*=0.69  E=0.13  ans=B  cov=1.00\n"}
+,{"stream_name":"stdout","time":27655.57637998,"data":"kelmarsh_2023|KWF6|1  h*=0.10  E=0.21  ans=B  cov=1.00\n"}
+,{"stream_name":"stdout","time":27655.576384905,"data":"\n"}
+,{"stream_name":"stdout","time":27655.781602573,"data":"saved: {'unnamed_checks_granite_shard2.jsonl': 173, 'unnamed_checks_granite_shard3.jsonl': 173, 'unnamed_checks_phi_shard0.jsonl': 347, 'unnamed_checks_phi_shard1.jsonl': 346, 'unnamed_granite_shard2.jsonl': 173, 'unnamed_granite_shard3.jsonl': 173, 'unnamed_phi_shard0.jsonl': 347, 'unnamed_phi_shard1.jsonl': 346}\n"}
+,{"stream_name":"stderr","time":27658.769768639,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":27658.769821206,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":27658.904189273,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":27658.9042081,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":27659.619427754,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":27659.695709272,"data":"[NbConvertApp] Writing 231058 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":27662.232587497,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":27662.736035216,"data":"[NbConvertApp] Writing 527268 bytes to __results__.html\n"}
+]

@@ -1,0 +1,160 @@
+{
+ "model": "ibm-granite/granite-3.3-2b-instruct",
+ "ok": [
+  "saliency",
+  "input_x_gradient",
+  "integrated_gradients",
+  "deeplift",
+  "attention",
+  "lime",
+  "kernelshap_exact",
+  "kernelshap_budget",
+  "self_rationale"
+ ],
+ "results": [
+  {
+   "method": "saliency",
+   "status": "ok",
+   "seconds": 1.09,
+   "letter_mass": 1.0,
+   "scores": [
+    250.87777,
+    834.73009,
+    431.29858,
+    96.82248,
+    348.33163,
+    246.97489,
+    393.7432,
+    298.61471
+   ]
+  },
+  {
+   "method": "input_x_gradient",
+   "status": "ok",
+   "seconds": 0.98,
+   "letter_mass": 1.0,
+   "scores": [
+    -0.12382,
+    -0.54453,
+    -0.33174,
+    -0.06007,
+    -0.08593,
+    -0.05463,
+    -0.03219,
+    -0.01409
+   ]
+  },
+  {
+   "method": "integrated_gradients",
+   "status": "ok",
+   "seconds": 8.14,
+   "letter_mass": 1.0,
+   "scores": [
+    0.0393,
+    0.08105,
+    -0.03154,
+    -0.00703,
+    0.15111,
+    -0.02305,
+    -0.01866,
+    -0.01887
+   ]
+  },
+  {
+   "method": "deeplift",
+   "status": "ok",
+   "seconds": 1.47,
+   "letter_mass": 1.0,
+   "scores": [
+    -0.13576,
+    -0.40702,
+    -0.2925,
+    -0.06676,
+    -0.11712,
+    0.06158,
+    0.01953,
+    -0.08546
+   ]
+  },
+  {
+   "method": "attention",
+   "status": "ok",
+   "seconds": 2.21,
+   "letter_mass": 1.0,
+   "scores": [
+    0.02396,
+    0.00951,
+    0.0054,
+    0.00283,
+    0.00549,
+    0.00505,
+    0.00447,
+    0.00514
+   ]
+  },
+  {
+   "method": "lime",
+   "status": "ok",
+   "seconds": 21.1,
+   "letter_mass": 1.0,
+   "scores": [
+    0.029,
+    0.033,
+    0.04876,
+    0.0073,
+    0.04394,
+    0.05033,
+    -0.0404,
+    0.03061
+   ]
+  },
+  {
+   "method": "kernelshap_exact",
+   "status": "ok",
+   "seconds": 41.33,
+   "letter_mass": 1.0,
+   "scores": [
+    -0.01022,
+    0.12348,
+    -0.07106,
+    0.10167,
+    0.04573,
+    -0.06847,
+    -0.1256,
+    -0.00814
+   ]
+  },
+  {
+   "method": "kernelshap_budget",
+   "status": "ok",
+   "seconds": 6.37,
+   "letter_mass": 1.0,
+   "scores": [
+    -0.08286,
+    0.1703,
+    -0.08685,
+    0.12429,
+    0.02093,
+    -0.10638,
+    -0.07663,
+    0.02458
+   ]
+  },
+  {
+   "method": "self_rationale",
+   "status": "ok",
+   "seconds": 2.56,
+   "letter_mass": 1.0,
+   "scores": [
+    0.0,
+    0.0,
+    2.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ]
+}

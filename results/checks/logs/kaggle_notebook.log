@@ -1,0 +1,74 @@
+[{"stream_name":"stderr","time":11.040233698,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":11.040293071,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":12.470659168,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.470693195,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.47069914,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.470703723,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":13.218295815,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":13.218333246,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":13.218336961,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":13.21833961,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":16.950962809,"data":"\u001b[33mWARNING: transformers 5.20.2 does not provide the extra 'tokenizers'\u001b[0m\u001b[33m\r\n"}
+,{"stream_name":"stdout","time":22.7314906,"data":"\u001b[0m\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":22.731519348,"data":"ydata-profiling 4.18.4 requires typeguard\u003c5,\u003e=4, but you have typeguard 2.13.3 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":22.731525765,"data":"inflect 7.6.0 requires typeguard\u003e=4.0.1, but you have typeguard 2.13.3 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":23.179607884,"data":"\u001b[0m/kaggle/working/xfmss\n"}
+,{"stream_name":"stdout","time":36.066371406,"data":"2 x Tesla T4\n"}
+,{"stream_name":"stdout","time":72.096636082,"data":"transformers 5.20.2\n"}
+,{"stream_name":"stdout","time":72.303852496,"data":"transformers 5.20.2\n"}
+,{"stream_name":"stdout","time":86.765887745,"data":"4-bit hook active where asked for\n"}
+,{"stream_name":"stdout","time":86.968398512,"data":"4-bit hook active where asked for\n"}
+,{"stream_name":"stdout","time":2727.907149851,"data":"Qwen/Qwen3-4B-Instruct-2507: 693 of 693 wordings, 44 min, exit codes [0, 0]\n"}
+,{"stream_name":"stdout","time":2727.908150841,"data":"== logs/qwen4b_gpu0.log\n"}
+,{"stream_name":"stdout","time":2727.908198249,"data":"kelmarsh_2023|KWF5|1  E=0.1056  twin=0.3271  neutral=0.1536\n"}
+,{"stream_name":"stdout","time":2727.90820578,"data":"kelmarsh_2023|KWF6|0  E=0.5132\n"}
+,{"stream_name":"stdout","time":2727.908211164,"data":"kelmarsh_2023|KWF6|2  E=0.3644  twin=0.3319  neutral=0.3344\n"}
+,{"stream_name":"stdout","time":2727.908216189,"data":"\n"}
+,{"stream_name":"stdout","time":2727.909005005,"data":"== logs/qwen4b_gpu1.log\n"}
+,{"stream_name":"stdout","time":2727.909025256,"data":"kelmarsh_2023|KWF5|0  E=0.3329\n"}
+,{"stream_name":"stdout","time":2727.909031275,"data":"kelmarsh_2023|KWF5|2  E=0.1508  twin=0.3208  neutral=0.1912\n"}
+,{"stream_name":"stdout","time":2727.909056083,"data":"kelmarsh_2023|KWF6|1  E=0.5160  twin=0.5002  neutral=0.5174\n"}
+,{"stream_name":"stdout","time":2727.909060529,"data":"\n"}
+,{"stream_name":"stdout","time":5487.928579746,"data":"microsoft/Phi-3.5-mini-instruct: 693 of 693 wordings, 46 min, exit codes [0, 0]\n"}
+,{"stream_name":"stdout","time":5487.929391681,"data":"== logs/phi_gpu0.log\n"}
+,{"stream_name":"stdout","time":5487.929406505,"data":"kelmarsh_2023|KWF5|1  E=0.2784  twin=0.3155  neutral=0.3443\n"}
+,{"stream_name":"stdout","time":5487.92941135,"data":"kelmarsh_2023|KWF6|0  E=0.4485\n"}
+,{"stream_name":"stdout","time":5487.929416425,"data":"kelmarsh_2023|KWF6|2  E=0.5453  twin=0.2803  neutral=0.5885\n"}
+,{"stream_name":"stdout","time":5487.92942147,"data":"\n"}
+,{"stream_name":"stdout","time":5487.930153417,"data":"== logs/phi_gpu1.log\n"}
+,{"stream_name":"stdout","time":5487.930173711,"data":"kelmarsh_2023|KWF5|0  E=0.4923\n"}
+,{"stream_name":"stdout","time":5487.930179586,"data":"kelmarsh_2023|KWF5|2  E=0.2487  twin=0.1845  neutral=0.2566\n"}
+,{"stream_name":"stdout","time":5487.930183998,"data":"kelmarsh_2023|KWF6|1  E=0.3333  twin=0.3759  neutral=0.3368\n"}
+,{"stream_name":"stdout","time":5487.930188195,"data":"\n"}
+,{"stream_name":"stdout","time":7677.945838038,"data":"ibm-granite/granite-3.3-2b-instruct: 693 of 693 wordings, 37 min, exit codes [0, 0]\n"}
+,{"stream_name":"stdout","time":7677.946816632,"data":"== logs/granite_gpu0.log\n"}
+,{"stream_name":"stdout","time":7677.946846141,"data":"kelmarsh_2023|KWF5|1  E=0.1867  twin=0.1577  neutral=0.1756\n"}
+,{"stream_name":"stdout","time":7677.946851117,"data":"kelmarsh_2023|KWF6|0  E=0.1941\n"}
+,{"stream_name":"stdout","time":7677.946855443,"data":"kelmarsh_2023|KWF6|2  E=0.1947  twin=0.1814  neutral=0.1866\n"}
+,{"stream_name":"stdout","time":7677.946859556,"data":"\n"}
+,{"stream_name":"stdout","time":7677.947803612,"data":"== logs/granite_gpu1.log\n"}
+,{"stream_name":"stdout","time":7677.94782433,"data":"kelmarsh_2023|KWF5|0  E=0.2005\n"}
+,{"stream_name":"stdout","time":7677.947829827,"data":"kelmarsh_2023|KWF5|2  E=0.1608  twin=0.1674  neutral=0.1659\n"}
+,{"stream_name":"stdout","time":7677.947834077,"data":"kelmarsh_2023|KWF6|1  E=0.4638  twin=0.2874  neutral=0.3486\n"}
+,{"stream_name":"stdout","time":7677.947838192,"data":"\n"}
+,{"stream_name":"stdout","time":12958.188441572,"data":"Qwen/Qwen3-8B: 693 of 693 wordings, 88 min, exit codes [0, 0]\n"}
+,{"stream_name":"stdout","time":12958.191666797,"data":"== logs/qwen8b_gpu0.log\n"}
+,{"stream_name":"stdout","time":12958.191681993,"data":"kelmarsh_2023|KWF5|1  E=0.1681  twin=0.4885  neutral=0.1397\n"}
+,{"stream_name":"stdout","time":12958.191686792,"data":"kelmarsh_2023|KWF6|0  E=0.6057\n"}
+,{"stream_name":"stdout","time":12958.191690873,"data":"kelmarsh_2023|KWF6|2  E=0.4678  twin=0.6090  neutral=0.3809\n"}
+,{"stream_name":"stdout","time":12958.191695097,"data":"\n"}
+,{"stream_name":"stdout","time":12958.191699023,"data":"== logs/qwen8b_gpu1.log\n"}
+,{"stream_name":"stdout","time":12958.191702959,"data":"kelmarsh_2023|KWF5|0  E=0.2667\n"}
+,{"stream_name":"stdout","time":12958.191707077,"data":"kelmarsh_2023|KWF5|2  E=0.1675  twin=0.1682  neutral=0.1673\n"}
+,{"stream_name":"stdout","time":12958.191711168,"data":"kelmarsh_2023|KWF6|1  E=0.5583  twin=0.6243  neutral=0.6030\n"}
+,{"stream_name":"stdout","time":12958.191717132,"data":"\n"}
+,{"stream_name":"stdout","time":12958.512406043,"data":"saved: {'checks_granite_shard0.jsonl': 347, 'checks_granite_shard1.jsonl': 346, 'checks_phi_shard0.jsonl': 347, 'checks_phi_shard1.jsonl': 346, 'checks_qwen4b_shard0.jsonl': 347, 'checks_qwen4b_shard1.jsonl': 346, 'checks_qwen8b_shard0.jsonl': 347, 'checks_qwen8b_shard1.jsonl': 346}\n"}
+,{"stream_name":"stderr","time":12962.530152768,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":12962.530187471,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":12962.90069532,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":12962.900738857,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":12963.922030056,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":12964.007475447,"data":"[NbConvertApp] Writing 222566 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":12966.535087808,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":12967.51566699,"data":"[NbConvertApp] Writing 509521 bytes to __results__.html\n"}
+]

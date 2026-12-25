@@ -1,0 +1,12 @@
+LLMs,explainers,settings,Kendall's W,explainer list,same order on all ratings
+Qwen3-4B,6,3,0.9746031746031746,"Attention; Input x gradient; KernelSHAP, 32 samples; Saliency; Self-rationale; Shapley, exact",
+Qwen3-8B (4-bit),2,3,0.1111111111111111,"KernelSHAP, 32 samples; Self-rationale",
+Phi-3.5-mini,7,3,1.0,"Attention; Input x gradient; KernelSHAP, 32 samples; LIME; Saliency; Self-rationale; Shapley, exact",
+Granite-3.3-2B,8,3,0.9576719576719577,"Attention; DeepLIFT; Input x gradient; Integrated gradients; KernelSHAP, 32 samples; Saliency; Self-rationale; Shapley, exact",
+Qwen3-4B and Qwen3-8B (4-bit),2,6,0.1111111111111111,"KernelSHAP, 32 samples; Self-rationale",False
+Qwen3-4B and Phi-3.5-mini,6,6,0.9555555555555556,"Attention; Input x gradient; KernelSHAP, 32 samples; Saliency; Self-rationale; Shapley, exact",False
+Qwen3-4B and Granite-3.3-2B,6,6,0.9015873015873016,"Attention; Input x gradient; KernelSHAP, 32 samples; Saliency; Self-rationale; Shapley, exact",False
+Qwen3-8B (4-bit) and Phi-3.5-mini,2,6,0.1111111111111111,"KernelSHAP, 32 samples; Self-rationale",False
+Qwen3-8B (4-bit) and Granite-3.3-2B,2,6,0.1111111111111111,"KernelSHAP, 32 samples; Self-rationale",False
+Phi-3.5-mini and Granite-3.3-2B,6,6,0.9523809523809523,"Attention; Input x gradient; KernelSHAP, 32 samples; Saliency; Self-rationale; Shapley, exact",False
+"Qwen3-4B, Phi-3.5-mini and Granite-3.3-2B",6,9,0.92663139329806,"Attention; Input x gradient; KernelSHAP, 32 samples; Saliency; Self-rationale; Shapley, exact",False

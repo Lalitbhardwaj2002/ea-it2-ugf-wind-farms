@@ -1,0 +1,149 @@
+{
+ "model": "ibm-granite/granite-3.3-2b-instruct",
+ "ok": [
+  "saliency",
+  "input_x_gradient",
+  "integrated_gradients",
+  "deeplift",
+  "attention",
+  "kernelshap_exact",
+  "kernelshap_budget",
+  "self_rationale"
+ ],
+ "results": [
+  {
+   "method": "saliency",
+   "status": "ok",
+   "seconds": 1.09,
+   "letter_mass": 1.0,
+   "scores": [
+    149.29123,
+    445.98635,
+    264.14322,
+    298.73747,
+    202.54739,
+    249.21219,
+    220.79662,
+    62.36371
+   ]
+  },
+  {
+   "method": "input_x_gradient",
+   "status": "ok",
+   "seconds": 1.02,
+   "letter_mass": 1.0,
+   "scores": [
+    -0.01623,
+    -0.23084,
+    -0.15292,
+    0.08008,
+    0.0185,
+    -0.09929,
+    -0.03252,
+    -0.00631
+   ]
+  },
+  {
+   "method": "integrated_gradients",
+   "status": "ok",
+   "seconds": 8.64,
+   "letter_mass": 1.0,
+   "scores": [
+    0.02123,
+    0.08565,
+    0.08542,
+    -0.02751,
+    0.26134,
+    -0.15791,
+    0.11756,
+    0.01606
+   ]
+  },
+  {
+   "method": "deeplift",
+   "status": "ok",
+   "seconds": 1.55,
+   "letter_mass": 1.0,
+   "scores": [
+    -0.12562,
+    -0.31755,
+    -0.18558,
+    0.07054,
+    -0.00635,
+    -0.12341,
+    0.05423,
+    0.03626
+   ]
+  },
+  {
+   "method": "attention",
+   "status": "ok",
+   "seconds": 2.37,
+   "letter_mass": 1.0,
+   "scores": [
+    0.02381,
+    0.00847,
+    0.00603,
+    0.00615,
+    0.00458,
+    0.00636,
+    0.00457,
+    0.00486
+   ]
+  },
+  {
+   "method": "lime",
+   "status": "FAIL",
+   "seconds": 37.7,
+   "error": "ValueError: Input y contains NaN."
+  },
+  {
+   "method": "kernelshap_exact",
+   "status": "ok",
+   "seconds": 44.71,
+   "letter_mass": 1.0,
+   "scores": [
+    -0.02078,
+    0.13003,
+    -0.1036,
+    0.10486,
+    0.00903,
+    -0.09863,
+    -0.1047,
+    -0.00652
+   ]
+  },
+  {
+   "method": "kernelshap_budget",
+   "status": "ok",
+   "seconds": 6.6,
+   "letter_mass": 1.0,
+   "scores": [
+    -0.11766,
+    0.12919,
+    -0.03732,
+    0.11205,
+    0.1023,
+    -0.14555,
+    -0.11813,
+    -0.01518
+   ]
+  },
+  {
+   "method": "self_rationale",
+   "status": "ok",
+   "seconds": 2.61,
+   "letter_mass": 1.0,
+   "scores": [
+    0.0,
+    0.0,
+    2.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  }
+ ]
+}

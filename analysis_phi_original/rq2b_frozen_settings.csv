@@ -1,0 +1,8 @@
+explainer,lambda (development),audit percentile q (development)
+"Shapley, exact",1.0,0.7
+"KernelSHAP, 32 samples",1.0,0.7
+Saliency,1.0,0.7
+Input x gradient,1.0,0.7
+Attention,1.0,0.7
+LIME,1.0,0.7
+Self-rationale,1.0,0.7

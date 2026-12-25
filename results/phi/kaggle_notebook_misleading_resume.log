@@ -1,0 +1,49 @@
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[33mWARNING: transformers 5.20.2 does not provide the extra 'tokenizers'[0m[33m
+[0m[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+ydata-profiling 4.18.4 requires typeguard<5,>=4, but you have typeguard 2.13.3 which is incompatible.
+inflect 7.6.0 requires typeguard>=4.0.1, but you have typeguard 2.13.3 which is incompatible.[0m[31m
+[0m/kaggle/working/xfmss
+2 x Tesla T4
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] This model config has set a `rope_parameters['original_max_position_embeddings']` field, to be used together with `max_position_embeddings` to determine a scaling factor. Please set the `factor` field of `rope_parameters`with this ratio instead -- we recommend the use of this field over `original_max_position_embeddings`, as it is compatible with most model architectures.
+
+[transformers] This model config has set a `rope_parameters['original_max_position_embeddings']` field, to be used together with `max_position_embeddings` to determine a scaling factor. Please set the `factor` field of `rope_parameters`with this ratio instead -- we recommend the use of this field over `original_max_position_embeddings`, as it is compatible with most model architectures.
+microsoft/Phi-3.5-mini-instruct (float16): finite True, letter mass 1.000, answers DCDDDBCCDDBBDCCDDDDCCCCD
+MODEL USED: microsoft/Phi-3.5-mini-instruct float16
+pre-flight reused from /kaggle/input/notebooks/user/xfmss-phi-misleading/xfmss/data/methods_ok_Phi-3.5-mini-instruct.json
+continuing from /kaggle/input/notebooks/user/xfmss-phi-misleading/xfmss/results/phi_misleading_shard0.jsonl
+continuing from /kaggle/input/notebooks/user/xfmss-phi-misleading/xfmss/results/phi_misleading_shard1.jsonl
+15 min: 690 of 693 ratings done
+== logs/gpu0.log
+kelmarsh_2023|KWF6|0  h*=0.10  E=0.45  ans=D  cov=1.00
+Internals attribution methods are output agnostic, since they do not rely on specific output targets to compute importance scores. Using a custom attributed function in this context does not influence in any way the method's results.
+Batched attribution currently not supported for LIME. Using batch size of 1.
+kelmarsh_2023|KWF6|2  h*=0.10  E=0.28  ans=C  cov=1.00
+
+== logs/gpu1.log
+Loading weights:  93%|█████████▎| 182/195 [00:03<00:00, 42.63it/s]
+Loading weights:  96%|█████████▌| 187/195 [00:04<00:00, 41.11it/s]
+Loading weights: 100%|██████████| 195/195 [00:04<00:00, 47.59it/s]
+Using 7 methods that passed the pre-flight check: saliency, input_x_gradient, attention, lime, kernelshap_exact, kernelshap_budget, self_rationale
+
+ratings saved: 693 of 693
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 1803608 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 2067681 bytes to __results__.html

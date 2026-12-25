@@ -1,0 +1,115 @@
+Loading weights:   0%|          | 0/362 [00:00<?, ?it/s]Loading weights:   0%|          | 1/362 [00:00<00:39,  9.19it/s]Loading weights:   9%|▊         | 31/362 [00:00<00:01, 170.34it/s]Loading weights:  14%|█▎        | 49/362 [00:00<00:01, 158.84it/s]Loading weights:  18%|█▊        | 66/362 [00:00<00:01, 158.63it/s]Loading weights:  23%|██▎       | 84/362 [00:00<00:01, 150.82it/s]Loading weights:  28%|██▊       | 102/362 [00:00<00:01, 154.25it/s]Loading weights:  33%|███▎      | 120/362 [00:00<00:01, 146.95it/s]Loading weights:  37%|███▋      | 135/362 [00:00<00:01, 143.11it/s]Loading weights:  41%|████▏     | 150/362 [00:01<00:01, 138.55it/s]Loading weights:  46%|████▌     | 166/362 [00:01<00:01, 134.10it/s]Loading weights:  51%|█████     | 185/362 [00:01<00:01, 141.86it/s]Loading weights:  56%|█████▌    | 202/362 [00:01<00:01, 148.23it/s]Loading weights:  60%|██████    | 219/362 [00:01<00:01, 139.63it/s]Loading weights:  65%|██████▌   | 237/362 [00:01<00:00, 139.29it/s]Loading weights:  70%|███████   | 255/362 [00:01<00:00, 138.48it/s]Loading weights:  74%|███████▍  | 269/362 [00:01<00:00, 136.71it/s]Loading weights:  78%|███████▊  | 283/362 [00:02<00:00, 132.92it/s]Loading weights:  83%|████████▎ | 300/362 [00:02<00:00, 129.73it/s]Loading weights:  88%|████████▊ | 318/362 [00:02<00:00, 127.06it/s]Loading weights:  93%|█████████▎| 336/362 [00:02<00:00, 128.32it/s]Loading weights:  98%|█████████▊| 354/362 [00:02<00:00, 126.72it/s]Loading weights: 100%|██████████| 362/362 [00:02<00:00, 139.86it/s]
+hill_of_towie_2016|T02|0  h*=0.26  E=0.18  ans=B  cov=1.00
+hill_of_towie_2016|T03|1  h*=0.92  E=0.17  ans=B  cov=1.00
+hill_of_towie_2016|T04|2  h*=0.93  E=0.18  ans=B  cov=1.00
+hill_of_towie_2016|T06|0  h*=0.55  E=0.19  ans=B  cov=1.00
+hill_of_towie_2016|T08|2  h*=0.67  E=0.16  ans=B  cov=1.00
+hill_of_towie_2016|T11|1  h*=0.92  E=0.18  ans=B  cov=1.00
+hill_of_towie_2016|T12|2  h*=0.49  E=0.19  ans=B  cov=1.00
+hill_of_towie_2016|T15|1  h*=0.06  E=0.21  ans=B  cov=1.00
+hill_of_towie_2016|T20|2  h*=0.79  E=0.18  ans=B  cov=1.00
+hill_of_towie_2017|T01|0  h*=0.08  E=0.18  ans=B  cov=1.00
+hill_of_towie_2017|T02|1  h*=0.43  E=0.20  ans=B  cov=1.00
+hill_of_towie_2017|T06|1  h*=0.53  E=0.16  ans=B  cov=1.00
+hill_of_towie_2017|T07|2  h*=0.34  E=0.15  ans=B  cov=1.00
+hill_of_towie_2017|T10|1  h*=0.96  E=0.19  ans=B  cov=1.00
+hill_of_towie_2017|T11|2  h*=0.11  E=0.18  ans=B  cov=1.00
+hill_of_towie_2017|T13|0  h*=0.69  E=0.14  ans=B  cov=1.00
+hill_of_towie_2017|T14|1  h*=0.98  E=0.18  ans=B  cov=1.00
+hill_of_towie_2017|T17|0  h*=0.50  E=0.19  ans=B  cov=1.00
+hill_of_towie_2017|T21|0  h*=0.83  E=0.19  ans=B  cov=1.00
+hill_of_towie_2018|T01|1  h*=0.16  E=0.01  ans=A  cov=1.00
+hill_of_towie_2018|T02|2  h*=0.93  E=0.17  ans=B  cov=1.00
+hill_of_towie_2018|T04|0  h*=0.71  E=0.18  ans=B  cov=1.00
+hill_of_towie_2018|T06|2  h*=0.23  E=0.17  ans=B  cov=1.00
+hill_of_towie_2018|T10|2  h*=0.97  E=0.08  ans=A  cov=1.00
+hill_of_towie_2018|T12|0  h*=0.98  E=0.15  ans=B  cov=1.00
+hill_of_towie_2018|T16|0  h*=0.87  E=0.11  ans=B  cov=1.00
+hill_of_towie_2018|T18|2  h*=0.52  E=0.17  ans=B  cov=1.00
+hill_of_towie_2018|T20|0  h*=0.73  E=0.20  ans=B  cov=1.00
+hill_of_towie_2018|T21|1  h*=0.55  E=0.17  ans=B  cov=1.00
+hill_of_towie_2019|T04|1  h*=0.85  E=0.16  ans=B  cov=1.00
+hill_of_towie_2019|T05|2  h*=0.71  E=0.17  ans=B  cov=1.00
+hill_of_towie_2019|T07|0  h*=0.91  E=0.16  ans=B  cov=1.00
+hill_of_towie_2019|T08|1  h*=0.19  E=0.03  ans=A  cov=1.00
+hill_of_towie_2019|T16|1  h*=0.64  E=0.18  ans=B  cov=1.00
+hill_of_towie_2019|T17|2  h*=0.06  E=0.19  ans=B  cov=1.00
+hill_of_towie_2019|T20|1  h*=0.81  E=0.20  ans=B  cov=1.00
+hill_of_towie_2019|T21|2  h*=0.99  E=0.20  ans=B  cov=1.00
+hill_of_towie_2020|T03|1  h*=0.60  E=0.18  ans=B  cov=1.00
+hill_of_towie_2020|T04|2  h*=0.02  E=0.20  ans=B  cov=1.00
+hill_of_towie_2020|T06|0  h*=0.01  E=0.19  ans=B  cov=1.00
+hill_of_towie_2020|T07|1  h*=0.68  E=0.19  ans=B  cov=1.00
+hill_of_towie_2020|T10|0  h*=0.29  E=0.18  ans=B  cov=1.00
+hill_of_towie_2020|T11|1  h*=0.33  E=0.21  ans=B  cov=1.00
+hill_of_towie_2020|T12|2  h*=0.63  E=0.18  ans=B  cov=1.00
+hill_of_towie_2020|T14|0  h*=0.82  E=0.19  ans=B  cov=1.00
+hill_of_towie_2020|T15|1  h*=0.76  E=0.17  ans=B  cov=1.00
+hill_of_towie_2020|T16|2  h*=0.47  E=0.14  ans=B  cov=1.00
+hill_of_towie_2020|T20|2  h*=0.58  E=0.25  ans=B  cov=1.00
+hill_of_towie_2021|T02|1  h*=0.10  E=0.12  ans=B  cov=1.00
+hill_of_towie_2021|T03|2  h*=0.31  E=0.18  ans=B  cov=1.00
+hill_of_towie_2021|T05|0  h*=0.04  E=0.17  ans=B  cov=1.00
+hill_of_towie_2021|T06|1  h*=0.01  E=0.17  ans=B  cov=1.00
+hill_of_towie_2021|T07|2  h*=0.12  E=0.18  ans=B  cov=1.00
+hill_of_towie_2021|T13|0  h*=0.17  E=0.17  ans=B  cov=1.00
+hill_of_towie_2021|T14|1  h*=0.96  E=0.16  ans=B  cov=1.00
+hill_of_towie_2021|T15|2  h*=0.13  E=0.15  ans=B  cov=1.00
+hill_of_towie_2021|T18|1  h*=0.35  E=0.20  ans=B  cov=1.00
+hill_of_towie_2021|T19|2  h*=0.61  E=0.18  ans=B  cov=1.00
+hill_of_towie_2021|T21|0  h*=0.34  E=0.16  ans=B  cov=1.00
+hill_of_towie_2022|T04|0  h*=0.70  E=0.19  ans=B  cov=1.00
+hill_of_towie_2022|T05|1  h*=0.16  E=0.23  ans=B  cov=1.00
+hill_of_towie_2022|T06|2  h*=0.23  E=0.20  ans=B  cov=1.00
+hill_of_towie_2022|T08|0  h*=0.32  E=0.18  ans=B  cov=1.00
+hill_of_towie_2022|T09|1  h*=0.40  E=0.17  ans=B  cov=1.00
+hill_of_towie_2022|T10|2  h*=0.30  E=0.19  ans=B  cov=1.00
+hill_of_towie_2022|T13|1  h*=0.60  E=0.44  ans=D  cov=1.00
+hill_of_towie_2022|T14|2  h*=0.31  E=0.18  ans=B  cov=1.00
+hill_of_towie_2022|T16|0  h*=0.40  E=0.18  ans=B  cov=1.00
+hill_of_towie_2022|T18|2  h*=0.56  E=0.19  ans=B  cov=1.00
+hill_of_towie_2023|T03|0  h*=0.26  E=0.18  ans=B  cov=1.00
+hill_of_towie_2023|T04|1  h*=0.87  E=0.20  ans=B  cov=1.00
+hill_of_towie_2023|T05|2  h*=0.07  E=0.18  ans=B  cov=1.00
+hill_of_towie_2023|T07|0  h*=0.94  E=0.14  ans=B  cov=1.00
+hill_of_towie_2023|T08|1  h*=0.66  E=0.20  ans=B  cov=1.00
+hill_of_towie_2023|T09|2  h*=0.65  E=0.17  ans=B  cov=1.00
+hill_of_towie_2023|T12|1  h*=0.78  E=0.19  ans=B  cov=1.00
+hill_of_towie_2023|T19|0  h*=0.78  E=0.18  ans=B  cov=1.00
+hill_of_towie_2023|T20|1  h*=0.43  E=0.18  ans=B  cov=1.00
+hill_of_towie_2023|T21|2  h*=0.03  E=0.18  ans=B  cov=1.00
+hill_of_towie_2024|T03|1  h*=0.15  E=0.24  ans=B  cov=1.00
+hill_of_towie_2024|T04|2  h*=0.51  E=0.17  ans=B  cov=1.00
+hill_of_towie_2024|T08|2  h*=0.39  E=0.19  ans=B  cov=1.00
+hill_of_towie_2024|T10|0  h*=0.51  E=0.16  ans=B  cov=1.00
+hill_of_towie_2024|T11|1  h*=0.90  E=0.20  ans=B  cov=1.00
+hill_of_towie_2024|T14|0  h*=0.09  E=0.20  ans=B  cov=1.00
+hill_of_towie_2024|T15|1  h*=0.59  E=0.23  ans=B  cov=1.00
+hill_of_towie_2024|T18|0  h*=0.28  E=0.18  ans=B  cov=1.00
+hill_of_towie_2024|T19|1  h*=0.57  E=0.15  ans=B  cov=1.00
+hill_of_towie_2024|T20|2  h*=0.94  E=0.18  ans=B  cov=1.00
+kelmarsh_2017|KWF1|0  h*=0.57  E=0.27  ans=B  cov=1.00
+kelmarsh_2017|KWF2|1  h*=0.88  E=0.47  ans=D  cov=1.00
+kelmarsh_2017|KWF3|2  h*=0.55  E=0.19  ans=B  cov=1.00
+kelmarsh_2017|KWF5|0  h*=0.33  E=0.19  ans=B  cov=1.00
+kelmarsh_2017|KWF6|1  h*=0.38  E=0.17  ans=B  cov=1.00
+kelmarsh_2018|KWF3|0  h*=0.50  E=0.17  ans=B  cov=1.00
+kelmarsh_2018|KWF4|1  h*=0.83  E=0.18  ans=B  cov=1.00
+kelmarsh_2018|KWF5|2  h*=0.67  E=0.22  ans=B  cov=1.00
+kelmarsh_2019|KWF1|0  h*=0.86  E=0.21  ans=B  cov=1.00
+kelmarsh_2019|KWF3|2  h*=0.19  E=0.21  ans=B  cov=1.00
+kelmarsh_2019|KWF5|0  h*=0.79  E=0.23  ans=B  cov=1.00
+kelmarsh_2019|KWF6|1  h*=0.48  E=0.20  ans=B  cov=1.00
+kelmarsh_2020|KWF3|0  h*=0.64  E=0.21  ans=B  cov=1.00
+kelmarsh_2020|KWF4|1  h*=1.00  E=0.20  ans=B  cov=1.00
+kelmarsh_2021|KWF1|0  h*=0.21  E=0.19  ans=B  cov=1.00
+kelmarsh_2021|KWF2|1  h*=0.14  E=0.23  ans=B  cov=1.00
+kelmarsh_2021|KWF3|2  h*=0.45  E=0.17  ans=B  cov=1.00
+kelmarsh_2021|KWF5|0  h*=0.36  E=0.19  ans=B  cov=1.00
+kelmarsh_2021|KWF6|1  h*=0.17  E=0.19  ans=B  cov=1.00
+kelmarsh_2022|KWF1|2  h*=0.90  E=0.15  ans=B  cov=1.00
+kelmarsh_2022|KWF3|0  h*=0.62  E=0.14  ans=B  cov=1.00
+kelmarsh_2022|KWF4|1  h*=0.76  E=0.18  ans=B  cov=1.00
+kelmarsh_2022|KWF5|2  h*=0.26  E=0.19  ans=B  cov=1.00
+kelmarsh_2023|KWF1|0  h*=0.69  E=0.13  ans=B  cov=1.00
+kelmarsh_2023|KWF6|1  h*=0.10  E=0.21  ans=B  cov=1.00

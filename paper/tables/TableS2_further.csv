@@ -1,0 +1,8 @@
+Method,Sufficiency gain: Q4,Sufficiency gain: P,Sufficiency gain: G,Sufficiency gain: Q8,Precision@6: Q4,Precision@6: P,Precision@6: G,Precision@6: Q8,Irrelevant share U: Q4,Irrelevant share U: P,Irrelevant share U: G,Irrelevant share U: Q8
+"Shapley, exact",0.032,0.021,0.000,–,0.850,0.859,0.759,–,0.079,0.080,0.242,–
+"KernelSHAP, 32 subsets",0.039,0.025,−0.005,−0.023,0.811,0.812,0.749,0.777,0.111,0.124,0.249,0.148
+Saliency,0.020,0.040,0.034,–,0.949,0.954,0.970,–,0.103,0.120,0.093,–
+Input × gradient,0.016,0.029,0.029,–,0.827,0.829,0.833,–,0.098,0.106,0.100,–
+Attention,0.018,0.028,0.012,–,0.800,0.852,0.831,–,0.240,0.220,0.218,–
+Self-rationale,0.032,0.026,0.038,−0.055,0.785,0.794,0.761,0.783,0.000,0.000,0.031,0.000
+Deletion,0.057,0.037,0.040,0.053,0.781,0.776,0.778,0.782,0.150,0.187,0.134,0.174

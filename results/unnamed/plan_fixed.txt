@@ -1,0 +1,36 @@
+Plan of the unnamed-twin analysis, recorded 2026-12-18 15:14 India Standard Time (UTC+0530), before the Kaggle runs were started; no unnamed rating existed.
+
+The comparisons are those of the PLAN in the docstring of tools/analyze_unnamed.py (U0-U4). They were written on 18 Dec 2026 and revised
+once on the same day, before this record, after an independent read-only check of the run and of the plan. The results of the named twins
+were known when the plan was written, and a code test on stand-in data (named-twin rows in the place of the unnamed ones) also showed the
+named-twin numbers of U3 and U4. So the comparisons are specified in advance, but the study is not preregistered. tools/analyze_twin_checks.py
+is the frozen file of the earlier record (results/checks/plan_fixed.txt) and is run unchanged. Anything added after the output is opened is
+exploratory.
+
+SHA-256:
+  a26ea6e8c4c5887354dbd88263b1fc3a8d81d6b94c8f8879cbdc7d16dd859f8f  tools/analyze_unnamed.py
+  a403e97917e8bba00709f6e1b68134e9bfdc6c2f41ed2dd54fc0c543ecfb10fd  tools/analyze_twin_checks.py
+  96b55eb8492a9e102ca80de8815794c15cb515f4953398a86dbd260ac9910f2d  tools/analyze_xai_evidence.py
+  cb2769481233026e3de0950f536fcf1cf8a021bc3978cdf4765a5b31a7a0d45a  tools/analyze_twin_split.py
+  eecf6fce421ca56b51f1a59c1db048884bdade1de5a03fb797c9107ca609931e  tools/build_journal_unnamed.py
+  516c0713e2c1631460b866a3f3b31bc9d00adeb8f578ece1b50e83a21196702e  tools/build_unnamed_notebooks.py
+  30db6f89a42a51a5bfc0122411b9139bd2a09e03167bce737f42726526ff6bcd  run_unnamed_checks.py
+  ef8c14bd0e90cd3e1bb47d78f8a2e3b850cabc64bfc0b3f51e4542a5a1f12a8a  run_twin_checks.py
+  87ea676a1d446d788b56974d757dbc4cceb30ac8c895e90bc2c9dcba3cc26cd5  run_experiment.py
+  fb71f918ef2b022ddcdca30e55790dc2f7f96995ce0660bfc41fbd1a0e39d423  data/journal_benchmark_unnamed.json
+  1fc61656511f9850db7ec1dec047346c60953c3245141e034e9d3352fa18c574  data/journal_benchmark_agreeing.json
+  b43bae129480128bba5ec7feb1c86931ac179609edcff099a48191930514e96a  kaggle_unnamed_a.ipynb
+  dec31319f981bfc55efa1e39494bf1559468ce60c8e6e74dbf25d31367a01426  kaggle_unnamed_b.ipynb
+
+Revision, 2026-12-18 16:19 India Standard Time: the runs were going and no output had been downloaded or seen. A second independent read-only check found no planned
+comparison where the code departs from the plan and no fault in the running notebooks. Its robustness points were applied without changing
+any planned comparison: analyze_unnamed.py now asserts that the clean rows of the earlier runs carry the rating of the main report, counts a
+missing C3 label as "rule not met" (was: met), reports missing scores in U3 and U4 instead of skipping them, names the length AUROC of U4
+"paired", and prints the overall U2 verdict in one line. In the notebook builder only the resume part of cell 5 changed (rows of several
+attached outputs are kept once; logs read with errors="replace"); the embedded code and data are unchanged. The running kernels (version 1)
+are the notebooks hashed above; a resume session would use the rebuilt ones below.
+SHA-256 after the revision:
+  aa0f81248c4f5fff8fa7c2d090bb6f524fa81d20337bc86317c141ac0a0da887  tools/analyze_unnamed.py
+  a47d6488a784291d8aa9a6cdf17d146cec1087e61b6e879b35f6b01ef626e63f  tools/build_unnamed_notebooks.py
+  db82a5e58bd01d9edafa4c5cfa46ae1caec7a672cb2bd3a413f4bed759af46e5  kaggle_unnamed_a.ipynb
+  d07d959c4e01f2d538f6ecb041fb5bedf6ffe85e8b06200bd850b21a98126903  kaggle_unnamed_b.ipynb
